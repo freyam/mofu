@@ -1,0 +1,34 @@
+{
+  "scene-day.png": {
+    "w": 256,
+    "h": 72,
+    "note": "the band scene, day"
+  },
+  "scene-morning.png": {
+    "w": 256,
+    "h": 72,
+    "note": "the band scene, morning"
+  },
+  "scene-golden.png": {
+    "w": 256,
+    "h": 72,
+    "note": "the band scene, golden"
+  },
+  "scene-night.png": {
+    "w": 256,
+    "h": 72,
+    "note": "the band scene, night"
+  },
+  "title-card.png": {
+    "w": 256,
+    "h": 72,
+    "note": "title card: Moss from the side, happy, looks at the moss by gysa plate"
+  },
+  "readme-banner.gif": {
+    "w": 768,
+    "h": 216,
+    "frames": 98,
+    "fps": 12,
+    "note": "animated README banner"
+  }
+}

@@ -1,0 +1,53 @@
+GIMP Palette
+Name: GYSA Golden meadow
+Columns: 8
+#
+ 35  28  34	coat black outline
+ 46  38  48	coat black shadow
+ 59  51  64	coat black base
+ 90  80  96	coat black light
+184 159 134	coat cream outline
+228 210 189	coat cream shadow
+251 241 226	coat cream base
+255 250 242	coat cream light
+201  79 124	tongue dark
+255 109 168	tongue base
+255 179 207	tongue light
+ 26  20  24	eye, nose eye
+ 36  28  32	eye, nose nose
+255 255 255	eye, nose shine
+ 62 107  58	field dark
+ 92 143  69	field shadow
+139 184  90	field base
+196 221 132	field light
+143 195 230	sky blue
+185 220 240	sky pale blue
+255 224 184	sky peach
+255 244 220	sky cream
+201 191 180	wool shadow
+236 230 221	wool base
+255 253 248	wool light
+107  70  48	wood dark
+150 103  63	wood base
+192 144  90	wood light
+158  47  43	collar red dark
+217  71  59	collar red base
+255 140 110	collar red light
+122 112 136	rim dark-theme rim light
+ 90 143 192	water outline
+143 195 230	water base
+185 220 240	water light
+ 74  48  38	wood outline wood outline 0
+110  34  40	roof outline roof outline 0
+ 47  82  51	grass outline grass outline 0
+127 169 160	far haze far haze 0
+151 192 176	far haze far haze 1
+176 214 192	far haze far haze 2
+217 143  46	sun sun 0
+255 201  77	sun sun 1
+255 232 154	sun sun 2
+ 94 148 196	water outline (world) water outline (world) 0
+ 85 105 138	window glass window glass 0
+168 191 214	window glass window glass 1
+159 192 218	cloud shade cloud shade 0
+212 229 239	cloud shade cloud shade 1

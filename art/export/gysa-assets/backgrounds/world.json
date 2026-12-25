@@ -1,0 +1,638 @@
+{
+  "about": "Moss's meadow. Pixel coordinates; anchor = the ground-contact pixel [x, y] inside the PNG (y = the lowest row that stands on the ground; it may lie below a trimmed sprite, e.g. rails). Place a prop so its anchor lands on band y = ground_y.",
+  "band": {
+    "width": 256,
+    "height": 72,
+    "ground_y": 56,
+    "character_frame": {
+      "w": 64,
+      "h": 52,
+      "ground_row": 49,
+      "place_y": 7
+    }
+  },
+  "light": "upper left",
+  "props": {
+    "fence_post": {
+      "file": "props/fence_post.png",
+      "size": [
+        5,
+        18
+      ],
+      "anchor": [
+        2,
+        17
+      ],
+      "note": "Place one at every fence_segment seam (x=0, 32, 64 ...), drawn in front of the rails."
+    },
+    "fence_segment": {
+      "file": "props/fence_segment.png",
+      "size": [
+        32,
+        10
+      ],
+      "anchor": [
+        0,
+        14
+      ],
+      "tile_x": 32,
+      "note": "Two rails, tileable left-right with no seam. Anchor x=0 is where a post centre goes; anchor y is the ground row (below the rails)."
+    },
+    "gate_closed": {
+      "file": "props/gate_closed.png",
+      "size": [
+        32,
+        21
+      ],
+      "anchor": [
+        2,
+        20
+      ],
+      "note": "Anchor = left (hinge) post foot."
+    },
+    "gate_open": {
+      "file": "props/gate_open.png",
+      "size": [
+        32,
+        22
+      ],
+      "anchor": [
+        2,
+        20
+      ],
+      "note": "Panel swung toward the viewer. Same anchor as gate_closed, swap in place."
+    },
+    "pen_corner": {
+      "file": "props/pen_corner.png",
+      "size": [
+        46,
+        23
+      ],
+      "anchor": [
+        18,
+        17
+      ],
+      "note": "Anchor = the corner post foot; the front post stands 5 px nearer (lower)."
+    },
+    "pen_sign": {
+      "file": "props/pen_sign.png",
+      "size": [
+        16,
+        18
+      ],
+      "anchor": [
+        7,
+        17
+      ]
+    },
+    "barn": {
+      "file": "props/barn.png",
+      "size": [
+        58,
+        48
+      ],
+      "anchor": [
+        20,
+        47
+      ],
+      "note": "Close-up version (about Moss's height): use it for close-up scenes, standing on the field ground line. For the meadow band use barn_far. Windows and the windmill window use the two window-glass colours, which the night palette turns into warm lamp light."
+    },
+    "barn_far": {
+      "file": "props/barn_far.png",
+      "size": [
+        32,
+        28
+      ],
+      "anchor": [
+        12,
+        27
+      ],
+      "parallax": 0.35,
+      "ground_y": 49,
+      "note": "The barn across the meadow, for the band. It stands on the near-hills ridge: put its anchor on band y = 49 (the ridge, not the field line y = 56), move it with the near_hills layer (parallax 0.35) and draw it after far_hills and before near_hills, so the near-hill crest (y 43..50) hides the bottom rows. Keep it clear of the crest trees (x 6..36, 103..116, 144..170, 228..243 of near_hills). Window glass glows at night like the close-up barn."
+    },
+    "windmill": {
+      "file": "props/windmill.png",
+      "size": [
+        21,
+        44
+      ],
+      "anchor": [
+        10,
+        43
+      ],
+      "blade_pivot": [
+        10,
+        5
+      ],
+      "note": "Close-up version: stands on the field ground line and its sails reach the band top, so use it for close-up scenes. For the meadow band use windmill_far. Draw windmill_blades on top with its pivot on blade_pivot."
+    },
+    "windmill_blades_0": {
+      "file": "props/windmill_blades_0.png",
+      "size": [
+        31,
+        31
+      ],
+      "anchor": [
+        15,
+        15
+      ],
+      "angle": 0
+    },
+    "windmill_blades_1": {
+      "file": "props/windmill_blades_1.png",
+      "size": [
+        31,
+        31
+      ],
+      "anchor": [
+        15,
+        15
+      ],
+      "angle": 22.5
+    },
+    "windmill_blades_2": {
+      "file": "props/windmill_blades_2.png",
+      "size": [
+        31,
+        31
+      ],
+      "anchor": [
+        15,
+        15
+      ],
+      "angle": 45
+    },
+    "windmill_blades_3": {
+      "file": "props/windmill_blades_3.png",
+      "size": [
+        31,
+        31
+      ],
+      "anchor": [
+        15,
+        15
+      ],
+      "angle": 67.5
+    },
+    "windmill_far": {
+      "file": "props/windmill_far.png",
+      "size": [
+        13,
+        26
+      ],
+      "anchor": [
+        6,
+        25
+      ],
+      "parallax": 0.35,
+      "ground_y": 49,
+      "blade_pivot": [
+        6,
+        3
+      ],
+      "note": "The windmill across the meadow, for the band. It stands on the near-hills ridge: put its anchor on band y = 49 (the ridge, not the field line y = 56), move it with the near_hills layer (parallax 0.35) and draw it after far_hills and before near_hills, so the near-hill crest hides its foot. Draw windmill_far_blades on top with its pivot ([9, 9]) on blade_pivot; the sail tips reach 9 px above the hub. Keep it clear of the crest trees (x 6..36, 103..116, 144..170, 228..243 of near_hills)."
+    },
+    "windmill_far_blades_0": {
+      "file": "props/windmill_far_blades_0.png",
+      "size": [
+        19,
+        19
+      ],
+      "anchor": [
+        9,
+        9
+      ],
+      "angle": 0
+    },
+    "windmill_far_blades_1": {
+      "file": "props/windmill_far_blades_1.png",
+      "size": [
+        19,
+        19
+      ],
+      "anchor": [
+        9,
+        9
+      ],
+      "angle": 22.5
+    },
+    "windmill_far_blades_2": {
+      "file": "props/windmill_far_blades_2.png",
+      "size": [
+        19,
+        19
+      ],
+      "anchor": [
+        9,
+        9
+      ],
+      "angle": 45
+    },
+    "windmill_far_blades_3": {
+      "file": "props/windmill_far_blades_3.png",
+      "size": [
+        19,
+        19
+      ],
+      "anchor": [
+        9,
+        9
+      ],
+      "angle": 67.5
+    },
+    "stick": {
+      "file": "props/stick.png",
+      "size": [
+        14,
+        5
+      ],
+      "anchor": [
+        6,
+        4
+      ]
+    },
+    "ball": {
+      "file": "props/ball.png",
+      "size": [
+        6,
+        6
+      ],
+      "anchor": [
+        3,
+        5
+      ]
+    },
+    "water_bowl": {
+      "file": "props/water_bowl.png",
+      "size": [
+        12,
+        6
+      ],
+      "anchor": [
+        6,
+        5
+      ]
+    },
+    "food_bowl": {
+      "file": "props/food_bowl.png",
+      "size": [
+        12,
+        7
+      ],
+      "anchor": [
+        6,
+        6
+      ]
+    },
+    "sign_board": {
+      "file": "props/sign_board.png",
+      "size": [
+        28,
+        22
+      ],
+      "anchor": [
+        13,
+        21
+      ],
+      "note": "Blank face for GIF cutaway text; text_area is the clean cream face [x, y, w, h].",
+      "text_area": [
+        4,
+        4,
+        21,
+        8
+      ]
+    },
+    "grass_tuft_0": {
+      "file": "props/grass_tuft_0.png",
+      "size": [
+        11,
+        7
+      ],
+      "anchor": [
+        5,
+        6
+      ]
+    },
+    "grass_tuft_1": {
+      "file": "props/grass_tuft_1.png",
+      "size": [
+        13,
+        7
+      ],
+      "anchor": [
+        6,
+        6
+      ]
+    },
+    "grass_tuft_2": {
+      "file": "props/grass_tuft_2.png",
+      "size": [
+        8,
+        7
+      ],
+      "anchor": [
+        4,
+        6
+      ]
+    },
+    "flower_white": {
+      "file": "props/flower_white.png",
+      "size": [
+        5,
+        7
+      ],
+      "anchor": [
+        2,
+        6
+      ]
+    },
+    "flower_pink": {
+      "file": "props/flower_pink.png",
+      "size": [
+        5,
+        7
+      ],
+      "anchor": [
+        2,
+        6
+      ]
+    },
+    "flower_yellow": {
+      "file": "props/flower_yellow.png",
+      "size": [
+        5,
+        7
+      ],
+      "anchor": [
+        2,
+        6
+      ]
+    },
+    "pebble": {
+      "file": "props/pebble.png",
+      "size": [
+        6,
+        4
+      ],
+      "anchor": [
+        3,
+        3
+      ]
+    },
+    "dirt_mound": {
+      "file": "props/dirt_mound.png",
+      "size": [
+        16,
+        6
+      ],
+      "anchor": [
+        8,
+        5
+      ]
+    },
+    "dug_hole": {
+      "file": "props/dug_hole.png",
+      "size": [
+        16,
+        6
+      ],
+      "anchor": [
+        8,
+        4
+      ],
+      "note": "Pair with dirt_mound for the dig animation: hole where Moss digs, mound behind his back paws."
+    },
+    "cloud_s": {
+      "file": "props/cloud_s.png",
+      "size": [
+        17,
+        10
+      ],
+      "sky": true
+    },
+    "cloud_m": {
+      "file": "props/cloud_m.png",
+      "size": [
+        24,
+        13
+      ],
+      "sky": true
+    },
+    "cloud_l": {
+      "file": "props/cloud_l.png",
+      "size": [
+        35,
+        16
+      ],
+      "sky": true
+    },
+    "sun": {
+      "file": "props/sun.png",
+      "size": [
+        15,
+        15
+      ],
+      "sky": true
+    },
+    "moon": {
+      "file": "props/moon.png",
+      "size": [
+        13,
+        13
+      ],
+      "sky": true,
+      "tod_exempt": true
+    },
+    "star_0": {
+      "file": "props/star_0.png",
+      "size": [
+        5,
+        5
+      ],
+      "sky": true,
+      "tod_exempt": true
+    },
+    "star_1": {
+      "file": "props/star_1.png",
+      "size": [
+        5,
+        5
+      ],
+      "sky": true,
+      "tod_exempt": true
+    },
+    "star_2": {
+      "file": "props/star_2.png",
+      "size": [
+        5,
+        5
+      ],
+      "sky": true,
+      "tod_exempt": true
+    }
+  },
+  "animations": {
+    "windmill_blades": {
+      "frames": [
+        "props/windmill_blades_0.png",
+        "props/windmill_blades_1.png",
+        "props/windmill_blades_2.png",
+        "props/windmill_blades_3.png"
+      ],
+      "fps": 8,
+      "loop": true,
+      "pivot": [
+        15,
+        15
+      ],
+      "angles_deg": [
+        0,
+        22.5,
+        45,
+        67.5
+      ],
+      "note": "Four sails, so 4 frames make a seamless quarter-turn loop."
+    },
+    "windmill_far_blades": {
+      "frames": [
+        "props/windmill_far_blades_0.png",
+        "props/windmill_far_blades_1.png",
+        "props/windmill_far_blades_2.png",
+        "props/windmill_far_blades_3.png"
+      ],
+      "fps": 8,
+      "loop": true,
+      "pivot": [
+        9,
+        9
+      ],
+      "angles_deg": [
+        0,
+        22.5,
+        45,
+        67.5
+      ],
+      "note": "Sails for windmill_far (19x19 frames). Four sails, so 4 frames make a seamless quarter-turn loop."
+    },
+    "star_twinkle": {
+      "frames": [
+        "props/star_0.png",
+        "props/star_1.png",
+        "props/star_2.png"
+      ],
+      "sequence": [
+        0,
+        1,
+        2,
+        1
+      ],
+      "fps": 6,
+      "loop": true,
+      "pivot": [
+        2,
+        2
+      ],
+      "note": "Night only. Offset each star's start frame so they do not blink together."
+    }
+  },
+  "layers": {
+    "sky": {
+      "file": "layers/sky.png",
+      "size": [
+        256,
+        72
+      ],
+      "parallax": 0.0,
+      "tile_x": true,
+      "opaque_rows": [
+        0,
+        71
+      ]
+    },
+    "far_hills": {
+      "file": "layers/far_hills.png",
+      "size": [
+        256,
+        72
+      ],
+      "parallax": 0.15,
+      "tile_x": true,
+      "opaque_rows": [
+        29,
+        54
+      ]
+    },
+    "near_hills": {
+      "file": "layers/near_hills.png",
+      "size": [
+        256,
+        72
+      ],
+      "parallax": 0.35,
+      "tile_x": true,
+      "opaque_rows": [
+        28,
+        58
+      ]
+    },
+    "field": {
+      "file": "layers/field.png",
+      "size": [
+        256,
+        72
+      ],
+      "parallax": 1.0,
+      "tile_x": true,
+      "opaque_rows": [
+        54,
+        71
+      ],
+      "ground_y": 56
+    },
+    "foreground": {
+      "file": "layers/foreground.png",
+      "size": [
+        256,
+        72
+      ],
+      "parallax": 1.25,
+      "tile_x": true,
+      "opaque_rows": [
+        64,
+        71
+      ],
+      "note": "Drawn in front of the characters."
+    }
+  },
+  "time_of_day": {
+    "file": "palettes.json",
+    "times": [
+      "morning",
+      "day",
+      "golden",
+      "night"
+    ],
+    "exempt": [
+      "moon",
+      "star_0",
+      "star_1",
+      "star_2"
+    ],
+    "celestial": {
+      "day": "sun",
+      "morning": "sun (low, left)",
+      "golden": "sun (low, left)",
+      "night": "moon + stars"
+    }
+  },
+  "themes": {
+    "edge_row": {
+      "colour_key": "#8fc3e6",
+      "pattern": "checker (every other px)",
+      "rows": 1,
+      "where": "one row above the band top",
+      "note": "Optional; the band is opaque."
+    }
+  }
+}

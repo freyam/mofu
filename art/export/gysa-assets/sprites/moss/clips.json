@@ -1,0 +1,844 @@
+{
+  "turn": {
+    "file": "sprites/moss/turn.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 7,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 583,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Turns round through the 3/4 and front views. Starts facing right, ends facing left.",
+    "use": "Any change of direction. Mirror the strip to turn from left to right. Then use the mirrored strips.",
+    "file_dark": "sprites/moss/dark/turn.png"
+  },
+  "turn_away": {
+    "file": "sprites/moss/turn_away.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 7,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 583,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Turns round through the 3/4 back and back views. Starts facing right, ends facing left.",
+    "use": "A change of direction at the far side of a circle or an arc (the turn away from the viewer).",
+    "file_dark": "sprites/moss/dark/turn_away.png"
+  },
+  "circle": {
+    "file": "sprites/moss/circle.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1333,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "A trot round a small circle: right, toward the viewer, left, away. Frames 0-3 move right, 4-7 come toward the viewer (3/4, front, front, 3/4), 8-11 move left, 12-15 go away.",
+    "use": "Circle and gather: an error; gathering the sheep. The plugin moves the sprite round an ellipse (about 3 px per frame).",
+    "file_dark": "sprites/moss/dark/circle.png"
+  },
+  "look_back": {
+    "file": "sprites/moss/look_back.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 24,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 2000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Seen from behind, breathing, a tail sway. Watches the field.",
+    "use": "Watches over a long run in the background; the end of a session at dusk.",
+    "file_dark": "sprites/moss/dark/look_back.png",
+    "file_night": "sprites/moss/night/look_back.png"
+  },
+  "walk_toward": {
+    "file": "sprites/moss/walk_toward.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 667,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Walks toward the viewer, in place. Legs move in diagonal pairs.",
+    "use": "Comes forward to the user: an answer is ready, a question for the user. The plugin moves the sprite down the band by about 0.5 px per frame, or keeps it still.",
+    "file_dark": "sprites/moss/dark/walk_toward.png"
+  },
+  "walk_away": {
+    "file": "sprites/moss/walk_away.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 667,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Walks away from the viewer, in place. The tail swings with the steps.",
+    "use": "Goes back out into the field after a task. The plugin moves the sprite up the band by about 0.5 px per frame, or keeps it still.",
+    "file_dark": "sprites/moss/dark/walk_away.png"
+  },
+  "drink": {
+    "file": "sprites/moss/drink.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 667,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Drinks from the water bowl (the bowl is in the frame).",
+    "use": "A pause; after a long run.",
+    "file_dark": "sprites/moss/dark/drink.png"
+  },
+  "carry": {
+    "file": "sprites/moss/carry.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 667,
+    "speed_px_per_frame": 2.25,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Trots with a stick in the mouth.",
+    "use": "Comes back with the stick: the result of a long task arrives.",
+    "file_dark": "sprites/moss/dark/carry.png"
+  },
+  "idle": {
+    "file": "sprites/moss/idle.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 24,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 2000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Breathing, a slow tail sway and a blink.",
+    "use": "Default rest. Between turns.",
+    "file_dark": "sprites/moss/dark/idle.png",
+    "file_night": "sprites/moss/night/idle.png"
+  },
+  "walk": {
+    "file": "sprites/moss/walk.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 12,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1000,
+    "speed_px_per_frame": 0.81,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "4-beat walk: near hind, near fore, far hind, far fore.",
+    "use": "Slow moves: going to the pen, coming back.",
+    "file_dark": "sprites/moss/dark/walk.png",
+    "file_night": "sprites/moss/night/walk.png"
+  },
+  "trot": {
+    "file": "sprites/moss/trot.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 667,
+    "speed_px_per_frame": 2.25,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Diagonal trot with a happy bounce.",
+    "use": "Everyday travel while Claude works. Herding arcs (the plugin moves the sprite on the arc).",
+    "file_dark": "sprites/moss/dark/trot.png",
+    "file_night": "sprites/moss/night/trot.png"
+  },
+  "gallop": {
+    "file": "sprites/moss/gallop.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 667,
+    "speed_px_per_frame": 5.263,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Rotary gallop with one gathered suspension.",
+    "use": "Zoomies, fast runs, run off for the stick.",
+    "file_dark": "sprites/moss/dark/gallop.png"
+  },
+  "stalk": {
+    "file": "sprites/moss/stalk.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1333,
+    "speed_px_per_frame": 0.391,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Low, slow creep with a fixed stare.",
+    "use": "Long tool runs; stalking the sheep before a gather.",
+    "file_dark": "sprites/moss/dark/stalk.png"
+  },
+  "sit_down": {
+    "file": "sprites/moss/sit_down.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 6,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 500,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Stand to sit.",
+    "use": "Before a wait.",
+    "file_dark": "sprites/moss/dark/sit_down.png"
+  },
+  "sit": {
+    "file": "sprites/moss/sit.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 24,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 2000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Sitting, breathing, a tail tap and a blink.",
+    "use": "Waiting for you: a permission prompt.",
+    "file_dark": "sprites/moss/dark/sit.png",
+    "file_night": "sprites/moss/night/sit.png"
+  },
+  "sit_wait": {
+    "file": "sprites/moss/sit_wait.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 32,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 2667,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Sits and looks up, then tilts the head: \"well?\"",
+    "use": "A question or an answer that waits for you.",
+    "hold": [
+      12,
+      25
+    ],
+    "file_dark": "sprites/moss/dark/sit_wait.png"
+  },
+  "stand_up": {
+    "file": "sprites/moss/stand_up.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 5,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 417,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Sit to stand.",
+    "use": "",
+    "file_dark": "sprites/moss/dark/stand_up.png"
+  },
+  "lie_down": {
+    "file": "sprites/moss/lie_down.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 667,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Stand to lie down.",
+    "use": "",
+    "file_dark": "sprites/moss/dark/lie_down.png"
+  },
+  "lie": {
+    "file": "sprites/moss/lie.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 24,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 2000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Lying down, head up, breathing.",
+    "use": "Idle for a while.",
+    "file_dark": "sprites/moss/dark/lie.png",
+    "file_night": "sprites/moss/night/lie.png"
+  },
+  "nap": {
+    "file": "sprites/moss/nap.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 14,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 1167,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Lie to sleep: the eyes get heavy, the head goes down.",
+    "use": "",
+    "file_dark": "sprites/moss/dark/nap.png",
+    "file_night": "sprites/moss/night/nap.png"
+  },
+  "sleep": {
+    "file": "sprites/moss/sleep.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 16,
+    "fps": 8,
+    "loop": true,
+    "duration_ms": 2000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Curled asleep, slow breathing, z's float up. 8 fps ambient.",
+    "use": "Long idle, night, after the session ends.",
+    "file_dark": "sprites/moss/dark/sleep.png",
+    "file_night": "sprites/moss/night/sleep.png"
+  },
+  "wake_up": {
+    "file": "sprites/moss/wake_up.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 15,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 1250,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Sleep to stand: eyes open, head up, gets up.",
+    "use": "A new prompt after a long idle.",
+    "file_dark": "sprites/moss/dark/wake_up.png",
+    "file_night": "sprites/moss/night/wake_up.png"
+  },
+  "crouch_down": {
+    "file": "sprites/moss/crouch_down.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 5,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 417,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Stand into the eye.",
+    "use": "",
+    "file_dark": "sprites/moss/dark/crouch_down.png"
+  },
+  "the_eye": {
+    "file": "sprites/moss/the_eye.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1333,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "The eye: the herding crouch and stare. Only the breath and the tail tip move.",
+    "use": "Focus: Claude reads files or thinks. Also before a gather.",
+    "file_dark": "sprites/moss/dark/the_eye.png"
+  },
+  "play_bow": {
+    "file": "sprites/moss/play_bow.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1333,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Front down, rump up, tail going. \"Let's play!\"",
+    "use": "A task done fast; the start of a session.",
+    "hold": [
+      4,
+      15
+    ],
+    "file_dark": "sprites/moss/dark/play_bow.png"
+  },
+  "wag_slow": {
+    "file": "sprites/moss/wag_slow.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 12,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "A slow, content tail wag.",
+    "use": "Calm good news.",
+    "file_dark": "sprites/moss/dark/wag_slow.png"
+  },
+  "wag": {
+    "file": "sprites/moss/wag.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 667,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "A happy wag.",
+    "use": "A tool call works.",
+    "file_dark": "sprites/moss/dark/wag.png"
+  },
+  "wag_fast": {
+    "file": "sprites/moss/wag_fast.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 4,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 333,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "A very fast wag with a rump wiggle.",
+    "use": "Tests pass; a big win.",
+    "file_dark": "sprites/moss/dark/wag_fast.png"
+  },
+  "tilt": {
+    "file": "sprites/moss/tilt.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 18,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1500,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Alert, then a head tilt: \"hm?\"",
+    "use": "Claude asks a question. An error that needs a look.",
+    "hold": [
+      4,
+      14
+    ],
+    "file_dark": "sprites/moss/dark/tilt.png"
+  },
+  "bark": {
+    "file": "sprites/moss/bark.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 667,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {
+      "2": "bark"
+    },
+    "notes": "One bark with a small recoil. The sound event is on frame 2.",
+    "use": "Done: the turn ends. A sheep gets away.",
+    "file_dark": "sprites/moss/dark/bark.png"
+  },
+  "blep": {
+    "file": "sprites/moss/blep.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 24,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 2000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "The tongue pops out and stays a moment.",
+    "use": "Just because. Rare idle variety.",
+    "file_dark": "sprites/moss/dark/blep.png"
+  },
+  "happy_hop": {
+    "file": "sprites/moss/happy_hop.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 10,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 833,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "A little hop on the spot with a heart.",
+    "use": "Tests pass. You say thanks.",
+    "file_dark": "sprites/moss/dark/happy_hop.png"
+  },
+  "shake": {
+    "file": "sprites/moss/shake.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 13,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 1083,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "A full-body shake with flying drops.",
+    "use": "Shakes off an error. After a drink or a dig.",
+    "file_dark": "sprites/moss/dark/shake.png"
+  },
+  "sneeze": {
+    "file": "sprites/moss/sneeze.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 10,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 833,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Build-up, a tiny sneeze, then a blep.",
+    "use": "Dust: a big search or a long log.",
+    "file_dark": "sprites/moss/dark/sneeze.png"
+  },
+  "sniff": {
+    "file": "sprites/moss/sniff.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 12,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Nose to the ground, sniffing.",
+    "use": "Search and grep.",
+    "file_dark": "sprites/moss/dark/sniff.png"
+  },
+  "dig": {
+    "file": "sprites/moss/dig.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 667,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Front paws dig in turn; dirt flies back.",
+    "use": "Deep work: a long build or a refactor.",
+    "file_dark": "sprites/moss/dark/dig.png"
+  },
+  "jump": {
+    "file": "sprites/moss/jump.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 14,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 1167,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "A fence jump on the spot: crouch, take-off, arc, land.",
+    "use": "Clears a blocker. Plays over a fence prop; the plugin moves the sprite about 2 px per airborne frame.",
+    "file_dark": "sprites/moss/dark/jump.png"
+  },
+  "stretch": {
+    "file": "sprites/moss/stretch.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 21,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 1750,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "A big front stretch, then a back stretch.",
+    "use": "The start of a session. Wake up.",
+    "file_dark": "sprites/moss/dark/stretch.png"
+  },
+  "spin": {
+    "file": "sprites/moss/spin.png",
+    "frame": {
+      "w": 80,
+      "h": 64
+    },
+    "frames": 12,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 1000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 40,
+      "y": 61
+    },
+    "events": {},
+    "notes": "Victory spin: two hop-turns, back to facing right.",
+    "use": "A big success: a PR merged, all tests green.",
+    "file_dark": "sprites/moss/dark/spin.png"
+  }
+}

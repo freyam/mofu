@@ -1,0 +1,23 @@
+__pycache__/
+*.pyc
+node_modules/
+*.tmp
+.DS_Store
+
+# Local settings and secrets stay out of the repo
+.env
+config.json
+
+# Written by Claude Code when it loads the mod (editor types)
+plugin/.claude-plugin/types/
+plugin/tsconfig.json
+
+# The launch film is built by art/pipeline/video and shared as a file
+launch/
+
+# What art/draw.py makes from the pictures of a character
+characters/*/*.char
+characters/*/preview.gif
+
+# The side bar is built by vscode-panel/build.py and is a file of the release
+*.vsix

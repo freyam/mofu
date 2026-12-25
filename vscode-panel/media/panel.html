@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src {{csp}} data:; style-src 'nonce-{{nonce}}'; script-src 'nonce-{{nonce}}'">
+<style nonce="{{nonce}}">
+  /* Pixel art: whole-number scale only. Yellow #ffc94a is the cursor of Mofu. */
+  body { padding: 12px 14px 20px; margin: 0; color: var(--vscode-foreground); font: var(--vscode-font-size)/1.45 var(--vscode-font-family); }
+  button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; }
+  button:focus-visible { outline: 2px solid var(--vscode-focusBorder); outline-offset: 2px; }
+  img, canvas { image-rendering: pixelated; }
+  [hidden] { display: none !important; }
+  #planet { display: block; width: 100%; max-width: 560px; aspect-ratio: 1; border-radius: 10px; background: #0b1029; touch-action: pan-y; cursor: grab; transition: filter .3s; }
+  h1 { margin: 12px 0 0; font-size: 1.25em; font-weight: 600; }
+  #about { margin: 2px 0 14px; color: var(--vscode-descriptionForeground); min-height: 1.45em; }
+  h2 { margin: 18px 0 8px; font-size: 1em; font-weight: 600; }
+  .cast { display: grid; grid-template-columns: repeat(auto-fill, minmax(72px, 1fr)); gap: 6px; }
+  .one { display: grid; justify-items: center; gap: 3px; padding: 6px 4px 5px; border-radius: 8px; background: var(--vscode-list-hoverBackground); border: 2px solid transparent; }
+  .one:hover { background: var(--vscode-list-inactiveSelectionBackground); }
+  .one[aria-checked="true"] { border-color: #ffc94a; background: var(--vscode-list-inactiveSelectionBackground); }
+  .one .frame { height: 38px; display: flex; align-items: flex-end; }
+  .one span { max-width: 100%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+  .cursor { width: 5px; height: 19px; margin-bottom: 8px; background: #ffc94a; animation: blink 1.1s steps(1) infinite; }
+  @keyframes blink { 55% { opacity: 0 } }
+  .row { display: flex; align-items: center; justify-content: space-between; width: 100%; margin-top: 16px; padding: 10px 0; border-top: 1px solid var(--vscode-widget-border, var(--vscode-panel-border)); text-align: left; }
+  .switch { flex: none; width: 36px; height: 20px; border-radius: 10px; background: var(--vscode-input-background); border: 1px solid var(--vscode-checkbox-border, var(--vscode-descriptionForeground)); position: relative; box-sizing: border-box; }
+  .switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 14px; height: 14px; border-radius: 7px; background: var(--vscode-descriptionForeground); transition: transform .15s; }
+  [aria-checked="true"] > .switch { background: #ffc94a; border-color: #ffc94a; }
+  [aria-checked="true"] > .switch::after { transform: translateX(16px); background: #2a2230; }
+  #missing { margin-bottom: 14px; padding: 10px 12px; border-radius: 8px; background: var(--vscode-textBlockQuote-background); }
+  #missing code { display: block; margin: 6px 0 8px; font-family: var(--vscode-editor-font-family); font-size: .92em; overflow-wrap: anywhere; user-select: all; }
+  .action { padding: 4px 10px; border-radius: 4px; background: var(--vscode-button-background); color: var(--vscode-button-foreground); }
+  @media (prefers-reduced-motion: reduce) { .cursor { animation: none } .switch::after { transition: none } }
+</style>
+</head>
+<body>
+  <div id="missing" hidden>The animals need the Mofu plugin. Run this in a terminal, and start a new session:
+    <code>{{install}}</code><button class="action" id="copy">Copy the line</button></div>
+  <canvas id="planet" role="img" aria-label="A small planet with seven lands. Turn it, or pick a name below."></canvas>
+  <h1 id="name"></h1>
+  <p id="about"></p>
+  <div id="everyone" role="radiogroup" aria-label="Who keeps you company?">
+    <div class="cast" id="seven"></div>
+    <h2 id="moons">Your moons</h2>
+    <div class="cast" id="yours"></div>
+  </div>
+  <button class="row" id="seen" role="switch"><span>Show above the prompt</span><i class="switch"></i></button>
+<script nonce="{{nonce}}">{{planet}}</script>
+<script nonce="{{nonce}}">
+const vs = acquireVsCodeApi(), $ = (s) => document.querySelector(s), MEDIA = "{{media}}";
+let now = null;
+const planet = makePlanet($("#planet"), MEDIA, (id) => vs.postMessage({ type: "pick", id }));
+
+// A face is rows of letters, one letter for each colour.
+function draw(face, k) {
+  const c = document.createElement("canvas");
+  c.width = face.w; c.height = face.h;
+  c.style.width = face.w * k + "px"; c.style.height = face.h * k + "px";
+  const g = c.getContext("2d");
+  face.rows.forEach((row, y) => [...row].forEach((ch, x) => {
+    if (ch === ".") return;
+    g.fillStyle = "#" + (face.colours[ch.charCodeAt(0) - 65] || 0).toString(16).padStart(6, "0");
+    g.fillRect(x, y, 1, 1);
+  }));
+  return c;
+}
+
+function tile(c, isOn) {
+  const b = document.createElement("button"), f = document.createElement("div"), n = document.createElement("span");
+  b.className = "one"; f.className = "frame"; n.textContent = c.name;
+  const face = (isOn && c.smile) || c.face;
+  if (face) f.append(draw(face, 1));
+  b.append(f, n);
+  b.setAttribute("role", "radio"); b.setAttribute("aria-checked", String(isOn));
+  b.tabIndex = isOn ? 0 : -1;
+  b.dataset.id = c.id;
+  b.onclick = () => vs.postMessage({ type: "pick", id: c.id });
+  return b;
+}
+
+function show(s) {
+  const same = JSON.stringify(s) === JSON.stringify(now), had = document.activeElement?.dataset?.id;
+  if (same) return;
+  now = s;
+  const on = s.cast.find((c) => c.id === s.character) || s.cast[0];
+  $("#missing").hidden = s.isInstalled;
+  $("#name").textContent = on.name;
+  $("#about").textContent = on.about;
+  planet.people(s.cast.map((c) => ({ ...c })), s.map);
+  planet.choose(on.id);
+  planet.sleep(s.isHidden);
+  const own = document.createElement("button"), f = document.createElement("div"), cur = document.createElement("i"), n = document.createElement("span");
+  own.className = "one"; f.className = "frame"; cur.className = "cursor"; n.textContent = "Draw one";
+  f.append(cur); own.append(f, n);
+  own.onclick = () => vs.postMessage({ type: "draw" });
+  const tiles = (isOwn) => s.cast.filter((c) => Boolean(c.isOwn) === isOwn).map((c) => tile(c, c.id === on.id));
+  $("#seven").replaceChildren(...tiles(false));
+  $("#yours").replaceChildren(...tiles(true), own);
+  if (had) $(`[data-id="${on.id}"].one`)?.focus();
+  $("#seen").setAttribute("aria-checked", String(!s.isHidden));
+}
+
+$("#everyone").addEventListener("keydown", (e) => {
+  const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[e.key];
+  if (!step || !now) return;
+  e.preventDefault();
+  const i = now.cast.findIndex((c) => c.id === now.character), n = now.cast.length;
+  vs.postMessage({ type: "pick", id: now.cast[(i + step + n) % n].id });
+});
+$("#seen").onclick = () => vs.postMessage({ type: "hide", isHidden: !now.isHidden });
+$("#copy").onclick = () => vs.postMessage({ type: "copy" });
+addEventListener("message", (e) => show(e.data));
+vs.postMessage({ type: "ready" });
+</script>
+</body>
+</html>

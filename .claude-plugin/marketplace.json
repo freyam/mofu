@@ -1,0 +1,14 @@
+{
+  "name": "mofu",
+  "owner": {
+    "name": "Frey"
+  },
+  "description": "Mofu: company above your prompt",
+  "plugins": [
+    {
+      "name": "mofu",
+      "source": "./plugin",
+      "description": "Seven pixel-art animals above your prompt that act out what Claude is doing"
+    }
+  ]
+}

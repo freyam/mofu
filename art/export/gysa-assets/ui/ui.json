@@ -1,0 +1,168 @@
+{
+  "chip-light-example.png": {
+    "w": 61,
+    "h": 13,
+    "note": "caption chip example"
+  },
+  "chip-light-example2.png": {
+    "w": 61,
+    "h": 13,
+    "note": "caption chip example"
+  },
+  "chip-light-9slice.png": {
+    "w": 15,
+    "h": 13,
+    "note": "9-slice source: caps 7 px each side, the middle column stretches",
+    "slice": {
+      "left": 7,
+      "right": 7,
+      "top": 0,
+      "bottom": 0
+    }
+  },
+  "toast-light-example.png": {
+    "w": 144,
+    "h": 30,
+    "note": "toast example"
+  },
+  "toast-light-9slice.png": {
+    "w": 30,
+    "h": 30,
+    "note": "9-slice source: 5 px corners",
+    "slice": {
+      "left": 5,
+      "right": 5,
+      "top": 5,
+      "bottom": 5
+    }
+  },
+  "debrief-light-example.png": {
+    "w": 168,
+    "h": 78,
+    "note": "debrief card example, 168x78"
+  },
+  "debrief-light-blank.png": {
+    "w": 168,
+    "h": 78,
+    "note": "debrief card art without text: draw the title at (8, 3) in Chunky #fffaf2, lines from (8, 21) every 12 px in Mini"
+  },
+  "chip-dark-example.png": {
+    "w": 61,
+    "h": 13,
+    "note": "caption chip example"
+  },
+  "chip-dark-example2.png": {
+    "w": 61,
+    "h": 13,
+    "note": "caption chip example"
+  },
+  "chip-dark-9slice.png": {
+    "w": 15,
+    "h": 13,
+    "note": "9-slice source: caps 7 px each side, the middle column stretches",
+    "slice": {
+      "left": 7,
+      "right": 7,
+      "top": 0,
+      "bottom": 0
+    }
+  },
+  "toast-dark-example.png": {
+    "w": 144,
+    "h": 30,
+    "note": "toast example"
+  },
+  "toast-dark-9slice.png": {
+    "w": 30,
+    "h": 30,
+    "note": "9-slice source: 5 px corners",
+    "slice": {
+      "left": 5,
+      "right": 5,
+      "top": 5,
+      "bottom": 5
+    }
+  },
+  "debrief-dark-example.png": {
+    "w": 168,
+    "h": 78,
+    "note": "debrief card example, 168x78"
+  },
+  "debrief-dark-blank.png": {
+    "w": 168,
+    "h": 78,
+    "note": "debrief card art without text: draw the title at (8, 3) in Chunky #fffaf2, lines from (8, 21) every 12 px in Mini"
+  },
+  "spinner-paws.png": {
+    "w": 208,
+    "h": 8,
+    "note": "paw spinner strip",
+    "frame": {
+      "w": 26,
+      "h": 8
+    },
+    "frames": 8,
+    "fps": 8,
+    "loop": true
+  },
+  "reactions/neutral.png": {
+    "w": 33,
+    "h": 27,
+    "note": "mid-reply reaction bust: neutral"
+  },
+  "reactions/happy.png": {
+    "w": 33,
+    "h": 27,
+    "note": "mid-reply reaction bust: happy"
+  },
+  "reactions/alert.png": {
+    "w": 33,
+    "h": 27,
+    "note": "mid-reply reaction bust: alert"
+  },
+  "reactions/tilt.png": {
+    "w": 33,
+    "h": 27,
+    "note": "mid-reply reaction bust: tilt"
+  },
+  "reactions/sleepy.png": {
+    "w": 33,
+    "h": 27,
+    "note": "mid-reply reaction bust: sleepy"
+  },
+  "reactions/blep.png": {
+    "w": 33,
+    "h": 27,
+    "note": "mid-reply reaction bust: blep"
+  },
+  "reactions/stare.png": {
+    "w": 33,
+    "h": 27,
+    "note": "mid-reply reaction bust: stare"
+  },
+  "reactions/pant.png": {
+    "w": 33,
+    "h": 27,
+    "note": "mid-reply reaction bust: pant"
+  },
+  "reactions/bark.png": {
+    "w": 33,
+    "h": 27,
+    "note": "mid-reply reaction bust: bark"
+  },
+  "reactions/squint.png": {
+    "w": 33,
+    "h": 27,
+    "note": "mid-reply reaction bust: squint"
+  },
+  "reactions/asleep.png": {
+    "w": 33,
+    "h": 27,
+    "note": "mid-reply reaction bust: asleep"
+  },
+  "kennel-header.png": {
+    "w": 128,
+    "h": 48,
+    "note": "kennel pane header art, 128x48"
+  }
+}

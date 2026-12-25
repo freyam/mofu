@@ -1,0 +1,12 @@
+[project]
+name = "gysa-art"
+version = "1.0.0"
+description = "The GYSA art pipeline: Moss the border collie, the pup, the sheep, the meadow, fonts and brand, built from code"
+license = "MIT"
+requires-python = ">=3.13"
+dependencies = [
+    "fonttools>=4.69.1",
+    "numpy>=2.5.5",
+    "pillow>=13.0.0",
+    "scipy>=1.18.1",
+]

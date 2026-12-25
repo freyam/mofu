@@ -1,0 +1,206 @@
+{
+  "hop_in": {
+    "file": "sprites/sheep/hop_in.png",
+    "frame": {
+      "w": 56,
+      "h": 48
+    },
+    "frames": 14,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 1167,
+    "speed_px_per_frame": 0.0,
+    "facing": "left",
+    "anchor": {
+      "x": 29,
+      "y": 45
+    },
+    "events": {},
+    "notes": "Two steps, a hop over the gate sill (moves 4 px left inside the frame), lands, a happy blink.",
+    "use": "A sheep enters the pen: a task is done. Put the frame so the hop crosses the gate sill."
+  },
+  "idle": {
+    "file": "sprites/sheep/idle.png",
+    "frame": {
+      "w": 56,
+      "h": 48
+    },
+    "frames": 24,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 2000,
+    "speed_px_per_frame": 0.0,
+    "facing": "left",
+    "anchor": {
+      "x": 29,
+      "y": 45
+    },
+    "events": {},
+    "notes": "Breathing and a blink.",
+    "use": "Sheep waiting in the field or the pen.",
+    "file_night": "sprites/sheep/night/idle.png"
+  },
+  "graze": {
+    "file": "sprites/sheep/graze.png",
+    "frame": {
+      "w": 56,
+      "h": 48
+    },
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1333,
+    "speed_px_per_frame": 0.0,
+    "facing": "left",
+    "anchor": {
+      "x": 29,
+      "y": 45
+    },
+    "events": {},
+    "notes": "Head down in the grass, chewing.",
+    "use": "Idle sheep. A file read in the background.",
+    "file_night": "sprites/sheep/night/graze.png"
+  },
+  "walk": {
+    "file": "sprites/sheep/walk.png",
+    "frame": {
+      "w": 56,
+      "h": 48
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 667,
+    "speed_px_per_frame": -0.536,
+    "facing": "left",
+    "anchor": {
+      "x": 29,
+      "y": 45
+    },
+    "events": {},
+    "notes": "A slow waddle on stubby legs. Moves left.",
+    "use": "Sheep that wander; sheep that walk into the pen.",
+    "file_night": "sprites/sheep/night/walk.png"
+  },
+  "run": {
+    "file": "sprites/sheep/run.png",
+    "frame": {
+      "w": 56,
+      "h": 48
+    },
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 500,
+    "speed_px_per_frame": -1.5,
+    "facing": "left",
+    "anchor": {
+      "x": 29,
+      "y": 45
+    },
+    "events": {},
+    "notes": "A bouncy run. Moves left.",
+    "use": "Sheep herded by Moss; the named sheep running off."
+  },
+  "scatter": {
+    "file": "sprites/sheep/scatter.png",
+    "frame": {
+      "w": 56,
+      "h": 48
+    },
+    "frames": 8,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 667,
+    "speed_px_per_frame": 0.0,
+    "facing": "left",
+    "anchor": {
+      "x": 29,
+      "y": 45
+    },
+    "events": {},
+    "notes": "Startled: a boing in the air, then a dash. Then play run.",
+    "use": "A sheep gets away: an error or a new bug."
+  },
+  "named_idle": {
+    "file": "sprites/sheep/named_idle.png",
+    "frame": {
+      "w": 56,
+      "h": 48
+    },
+    "frames": 24,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 2000,
+    "speed_px_per_frame": 0.0,
+    "facing": "left",
+    "anchor": {
+      "x": 29,
+      "y": 45
+    },
+    "events": {},
+    "notes": "Breathing and a blink.",
+    "use": "Sheep waiting in the field or the pen.",
+    "file_night": "sprites/sheep/night/named_idle.png"
+  },
+  "named_graze": {
+    "file": "sprites/sheep/named_graze.png",
+    "frame": {
+      "w": 56,
+      "h": 48
+    },
+    "frames": 16,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1333,
+    "speed_px_per_frame": 0.0,
+    "facing": "left",
+    "anchor": {
+      "x": 29,
+      "y": 45
+    },
+    "events": {},
+    "notes": "Head down in the grass, chewing.",
+    "use": "Idle sheep. A file read in the background."
+  },
+  "named_run": {
+    "file": "sprites/sheep/named_run.png",
+    "frame": {
+      "w": 56,
+      "h": 48
+    },
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 500,
+    "speed_px_per_frame": -1.5,
+    "facing": "left",
+    "anchor": {
+      "x": 29,
+      "y": 45
+    },
+    "events": {},
+    "notes": "A bouncy run. Moves left.",
+    "use": "Sheep herded by Moss; the named sheep running off."
+  },
+  "escape": {
+    "file": "sprites/sheep/escape.png",
+    "frame": {
+      "w": 56,
+      "h": 48
+    },
+    "frames": 17,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1417,
+    "speed_px_per_frame": -1.5,
+    "facing": "left",
+    "anchor": {
+      "x": 29,
+      "y": 45
+    },
+    "events": {},
+    "notes": "The named sheep (red bow) hops and runs off.",
+    "use": "A bug that comes back."
+  }
+}

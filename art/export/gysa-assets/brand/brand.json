@@ -1,0 +1,173 @@
+{
+  "mark-16-ink.png": {
+    "w": 16,
+    "h": 16,
+    "note": "one-colour mark, ink"
+  },
+  "mark-16-white.png": {
+    "w": 16,
+    "h": 16,
+    "note": "one-colour mark, white"
+  },
+  "mark-16-red.png": {
+    "w": 16,
+    "h": 16,
+    "note": "one-colour mark, red"
+  },
+  "mark-16.svg": {
+    "w": 16,
+    "h": 16,
+    "chars": 504,
+    "note": "one-colour mark, fill=currentColor (activity bar)"
+  },
+  "mark-24-ink.png": {
+    "w": 24,
+    "h": 24,
+    "note": "one-colour mark, ink"
+  },
+  "mark-24-white.png": {
+    "w": 24,
+    "h": 24,
+    "note": "one-colour mark, white"
+  },
+  "mark-24-red.png": {
+    "w": 24,
+    "h": 24,
+    "note": "one-colour mark, red"
+  },
+  "mark-24.svg": {
+    "w": 24,
+    "h": 24,
+    "chars": 719,
+    "note": "one-colour mark, fill=currentColor (activity bar)"
+  },
+  "mark-32-ink.png": {
+    "w": 32,
+    "h": 32,
+    "note": "the 16 px mark at 2x"
+  },
+  "icon-32.png": {
+    "w": 32,
+    "h": 32,
+    "note": "app icon: Moss from the side on a sky tile"
+  },
+  "icon-64.png": {
+    "w": 64,
+    "h": 64,
+    "note": "app icon: Moss from the side on a sky tile, the 32 px icon at 2x"
+  },
+  "icon-128.png": {
+    "w": 128,
+    "h": 128,
+    "note": "app icon: Moss from the side on a sky tile, the 32 px icon at 4x"
+  },
+  "icon-256.png": {
+    "w": 256,
+    "h": 256,
+    "note": "app icon: Moss from the side on a sky tile, the 32 px icon at 8x"
+  },
+  "icon.svg": {
+    "w": 32,
+    "h": 32,
+    "chars": 3197,
+    "note": "app icon, pixel SVG"
+  },
+  "moss-head.png": {
+    "w": 32,
+    "h": 32,
+    "note": "the logo head without a tile, 32x32"
+  },
+  "moss-head-8x.png": {
+    "w": 256,
+    "h": 256,
+    "note": "the logo head at 8x"
+  },
+  "moss-sticker.png": {
+    "w": 34,
+    "h": 34,
+    "note": "the logo head with a cream rim, 34x34"
+  },
+  "moss.svg": {
+    "w": 32,
+    "h": 32,
+    "chars": 1967,
+    "note": "the logo head, pixel SVG"
+  },
+  "logo128.png": {
+    "w": 128,
+    "h": 128,
+    "note": "the app icon at 4x, for the VS Code extension"
+  },
+  "moss-side.png": {
+    "w": 80,
+    "h": 64,
+    "note": "Moss standing, side view, 80x64 frame"
+  },
+  "moss-back.png": {
+    "w": 64,
+    "h": 52,
+    "note": "Moss sitting, back view, 64x52"
+  },
+  "moss-front-stand.png": {
+    "w": 80,
+    "h": 64,
+    "note": "Moss standing, front view, 80x64 frame"
+  },
+  "moss-back-stand.png": {
+    "w": 80,
+    "h": 64,
+    "note": "Moss standing, back view, 80x64 frame"
+  },
+  "moss-front34-stand.png": {
+    "w": 80,
+    "h": 64,
+    "note": "Moss standing, 3/4 front view (faces right), 80x64 frame"
+  },
+  "moss-back34-stand.png": {
+    "w": 80,
+    "h": 64,
+    "note": "Moss standing, 3/4 back view (faces right), 80x64 frame"
+  },
+  "wordmark-gysa.png": {
+    "w": 48,
+    "h": 16,
+    "note": "mark + 'gysa' lockup, ink"
+  },
+  "wordmark-gysa-4x.png": {
+    "w": 192,
+    "h": 64,
+    "note": "lockup at 4x"
+  },
+  "wordmark-gysa-light.png": {
+    "w": 48,
+    "h": 16,
+    "note": "lockup for dark backgrounds"
+  },
+  "wordmark-gysa.svg": {
+    "w": 48,
+    "h": 16,
+    "chars": 1033,
+    "note": "lockup, currentColor"
+  },
+  "wordmark-moss.png": {
+    "w": 52,
+    "h": 16,
+    "note": "mark + 'moss' lockup, ink"
+  },
+  "wordmark-moss-4x.png": {
+    "w": 208,
+    "h": 64,
+    "note": "lockup at 4x"
+  },
+  "wordmark-moss-light.png": {
+    "w": 52,
+    "h": 16,
+    "note": "lockup for dark backgrounds"
+  },
+  "wordmark-moss.svg": {
+    "w": 52,
+    "h": 16,
+    "chars": 1018,
+    "note": "lockup, currentColor"
+  }
+}

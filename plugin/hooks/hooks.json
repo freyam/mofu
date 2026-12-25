@@ -1,0 +1,6 @@
+{
+  "description": "Mofu: company above the prompt",
+  "modules": [
+    "./register.tsx"
+  ]
+}

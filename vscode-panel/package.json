@@ -1,0 +1,66 @@
+{
+  "name": "mofu",
+  "displayName": "Mofu",
+  "description": "Pick who keeps you company above the Claude Code prompt.",
+  "version": "1.0.0",
+  "publisher": "freymehta",
+  "license": "MIT",
+  "icon": "media/logo128.png",
+  "engines": {
+    "vscode": "^1.94.0"
+  },
+  "extensionKind": [
+    "workspace"
+  ],
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "main": "./extension.js",
+  "scripts": {
+    "vscode:uninstall": "node ./uninstall"
+  },
+  "contributes": {
+    "viewsContainers": {
+      "activitybar": [
+        {
+          "id": "mofu",
+          "title": "Mofu",
+          "icon": "media/mofu-mark.svg"
+        }
+      ]
+    },
+    "views": {
+      "mofu": [
+        {
+          "type": "webview",
+          "id": "mofu.view",
+          "name": "Who keeps you company?"
+        }
+      ]
+    },
+    "commands": [
+      {
+        "command": "mofu.show",
+        "title": "Mofu: Pick Who Keeps You Company"
+      },
+      {
+        "command": "mofu.toggle",
+        "title": "Mofu: Show or Hide Above the Prompt"
+      }
+    ],
+    "configuration": {
+      "title": "Mofu",
+      "properties": {
+        "mofu.smallAnimal": {
+          "type": "boolean",
+          "default": false,
+          "scope": "application",
+          "description": "Show a small animal beside the working word in the Claude Code chat, without a box and without the \"From the mofu plugin\" label. For this, Mofu adds a few style rules to the Claude Code extension on this computer. Mofu asks once before it does. Turn it off to take them out again."
+        }
+      }
+    }
+  }
+}

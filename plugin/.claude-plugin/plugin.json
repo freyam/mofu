@@ -1,0 +1,17 @@
+{
+  "name": "mofu",
+  "displayName": "Mofu",
+  "version": "1.0.0",
+  "description": "Never wait alone. Seven pixel-art animals live above your prompt. Pick one, and it acts out what Claude is doing.",
+  "author": {
+    "name": "Frey"
+  },
+  "license": "MIT",
+  "keywords": [
+    "mofu",
+    "companion",
+    "animals",
+    "pixel art"
+  ],
+  "types": "./types/index.d.ts"
+}

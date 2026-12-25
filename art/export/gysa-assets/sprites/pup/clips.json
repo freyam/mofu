@@ -1,0 +1,155 @@
+{
+  "herd": {
+    "file": "sprites/pup/herd.png",
+    "frame": {
+      "w": 56,
+      "h": 44
+    },
+    "frames": 12,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 1000,
+    "speed_px_per_frame": 1.133,
+    "facing": "right",
+    "anchor": {
+      "x": 28,
+      "y": 41
+    },
+    "events": {
+      "8": "yip"
+    },
+    "notes": "A low, keen trot with the head down, and a yip on frame 8.",
+    "use": "Helps Moss herd: follows the sheep on the arc. The plugin moves the sprite.",
+    "file_dark": "sprites/pup/dark/herd.png"
+  },
+  "idle": {
+    "file": "sprites/pup/idle.png",
+    "frame": {
+      "w": 56,
+      "h": 44
+    },
+    "frames": 24,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 2000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 28,
+      "y": 41
+    },
+    "events": {},
+    "notes": "The pup breathes, sways and blinks.",
+    "use": "Rest, beside Moss.",
+    "file_dark": "sprites/pup/dark/idle.png",
+    "file_night": "sprites/pup/night/idle.png"
+  },
+  "walk": {
+    "file": "sprites/pup/walk.png",
+    "frame": {
+      "w": 56,
+      "h": 44
+    },
+    "frames": 10,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 833,
+    "speed_px_per_frame": 0.437,
+    "facing": "right",
+    "anchor": {
+      "x": 28,
+      "y": 41
+    },
+    "events": {},
+    "notes": "A short-legged puppy walk.",
+    "use": "",
+    "file_dark": "sprites/pup/dark/walk.png",
+    "file_night": "sprites/pup/night/walk.png"
+  },
+  "trot": {
+    "file": "sprites/pup/trot.png",
+    "frame": {
+      "w": 56,
+      "h": 44
+    },
+    "frames": 6,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 500,
+    "speed_px_per_frame": 1.36,
+    "facing": "right",
+    "anchor": {
+      "x": 28,
+      "y": 41
+    },
+    "events": {},
+    "notes": "A bouncy puppy trot.",
+    "use": "Follows Moss. Herds (the plugin moves the sprite on the arc).",
+    "file_dark": "sprites/pup/dark/trot.png"
+  },
+  "sit": {
+    "file": "sprites/pup/sit.png",
+    "frame": {
+      "w": 56,
+      "h": 44
+    },
+    "frames": 24,
+    "fps": 12,
+    "loop": true,
+    "duration_ms": 2000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 28,
+      "y": 41
+    },
+    "events": {},
+    "notes": "Sits, a tail tap, a blink.",
+    "use": "Waits with Moss.",
+    "file_dark": "sprites/pup/dark/sit.png",
+    "file_night": "sprites/pup/night/sit.png"
+  },
+  "sleep": {
+    "file": "sprites/pup/sleep.png",
+    "frame": {
+      "w": 56,
+      "h": 44
+    },
+    "frames": 16,
+    "fps": 8,
+    "loop": true,
+    "duration_ms": 2000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 28,
+      "y": 41
+    },
+    "events": {},
+    "notes": "Asleep, slow breathing. 8 fps ambient.",
+    "use": "Night and long idle.",
+    "file_dark": "sprites/pup/dark/sleep.png",
+    "file_night": "sprites/pup/night/sleep.png"
+  },
+  "tumble": {
+    "file": "sprites/pup/tumble.png",
+    "frame": {
+      "w": 56,
+      "h": 44
+    },
+    "frames": 12,
+    "fps": 12,
+    "loop": false,
+    "duration_ms": 1000,
+    "speed_px_per_frame": 0.0,
+    "facing": "right",
+    "anchor": {
+      "x": 28,
+      "y": 41
+    },
+    "events": {},
+    "notes": "Trips over its own paws, flops, bounces up happy.",
+    "use": "An error, but cute: a failed build that is easy to fix.",
+    "file_dark": "sprites/pup/dark/tumble.png"
+  }
+}

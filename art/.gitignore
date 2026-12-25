@@ -1,0 +1,15 @@
+# Python and uv
+.venv/
+__pycache__/
+*.pyc
+
+# Intermediate build output (build_pack.py makes it again)
+build/
+
+# Scratch output of the sketch and review scripts
+sheets/
+renders/
+*.tmp
+
+# Paid study references, if any are ever bought: never commit, never a pipeline input
+reference/

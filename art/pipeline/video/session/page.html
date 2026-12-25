@@ -1,0 +1,167 @@
+<!doctype html><meta charset="utf-8">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0b1029 url(space.png);overflow:hidden;width:1920px;height:1080px}
+#win{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0;background:#1e1e1e;overflow:hidden;border-radius:var(--round,0);box-shadow:0 60px 160px #000c,0 0 0 2px #ffffff1c;color:#d4d4d4;font:33px/1.4 "Ubuntu Sans",Ubuntu,"Segoe UI",sans-serif}
+/* the title bar of Ubuntu: the name in the middle, three round buttons on the right */
+#title{position:absolute;inset:0 0 auto 0;height:58px;background:#2c2c2c;border-bottom:2px solid #1a1a1a;text-align:center;line-height:56px;font-weight:700;font-size:26px;color:#f2f2f2}
+#title i{position:absolute;top:12px;width:34px;height:34px;border-radius:17px;background:#444}
+#title i::before,#title i::after{content:"";position:absolute;background:#f2f2f2}
+#title .a{right:112px}#title .a::before{left:10px;right:10px;top:21px;height:2.4px}
+#title .b{right:66px}#title .b::before{inset:10.5px;background:none;border:2.4px solid #f2f2f2}
+#title .c{right:20px}#title .c::before,#title .c::after{left:9px;right:9px;top:15.8px;height:2.4px;transform:rotate(45deg)}#title .c::after{transform:rotate(-45deg)}
+#view{position:absolute;left:0;right:0;top:58px;height:448px;overflow:hidden;-webkit-mask-image:linear-gradient(transparent 0,#000 40px)}
+#log{position:absolute;left:44px;right:44px;top:0}
+.u{background:#313131;border:2px solid #454545;border-radius:12px;padding:8px 20px;margin:0 0 14px;width:fit-content;color:#eee}
+.m{position:relative;padding:5px 12px 5px 46px;border-radius:10px;background:rgba(var(--flash,0,0,0),var(--k,0))}.m::before{content:"";position:absolute;left:10px;top:21px;width:15px;height:14px;border-radius:7px;background:#8b8b8b}.m.ok::before{background:#74c991}.m.bad::before{background:#e0675c}.m.on::before{background:#d97757}
+.m b{color:#f2f2f2;margin-right:12px}.m code{font:31px "Ubuntu Mono","Ubuntu Sans Mono",Consolas,monospace;color:#b9b9b9}
+.d{font:29px/40px "Ubuntu Mono","Ubuntu Sans Mono",Consolas,monospace;white-space:pre;margin:4px 0 0;border-radius:8px;overflow:hidden;width:1240px}.d div{padding:0 16px}.d .r{background:#f8514933}.d .a{background:#2ea04333}
+.red{color:#f48771;font-weight:700}.green{color:#74c991;font-weight:700}
+#spin{position:absolute;left:0;right:0;padding-left:36px;height:94px;background:#1e1e1e;display:flex;align-items:center;gap:14px;color:#d97757;font-size:36px;font-weight:600}
+#strip{position:absolute;left:0;right:0;top:506px;height:432px;overflow:hidden}#strip>div{position:absolute;left:-48px;top:0;visibility:hidden}
+#box{position:absolute;left:28px;right:28px;top:954px;height:108px;border:2.5px solid #c6613f;border-radius:14px;background:#262626;padding:12px 22px}
+#box .row{position:absolute;left:22px;bottom:7px;color:#8f8f8f;font-size:22px}#send{position:absolute;right:12px;bottom:12px;width:42px;height:42px;border-radius:9px;background:#c6613f;color:#fff;text-align:center;line-height:38px;font-weight:700}
+#typed{color:#f0f0f0;font-size:30px}
+#cur{position:absolute;background:#ffd35c}
+</style>
+<div id="win">
+ <div id="title">Claude Code<i class=a></i><i class=b></i><i class=c></i></div>
+ <div id="view"><div id="log"></div><div id="spin"><div></div><span></span></div></div>
+ <div id="strip"></div>
+ <div id="box"><span id="typed"></span><i id="caret"></i><div class="row">+ &nbsp; / &nbsp;&nbsp; Ask before edits</div><span id="send">↑</span></div>
+</div><div id="cur"></div>
+<script>
+const D = /*DATA*/null
+const $ = s => document.querySelector(s)
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x)), ease = x => { x = clamp(x); return x * x * (3 - 2 * x) }, mix = (a, b, k) => a + (b - a) * k
+const esc = s => s.replace(/&/g, '&amp;').replace(/</g, '&lt;')
+
+// ---- what Claude says and does, and when. The seconds are the ones of strip.ts.
+const say = t => t, tool = (n, a, more = '') => `<b>${n}</b><code>${esc(a)}</code>${more}`
+const diff = (...ls) => `<div class=d>${ls.map(l => `<div class=${l[0] === '+' ? 'a' : 'r'}>${esc(l)}</div>`).join('')}</div>`
+const count = s => esc(s.trim().split('\n').filter(l => /^\s*\d+ (pass|fail)/.test(l)).map(l => l.trim()).join(', ')).replace(/(\d+ pass)/, '<span class=green>$1</span>').replace(/([1-9]\d* fail)/, '<span class=red>$1</span>')
+const LOG = [ // when, how it looks, what, and when it is done and how it looks then
+  [-9, 'u', 'add coupons to the checkout'],
+  [-9, 'm ok', tool('Edit', 'src/checkout.ts', ' &nbsp;12 lines')],
+  [-9, 'm', say('Done. A coupon now takes its percent off the order.')],
+  [2.22, 'u', 'fix the checkout total'],
+  [3.5, 'm', say('Orders with a coupon come out too low. Where is it used?')],
+  [4.44, 'm on', tool('Grep', 'coupon'), 6.2, 'm ok', tool('Grep', 'coupon', ' &nbsp;5 lines')],
+  [6.67, 'm ok', tool('Edit', 'src/checkout.ts', diff('-  const goods = Math.round(sum * rate)', '+  return sum + shippingFor(sum, cart.country)'))],
+  [10, 'm on', tool('Bash', 'bun test'), 12.22, 'm bad', tool('Bash', 'bun test', ` &nbsp;${count(D.out1)}`)],
+  [14.6, 'm', say('Every item is rounded, and that adds up. I round once, at the end.')],
+  [15.9, 'm ok', tool('Edit', 'src/checkout.ts', diff('-    sum += Math.round(item.price * rate) * item.quantity', '+    sum += item.price * item.quantity'))],
+  [16.7, 'm on', tool('Bash', 'bun test'), 17.78, 'm ok', tool('Bash', 'bun test', ` &nbsp;${count(D.out2)}`)],
+  [19.4, 'm ok', say('Fixed. All 48 tests pass.')],
+  ...D.wishes.flatMap(w => [[w.sent, 'u', w.said], [w.there, 'm ok', say(`Here is your ${w.said.split(' ').slice(3).join(' ')}.`)]]),
+]
+// Before Mofu: the same window, and nobody above the prompt.
+const ALONE = [[1.22, 'u', D.alone]]
+const WORDS = [[2.3, 'Thinking…'], [4.44, 'Searching…'], [6.67, 'Working…'], [10, 'Testing…'], [12.4, 'Thinking…'], [15.9, 'Working…'], [16.7, 'Testing…'], [17.78, 'Writing…'], [20, 'Drawing…']]
+const BUSY = [[2.3, 19.4], ...D.wishes.map(w => [w.sent + .1, w.there])]
+const ALL = [...LOG, ...ALONE]
+$('#log').innerHTML = ALL.map(() => '<div></div>').join('')
+const rows = [...$('#log').children]
+
+// ---- the strip: the plugin's own drawings, each with its own clock, and the clocks stand still
+const STOPPED = '<style>*{animation-play-state:paused!important}</style>'
+const hold = (e, s, w, h) => { const r = e.attachShadow({ mode: 'open' }); r.innerHTML = STOPPED + s; const v = r.querySelector('svg'); v.setAttribute('width', w); v.setAttribute('height', h); v.style.display = 'block'; return r }
+const strips = D.strips.map(s => { const e = document.createElement('div'); $('#strip').append(e); return { ...s, e, r: hold(e, s.svg, D.land.width * 6, 432) } })
+const small = D.small.map(s => { const e = document.createElement('div'); $('#spin > div').append(e); return { ...s, e, r: hold(e, s.svg, 112, 88) } })
+const at = (s, ms) => s.r.getAnimations().forEach(a => { a.currentTime = ms }) // asked each time: who was hidden has new clocks
+const SKY = { day: '#74b7d7', golden: '#6b77bb', night: '#161f4c' }
+
+// what is typed: from when, until when, what, what stands there already, and when it is sent
+const TYPE = [[1.05, 2.05, 'fix the checkout total', '', 2.2], ...D.wishes.flatMap(w => [[w.command, w.command + w.quick, D.command, '', w.first], [w.first, w.first + w.quick * .7, w.said.slice(D.command.length), D.command, w.sent]])]
+const TYPE_ALONE = [[.39, 1.04, D.alone, '', 1.22]]
+const spot = x => (x - 8) * 6 // a place of the stage, in the window
+// The cut: from this second of the film on, this second of the session, at its own pace. He takes his time, and a film does not.
+const CUTS = [[0, 0], [4.44, 6.62], [6.67, 16.6], [10, 23.8], [12.8, 28.35], [13.85, 30.95], [16, 38.22], [19, 43.75], [20.75, 49.1]]
+const session = S => { const [a, T] = CUTS.filter(([s]) => S >= s).at(-1); return T + S - a }
+// The camera: when, which place of the stage is in the middle, how high (a row of the window), how near, and how the window
+// is turned. Two at the same second are a cut. There are only two views, WIDE and NEAR. In both, the last line of the chat is
+// on top and Nori is under it: what Claude does, and what he makes of it.
+const WIDE = [677, 8 / 6, 0, 0], NEAR = [642, 10 / 6, 0, 0]
+const K = [
+  [0, 128, ...WIDE], [.12, 128, ...WIDE],
+  [1.2, 168, 440, .74, 9, -20], [2.2, 168, 450, .78, 6, -13], // the whole window, in the dark, while somebody types
+  [3.2, 128, ...WIDE], [4.44, 128, ...WIDE], // he looks up
+  [4.44, 114, ...NEAR], [6.67, 108, ...NEAR], // Claude searches
+  [6.67, 134, ...WIDE], [10, 128, ...WIDE], // Claude edits
+  [10, 142, ...NEAR], [12.8, 136, ...NEAR], // the tests run, and two fail
+  [12.8, 128, ...WIDE], [13.85, 128, ...WIDE], // he swims
+  [13.85, 112, ...NEAR], [16, 106, ...NEAR], // and looks at you
+  [16, 128, ...WIDE], [19, 128, ...WIDE], // Claude fixes it, and it is green
+  [19, 122, ...NEAR], [20.75, 116, ...NEAR], // he is glad
+  [20.75, 168, 560, 1, 0, 0], [21.9, 168, 540, .8, 7, 16], [22.3, 168, 540, .8, 7, 16], // and the whole window again, at night
+  [23.1, 128, ...WIDE], [40, 128, ...WIDE], // somebody writes a wish
+]
+// Before Mofu: the whole window, and then nearer, while the farm opens above the prompt.
+const OPEN = D.open, K_ALONE = [[0, 168, 540, 1, 0, 0], [OPEN[0], 168, 540, 1, 0, 0], [OPEN[1], 128, ...WIDE], [40, 128, ...WIDE]]
+
+// S: seconds of the scene. isAlone: the first window of the film. Answers where the strip and the caret are.
+window.frame = (S, isAlone = false) => {
+  const open = isAlone ? ease((S - OPEN[0]) / (OPEN[1] - OPEN[0])) : 1, high = 448 + 432 * (1 - open)
+  $('#view').style.height = high + 'px'; $('#strip').style.display = isAlone ? 'none' : 'block'
+  // the talk
+  rows.forEach((e, i) => {
+    const [at, look, what, done, look2, what2] = ALL[i], is = done && S >= done
+    e.style.display = S >= at && i >= LOG.length === isAlone ? 'block' : 'none'; e.style.opacity = ease((S - at) / .18)
+    const now = is ? what2 : what
+    if (e.dataset.now !== now) { e.innerHTML = now; e.dataset.now = now }
+    e.className = is ? look2 : look
+    const hue = is && look2.includes('bad') ? '224,87,74' : is && /pass/.test(what2) ? '116,201,145' : ''
+    e.style.setProperty('--flash', hue || '0,0,0'); e.style.setProperty('--k', hue ? .42 * clamp(1 - (S - done) / 1.3) + .1 : 0)
+  })
+  const isBusy = isAlone ? S > 1.4 : BUSY.some(([a, b]) => S > a && S < b), room = high - 12 - (isBusy ? 92 : 0)
+  // it scrolls to what is new
+  const heights = rows.map((e, i) => e.style.display === 'block' ? (e.offsetHeight + parseFloat(getComputedStyle(e).marginBottom || 0)) * ease((S - ALL[i][0]) / .28) : 0)
+  $('#log').style.top = room - heights.reduce((a, b) => a + b, 0) + 'px'
+  $('#spin').style.display = isBusy ? 'flex' : 'none'; $('#spin').style.top = high - 94 + 'px'
+  $('#spin > div').style.display = isAlone ? 'none' : 'block'
+  $('#spin span').textContent = isAlone ? `${'✢✳✶✻✽✻✶✳'[Math.floor(S * 8) % 8]} Thinking…` : (WORDS.filter(([t]) => S >= t).at(-1) ?? ['', ''])[1]
+  let sm = -1; small.forEach((s, i) => { if (S * 1000 >= s.from) sm = i })
+  small.forEach((s, i) => { s.e.style.display = i === sm ? 'block' : 'none'; if (i === sm) at(s, S * 1000 - s.from) })
+  // the strip
+  if (!isAlone) {
+  const T = session(S), ms = T * 1000
+  let on = 0; strips.forEach((s, i) => { if (s.from <= ms) on = i })
+  let turn = on; while (turn > 0 && !strips[turn].fades) turn--
+  const k = strips[turn].fades ? clamp((ms - strips[turn].from) / 700) : 1
+  // while the light changes, the same moment in the old light lies under it
+  strips.forEach((s, i) => { s.e.style.visibility = i === on || (k < 1 && i === turn - 1) ? 'visible' : 'hidden'; s.e.style.opacity = i === on ? k : 1; if (i === on || i === turn - 1) at(s, Math.max(0, ms - s.at)) })
+  $('#strip').style.background = SKY[strips[on].time]
+  }
+  // what is typed
+  const types = isAlone ? TYPE_ALONE : TYPE, now = types.find(([a, , , , sent]) => S >= a && S < sent)
+  $('#typed').textContent = now ? now[3] + now[2].slice(0, Math.round(now[2].length * clamp((S - now[0]) / (now[1] - now[0])))) : ''
+  $('#send').style.background = types.some(([, , what, , sent]) => what !== D.command && Math.abs(S - sent) < .1) ? '#f0a184' : ''
+  // the camera
+  const ways = isAlone ? K_ALONE : K
+  let n = 1; while (n < ways.length - 1 && S >= ways[n][0]) n++
+  const a = ways[n - 1], b = ways[n], g = b[0] === a[0] ? 1 : ease((S - a[0]) / (b[0] - a[0]))
+  const aim = ([, x, y, z]) => z < 1 ? [960, y] : [clamp(spot(x), 960 / z, 1920 - 960 / z), clamp(y, 540 / z, 1083 - 540 / z)]
+  const z = Math.exp(mix(Math.log(a[3]), Math.log(b[3]), g)), [px, py] = aim(a), [qx, qy] = aim(b)
+  const f = Math.abs(a[3] - b[3]) < 1e-6 ? g : (1 / z - 1 / a[3]) / (1 / b[3] - 1 / a[3]), X = mix(px, qx, f), Y = mix(py, qy, f)
+  // when two tests fail, the picture jumps a little, once
+  const hit = S > 12.22 && S < 12.6 ? Math.sin((S - 12.22) * 70) * 9 * (1 - (S - 12.22) / .38) : 0
+  const rx = mix(a[4], b[4], g), ry = mix(a[5], b[5], g), isFree = z < 1.02
+  $('#win').style.setProperty('--round', isFree ? '18px' : '0px')
+  $('#win').style.transform = `translate(960px,${540 + hit}px) perspective(2300px) rotateX(${rx}deg) rotateY(${ry}deg) scale(${z}) translate(${-X}px,${-Y}px)`
+  // what Claude says stays in the picture, wherever the camera looks
+  const left = z > 1 ? Math.max(0, X - 960 / z) : 0
+  $('#log').style.transform = $('#spin').style.transform = `translateX(${left}px)`
+  document.body.style.backgroundPosition = `${-S * 6}px 0`
+  // the cursor: from the farm into the prompt
+  const caret = $('#caret').getBoundingClientRect(), box = $('#box').getBoundingClientRect(), home = [caret.left + 4 * z, box.top + 54 * z]
+  const q = isAlone ? 1 : ease((S - .35) / .65), from = [D.cursor[0], D.cursor[1]], c = $('#cur').style
+  const p = [mix(from[0], home[0], q), mix(from[1], home[1], q) - 260 * 4 * q * (1 - q)], w = mix(40, 6 * z, q), h = mix(112, 38 * z, q)
+  c.width = w + 'px'; c.height = h + 'px'; c.left = p[0] - w / 2 + 'px'; c.top = p[1] - h + 'px'
+  c.boxShadow = q < .9 ? `0 0 0 ${8 * (1 - q)}px #2b1b17` : 'none'
+  c.background = isAlone ? '#f2eeff' : '#ffd35c'
+  c.visibility = q === 1 && !now && (S * 1.8) % 1 > .55 ? 'hidden' : 'visible'
+  // company.py draws the cursor itself while it is out of the prompt
+  if (isAlone ? S < .4 || S >= D.up : S >= D.away) c.visibility = 'hidden'
+  const s = z => Math.round(z * 100) / 100, r = $('#view').getBoundingClientRect()
+  return { strip: [r.left, r.top + (448 * z), 1920 * z, 432 * z].map(s), caret: [home[0] - 4 * z, home[1] - 38 * z, 6 * z, 38 * z].map(s) }
+}
+</script>

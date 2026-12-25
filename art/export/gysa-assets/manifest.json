@@ -1,0 +1,6946 @@
+{
+  "name": "gysa-assets",
+  "version": "1.0.0",
+  "made_by": "Frey",
+  "copyright": "Copyright 2026 Frey",
+  "licence": "MIT",
+  "palette": "palettes/golden-meadow.json",
+  "pixel_rules": {
+    "scale": "integer only, nearest neighbour",
+    "alpha": "0 or 255",
+    "fps": {
+      "characters": 12,
+      "ambient": 8
+    }
+  },
+  "characters": {
+    "moss": {
+      "turn": {
+        "file": "sprites/moss/turn.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 7,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 583,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Turns round through the 3/4 and front views. Starts facing right, ends facing left.",
+        "use": "Any change of direction. Mirror the strip to turn from left to right. Then use the mirrored strips.",
+        "file_dark": "sprites/moss/dark/turn.png"
+      },
+      "turn_away": {
+        "file": "sprites/moss/turn_away.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 7,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 583,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Turns round through the 3/4 back and back views. Starts facing right, ends facing left.",
+        "use": "A change of direction at the far side of a circle or an arc (the turn away from the viewer).",
+        "file_dark": "sprites/moss/dark/turn_away.png"
+      },
+      "circle": {
+        "file": "sprites/moss/circle.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 16,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1333,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "A trot round a small circle: right, toward the viewer, left, away. Frames 0-3 move right, 4-7 come toward the viewer (3/4, front, front, 3/4), 8-11 move left, 12-15 go away.",
+        "use": "Circle and gather: an error; gathering the sheep. The plugin moves the sprite round an ellipse (about 3 px per frame).",
+        "file_dark": "sprites/moss/dark/circle.png"
+      },
+      "look_back": {
+        "file": "sprites/moss/look_back.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 24,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 2000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Seen from behind, breathing, a tail sway. Watches the field.",
+        "use": "Watches over a long run in the background; the end of a session at dusk.",
+        "file_dark": "sprites/moss/dark/look_back.png",
+        "file_night": "sprites/moss/night/look_back.png"
+      },
+      "walk_toward": {
+        "file": "sprites/moss/walk_toward.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 667,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Walks toward the viewer, in place. Legs move in diagonal pairs.",
+        "use": "Comes forward to the user: an answer is ready, a question for the user. The plugin moves the sprite down the band by about 0.5 px per frame, or keeps it still.",
+        "file_dark": "sprites/moss/dark/walk_toward.png"
+      },
+      "walk_away": {
+        "file": "sprites/moss/walk_away.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 667,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Walks away from the viewer, in place. The tail swings with the steps.",
+        "use": "Goes back out into the field after a task. The plugin moves the sprite up the band by about 0.5 px per frame, or keeps it still.",
+        "file_dark": "sprites/moss/dark/walk_away.png"
+      },
+      "drink": {
+        "file": "sprites/moss/drink.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 667,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Drinks from the water bowl (the bowl is in the frame).",
+        "use": "A pause; after a long run.",
+        "file_dark": "sprites/moss/dark/drink.png"
+      },
+      "carry": {
+        "file": "sprites/moss/carry.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 667,
+        "speed_px_per_frame": 2.25,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Trots with a stick in the mouth.",
+        "use": "Comes back with the stick: the result of a long task arrives.",
+        "file_dark": "sprites/moss/dark/carry.png"
+      },
+      "idle": {
+        "file": "sprites/moss/idle.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 24,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 2000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Breathing, a slow tail sway and a blink.",
+        "use": "Default rest. Between turns.",
+        "file_dark": "sprites/moss/dark/idle.png",
+        "file_night": "sprites/moss/night/idle.png"
+      },
+      "walk": {
+        "file": "sprites/moss/walk.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 12,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1000,
+        "speed_px_per_frame": 0.81,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "4-beat walk: near hind, near fore, far hind, far fore.",
+        "use": "Slow moves: going to the pen, coming back.",
+        "file_dark": "sprites/moss/dark/walk.png",
+        "file_night": "sprites/moss/night/walk.png"
+      },
+      "trot": {
+        "file": "sprites/moss/trot.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 667,
+        "speed_px_per_frame": 2.25,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Diagonal trot with a happy bounce.",
+        "use": "Everyday travel while Claude works. Herding arcs (the plugin moves the sprite on the arc).",
+        "file_dark": "sprites/moss/dark/trot.png",
+        "file_night": "sprites/moss/night/trot.png"
+      },
+      "gallop": {
+        "file": "sprites/moss/gallop.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 667,
+        "speed_px_per_frame": 5.263,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Rotary gallop with one gathered suspension.",
+        "use": "Zoomies, fast runs, run off for the stick.",
+        "file_dark": "sprites/moss/dark/gallop.png"
+      },
+      "stalk": {
+        "file": "sprites/moss/stalk.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 16,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1333,
+        "speed_px_per_frame": 0.391,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Low, slow creep with a fixed stare.",
+        "use": "Long tool runs; stalking the sheep before a gather.",
+        "file_dark": "sprites/moss/dark/stalk.png"
+      },
+      "sit_down": {
+        "file": "sprites/moss/sit_down.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 6,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 500,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Stand to sit.",
+        "use": "Before a wait.",
+        "file_dark": "sprites/moss/dark/sit_down.png"
+      },
+      "sit": {
+        "file": "sprites/moss/sit.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 24,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 2000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Sitting, breathing, a tail tap and a blink.",
+        "use": "Waiting for you: a permission prompt.",
+        "file_dark": "sprites/moss/dark/sit.png",
+        "file_night": "sprites/moss/night/sit.png"
+      },
+      "sit_wait": {
+        "file": "sprites/moss/sit_wait.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 32,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 2667,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Sits and looks up, then tilts the head: \"well?\"",
+        "use": "A question or an answer that waits for you.",
+        "hold": [
+          12,
+          25
+        ],
+        "file_dark": "sprites/moss/dark/sit_wait.png"
+      },
+      "stand_up": {
+        "file": "sprites/moss/stand_up.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 5,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 417,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Sit to stand.",
+        "use": "",
+        "file_dark": "sprites/moss/dark/stand_up.png"
+      },
+      "lie_down": {
+        "file": "sprites/moss/lie_down.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 667,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Stand to lie down.",
+        "use": "",
+        "file_dark": "sprites/moss/dark/lie_down.png"
+      },
+      "lie": {
+        "file": "sprites/moss/lie.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 24,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 2000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Lying down, head up, breathing.",
+        "use": "Idle for a while.",
+        "file_dark": "sprites/moss/dark/lie.png",
+        "file_night": "sprites/moss/night/lie.png"
+      },
+      "nap": {
+        "file": "sprites/moss/nap.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 14,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 1167,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Lie to sleep: the eyes get heavy, the head goes down.",
+        "use": "",
+        "file_dark": "sprites/moss/dark/nap.png",
+        "file_night": "sprites/moss/night/nap.png"
+      },
+      "sleep": {
+        "file": "sprites/moss/sleep.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 16,
+        "fps": 8,
+        "loop": true,
+        "duration_ms": 2000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Curled asleep, slow breathing, z's float up. 8 fps ambient.",
+        "use": "Long idle, night, after the session ends.",
+        "file_dark": "sprites/moss/dark/sleep.png",
+        "file_night": "sprites/moss/night/sleep.png"
+      },
+      "wake_up": {
+        "file": "sprites/moss/wake_up.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 15,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 1250,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Sleep to stand: eyes open, head up, gets up.",
+        "use": "A new prompt after a long idle.",
+        "file_dark": "sprites/moss/dark/wake_up.png",
+        "file_night": "sprites/moss/night/wake_up.png"
+      },
+      "crouch_down": {
+        "file": "sprites/moss/crouch_down.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 5,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 417,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Stand into the eye.",
+        "use": "",
+        "file_dark": "sprites/moss/dark/crouch_down.png"
+      },
+      "the_eye": {
+        "file": "sprites/moss/the_eye.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 16,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1333,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "The eye: the herding crouch and stare. Only the breath and the tail tip move.",
+        "use": "Focus: Claude reads files or thinks. Also before a gather.",
+        "file_dark": "sprites/moss/dark/the_eye.png"
+      },
+      "play_bow": {
+        "file": "sprites/moss/play_bow.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 16,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1333,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Front down, rump up, tail going. \"Let's play!\"",
+        "use": "A task done fast; the start of a session.",
+        "hold": [
+          4,
+          15
+        ],
+        "file_dark": "sprites/moss/dark/play_bow.png"
+      },
+      "wag_slow": {
+        "file": "sprites/moss/wag_slow.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 12,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "A slow, content tail wag.",
+        "use": "Calm good news.",
+        "file_dark": "sprites/moss/dark/wag_slow.png"
+      },
+      "wag": {
+        "file": "sprites/moss/wag.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 667,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "A happy wag.",
+        "use": "A tool call works.",
+        "file_dark": "sprites/moss/dark/wag.png"
+      },
+      "wag_fast": {
+        "file": "sprites/moss/wag_fast.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 4,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 333,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "A very fast wag with a rump wiggle.",
+        "use": "Tests pass; a big win.",
+        "file_dark": "sprites/moss/dark/wag_fast.png"
+      },
+      "tilt": {
+        "file": "sprites/moss/tilt.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 18,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1500,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Alert, then a head tilt: \"hm?\"",
+        "use": "Claude asks a question. An error that needs a look.",
+        "hold": [
+          4,
+          14
+        ],
+        "file_dark": "sprites/moss/dark/tilt.png"
+      },
+      "bark": {
+        "file": "sprites/moss/bark.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 667,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {
+          "2": "bark"
+        },
+        "notes": "One bark with a small recoil. The sound event is on frame 2.",
+        "use": "Done: the turn ends. A sheep gets away.",
+        "file_dark": "sprites/moss/dark/bark.png"
+      },
+      "blep": {
+        "file": "sprites/moss/blep.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 24,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 2000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "The tongue pops out and stays a moment.",
+        "use": "Just because. Rare idle variety.",
+        "file_dark": "sprites/moss/dark/blep.png"
+      },
+      "happy_hop": {
+        "file": "sprites/moss/happy_hop.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 10,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 833,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "A little hop on the spot with a heart.",
+        "use": "Tests pass. You say thanks.",
+        "file_dark": "sprites/moss/dark/happy_hop.png"
+      },
+      "shake": {
+        "file": "sprites/moss/shake.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 13,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 1083,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "A full-body shake with flying drops.",
+        "use": "Shakes off an error. After a drink or a dig.",
+        "file_dark": "sprites/moss/dark/shake.png"
+      },
+      "sneeze": {
+        "file": "sprites/moss/sneeze.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 10,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 833,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Build-up, a tiny sneeze, then a blep.",
+        "use": "Dust: a big search or a long log.",
+        "file_dark": "sprites/moss/dark/sneeze.png"
+      },
+      "sniff": {
+        "file": "sprites/moss/sniff.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 12,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Nose to the ground, sniffing.",
+        "use": "Search and grep.",
+        "file_dark": "sprites/moss/dark/sniff.png"
+      },
+      "dig": {
+        "file": "sprites/moss/dig.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 667,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Front paws dig in turn; dirt flies back.",
+        "use": "Deep work: a long build or a refactor.",
+        "file_dark": "sprites/moss/dark/dig.png"
+      },
+      "jump": {
+        "file": "sprites/moss/jump.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 14,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 1167,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "A fence jump on the spot: crouch, take-off, arc, land.",
+        "use": "Clears a blocker. Plays over a fence prop; the plugin moves the sprite about 2 px per airborne frame.",
+        "file_dark": "sprites/moss/dark/jump.png"
+      },
+      "stretch": {
+        "file": "sprites/moss/stretch.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 21,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 1750,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "A big front stretch, then a back stretch.",
+        "use": "The start of a session. Wake up.",
+        "file_dark": "sprites/moss/dark/stretch.png"
+      },
+      "spin": {
+        "file": "sprites/moss/spin.png",
+        "frame": {
+          "w": 80,
+          "h": 64
+        },
+        "frames": 12,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 1000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 40,
+          "y": 61
+        },
+        "events": {},
+        "notes": "Victory spin: two hop-turns, back to facing right.",
+        "use": "A big success: a PR merged, all tests green.",
+        "file_dark": "sprites/moss/dark/spin.png"
+      }
+    },
+    "pup": {
+      "herd": {
+        "file": "sprites/pup/herd.png",
+        "frame": {
+          "w": 56,
+          "h": 44
+        },
+        "frames": 12,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1000,
+        "speed_px_per_frame": 1.133,
+        "facing": "right",
+        "anchor": {
+          "x": 28,
+          "y": 41
+        },
+        "events": {
+          "8": "yip"
+        },
+        "notes": "A low, keen trot with the head down, and a yip on frame 8.",
+        "use": "Helps Moss herd: follows the sheep on the arc. The plugin moves the sprite.",
+        "file_dark": "sprites/pup/dark/herd.png"
+      },
+      "idle": {
+        "file": "sprites/pup/idle.png",
+        "frame": {
+          "w": 56,
+          "h": 44
+        },
+        "frames": 24,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 2000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 28,
+          "y": 41
+        },
+        "events": {},
+        "notes": "The pup breathes, sways and blinks.",
+        "use": "Rest, beside Moss.",
+        "file_dark": "sprites/pup/dark/idle.png",
+        "file_night": "sprites/pup/night/idle.png"
+      },
+      "walk": {
+        "file": "sprites/pup/walk.png",
+        "frame": {
+          "w": 56,
+          "h": 44
+        },
+        "frames": 10,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 833,
+        "speed_px_per_frame": 0.437,
+        "facing": "right",
+        "anchor": {
+          "x": 28,
+          "y": 41
+        },
+        "events": {},
+        "notes": "A short-legged puppy walk.",
+        "use": "",
+        "file_dark": "sprites/pup/dark/walk.png",
+        "file_night": "sprites/pup/night/walk.png"
+      },
+      "trot": {
+        "file": "sprites/pup/trot.png",
+        "frame": {
+          "w": 56,
+          "h": 44
+        },
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 500,
+        "speed_px_per_frame": 1.36,
+        "facing": "right",
+        "anchor": {
+          "x": 28,
+          "y": 41
+        },
+        "events": {},
+        "notes": "A bouncy puppy trot.",
+        "use": "Follows Moss. Herds (the plugin moves the sprite on the arc).",
+        "file_dark": "sprites/pup/dark/trot.png"
+      },
+      "sit": {
+        "file": "sprites/pup/sit.png",
+        "frame": {
+          "w": 56,
+          "h": 44
+        },
+        "frames": 24,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 2000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 28,
+          "y": 41
+        },
+        "events": {},
+        "notes": "Sits, a tail tap, a blink.",
+        "use": "Waits with Moss.",
+        "file_dark": "sprites/pup/dark/sit.png",
+        "file_night": "sprites/pup/night/sit.png"
+      },
+      "sleep": {
+        "file": "sprites/pup/sleep.png",
+        "frame": {
+          "w": 56,
+          "h": 44
+        },
+        "frames": 16,
+        "fps": 8,
+        "loop": true,
+        "duration_ms": 2000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 28,
+          "y": 41
+        },
+        "events": {},
+        "notes": "Asleep, slow breathing. 8 fps ambient.",
+        "use": "Night and long idle.",
+        "file_dark": "sprites/pup/dark/sleep.png",
+        "file_night": "sprites/pup/night/sleep.png"
+      },
+      "tumble": {
+        "file": "sprites/pup/tumble.png",
+        "frame": {
+          "w": 56,
+          "h": 44
+        },
+        "frames": 12,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 1000,
+        "speed_px_per_frame": 0.0,
+        "facing": "right",
+        "anchor": {
+          "x": 28,
+          "y": 41
+        },
+        "events": {},
+        "notes": "Trips over its own paws, flops, bounces up happy.",
+        "use": "An error, but cute: a failed build that is easy to fix.",
+        "file_dark": "sprites/pup/dark/tumble.png"
+      }
+    },
+    "sheep": {
+      "hop_in": {
+        "file": "sprites/sheep/hop_in.png",
+        "frame": {
+          "w": 56,
+          "h": 48
+        },
+        "frames": 14,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 1167,
+        "speed_px_per_frame": 0.0,
+        "facing": "left",
+        "anchor": {
+          "x": 29,
+          "y": 45
+        },
+        "events": {},
+        "notes": "Two steps, a hop over the gate sill (moves 4 px left inside the frame), lands, a happy blink.",
+        "use": "A sheep enters the pen: a task is done. Put the frame so the hop crosses the gate sill."
+      },
+      "idle": {
+        "file": "sprites/sheep/idle.png",
+        "frame": {
+          "w": 56,
+          "h": 48
+        },
+        "frames": 24,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 2000,
+        "speed_px_per_frame": 0.0,
+        "facing": "left",
+        "anchor": {
+          "x": 29,
+          "y": 45
+        },
+        "events": {},
+        "notes": "Breathing and a blink.",
+        "use": "Sheep waiting in the field or the pen.",
+        "file_night": "sprites/sheep/night/idle.png"
+      },
+      "graze": {
+        "file": "sprites/sheep/graze.png",
+        "frame": {
+          "w": 56,
+          "h": 48
+        },
+        "frames": 16,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1333,
+        "speed_px_per_frame": 0.0,
+        "facing": "left",
+        "anchor": {
+          "x": 29,
+          "y": 45
+        },
+        "events": {},
+        "notes": "Head down in the grass, chewing.",
+        "use": "Idle sheep. A file read in the background.",
+        "file_night": "sprites/sheep/night/graze.png"
+      },
+      "walk": {
+        "file": "sprites/sheep/walk.png",
+        "frame": {
+          "w": 56,
+          "h": 48
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 667,
+        "speed_px_per_frame": -0.536,
+        "facing": "left",
+        "anchor": {
+          "x": 29,
+          "y": 45
+        },
+        "events": {},
+        "notes": "A slow waddle on stubby legs. Moves left.",
+        "use": "Sheep that wander; sheep that walk into the pen.",
+        "file_night": "sprites/sheep/night/walk.png"
+      },
+      "run": {
+        "file": "sprites/sheep/run.png",
+        "frame": {
+          "w": 56,
+          "h": 48
+        },
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 500,
+        "speed_px_per_frame": -1.5,
+        "facing": "left",
+        "anchor": {
+          "x": 29,
+          "y": 45
+        },
+        "events": {},
+        "notes": "A bouncy run. Moves left.",
+        "use": "Sheep herded by Moss; the named sheep running off."
+      },
+      "scatter": {
+        "file": "sprites/sheep/scatter.png",
+        "frame": {
+          "w": 56,
+          "h": 48
+        },
+        "frames": 8,
+        "fps": 12,
+        "loop": false,
+        "duration_ms": 667,
+        "speed_px_per_frame": 0.0,
+        "facing": "left",
+        "anchor": {
+          "x": 29,
+          "y": 45
+        },
+        "events": {},
+        "notes": "Startled: a boing in the air, then a dash. Then play run.",
+        "use": "A sheep gets away: an error or a new bug."
+      },
+      "named_idle": {
+        "file": "sprites/sheep/named_idle.png",
+        "frame": {
+          "w": 56,
+          "h": 48
+        },
+        "frames": 24,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 2000,
+        "speed_px_per_frame": 0.0,
+        "facing": "left",
+        "anchor": {
+          "x": 29,
+          "y": 45
+        },
+        "events": {},
+        "notes": "Breathing and a blink.",
+        "use": "Sheep waiting in the field or the pen.",
+        "file_night": "sprites/sheep/night/named_idle.png"
+      },
+      "named_graze": {
+        "file": "sprites/sheep/named_graze.png",
+        "frame": {
+          "w": 56,
+          "h": 48
+        },
+        "frames": 16,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1333,
+        "speed_px_per_frame": 0.0,
+        "facing": "left",
+        "anchor": {
+          "x": 29,
+          "y": 45
+        },
+        "events": {},
+        "notes": "Head down in the grass, chewing.",
+        "use": "Idle sheep. A file read in the background."
+      },
+      "named_run": {
+        "file": "sprites/sheep/named_run.png",
+        "frame": {
+          "w": 56,
+          "h": 48
+        },
+        "frames": 6,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 500,
+        "speed_px_per_frame": -1.5,
+        "facing": "left",
+        "anchor": {
+          "x": 29,
+          "y": 45
+        },
+        "events": {},
+        "notes": "A bouncy run. Moves left.",
+        "use": "Sheep herded by Moss; the named sheep running off."
+      },
+      "escape": {
+        "file": "sprites/sheep/escape.png",
+        "frame": {
+          "w": 56,
+          "h": 48
+        },
+        "frames": 17,
+        "fps": 12,
+        "loop": true,
+        "duration_ms": 1417,
+        "speed_px_per_frame": -1.5,
+        "facing": "left",
+        "anchor": {
+          "x": 29,
+          "y": 45
+        },
+        "events": {},
+        "notes": "The named sheep (red bow) hops and runs off.",
+        "use": "A bug that comes back."
+      }
+    }
+  },
+  "files": {
+    "ASSETS.md": {
+      "bytes": 12016,
+      "sha256": "b3030554a698b927ff240a379ead92a182403c688d03a44b9fdf1522b6ff7d50"
+    },
+    "LICENSE": {
+      "bytes": 1061,
+      "sha256": "3bfd48e66841c80f8c23a0864bfa96ac9e1b9f8a915c52e05a3a3445dfac5c46"
+    },
+    "PROVENANCE.md": {
+      "bytes": 2199,
+      "sha256": "f9d85a1fcb4f350a2f0c9547bc4200cc7e14f21284edc1558d44acb2be84123e"
+    },
+    "audio/audio.json": {
+      "bytes": 574,
+      "sha256": "c58ed4bf38dafdc0ba7d14311de7e8994f02e82c30b77e77317907df1aa56f91"
+    },
+    "audio/baa.mp3": {
+      "bytes": 4312,
+      "sha256": "35ba946ba02534f241818928c2d77cda5d1660ea098c9e5023f662a7dd12ed98"
+    },
+    "audio/baa.ogg": {
+      "bytes": 7195,
+      "sha256": "fd43ad4eb8e8a85953c01e31dc088286663de0eeb80dca079fe90787799a9401"
+    },
+    "audio/baa.wav": {
+      "bytes": 48554,
+      "sha256": "f0b38b4216acb86bc657f13771edf731d9063b7ecbe210a532c5efd1604bc3af"
+    },
+    "audio/bark-double.mp3": {
+      "bytes": 4212,
+      "sha256": "1dc7c8b6877d9f0b456fa07d9a17bd07fff5e282ecac3873112e660fbb2c4d2b"
+    },
+    "audio/bark-double.ogg": {
+      "bytes": 6687,
+      "sha256": "9e005e446866ec1773a3f467e3c92915c1e55bb2dc4e3c127329b2d81e7959dd"
+    },
+    "audio/bark-double.wav": {
+      "bytes": 36206,
+      "sha256": "07f377c970edd80eee8d29baadce851fb905ac4f2958434f83e3cad2ee1fdde7"
+    },
+    "audio/bark.mp3": {
+      "bytes": 2365,
+      "sha256": "d09920f38ac55ae755aa43c3bcaeff380e29064986935b412f085dc8d5d18007"
+    },
+    "audio/bark.ogg": {
+      "bytes": 5058,
+      "sha256": "bc9c66bb6b096b519e0f74497192cdf0455ecd63e9b7866b0e2fae45c5a0ca08"
+    },
+    "audio/bark.wav": {
+      "bytes": 15038,
+      "sha256": "100868311cda1c88bad982cadd78e0068ce9effe74fcf491986fb0900f5a1aed"
+    },
+    "audio/yip.mp3": {
+      "bytes": 1949,
+      "sha256": "2c29570ec2bbfe0c63bb919de4e30424a5439b6ed6de4c6702bd846b86d5110a"
+    },
+    "audio/yip.ogg": {
+      "bytes": 4591,
+      "sha256": "9a69adb9aeed0c3e699731124429a519c5ba86f9ed217e5449dcd2aae6bb517a"
+    },
+    "audio/yip.wav": {
+      "bytes": 9746,
+      "sha256": "9fd29414a4ebb17724a8e4a5cc71e42905d86d06102826cd3ff19e8e04e70a49"
+    },
+    "backgrounds/far_hills.png": {
+      "bytes": 670,
+      "sha256": "6311c38ad2fd54dd2353dbe4d0c3dcfeaa6b820212ab95b471b237ac1d3d2c14"
+    },
+    "backgrounds/field.png": {
+      "bytes": 554,
+      "sha256": "5184b595aad4c734b59c320dc5ca2cc68d7af57e433ce0950052625fe6364180"
+    },
+    "backgrounds/foreground.png": {
+      "bytes": 738,
+      "sha256": "d300a763884df95d60d4017837776161fda5d3220586910cfd6bd7e9d4171df9"
+    },
+    "backgrounds/golden/far_hills.png": {
+      "bytes": 596,
+      "sha256": "de68e829b719daec6287a596a0b554d093bf85b21f095c58b91d36f6a7ffbe94"
+    },
+    "backgrounds/golden/field.png": {
+      "bytes": 526,
+      "sha256": "5424192eccb530e63916dc2435bdaa7fa7e83a72f7b211303d2ce5b14b0f606b"
+    },
+    "backgrounds/golden/foreground.png": {
+      "bytes": 750,
+      "sha256": "1dfdb6cac8814db438ea922f77fc078cca8c461c1ea7b236401de58af1ca7abb"
+    },
+    "backgrounds/golden/near_hills.png": {
+      "bytes": 1322,
+      "sha256": "b67f1e263cf3193dc77d7250574c0233947cd322e0785ec388dbddd74a141e31"
+    },
+    "backgrounds/golden/sky.png": {
+      "bytes": 340,
+      "sha256": "15b3f7518adc0bf98e0a9798b2e34aa789c15a07f95e660de97450db98de9226"
+    },
+    "backgrounds/morning/far_hills.png": {
+      "bytes": 592,
+      "sha256": "243548d2b71475e554f82aa69a84701c751d999a0e16c1e436bf49265ee584db"
+    },
+    "backgrounds/morning/field.png": {
+      "bytes": 527,
+      "sha256": "19d583d0aaa154a841ea3f3b2edb0c4d0af02c991ed9359d17b4c1e3c742becd"
+    },
+    "backgrounds/morning/foreground.png": {
+      "bytes": 690,
+      "sha256": "88f0cee861f09bd6eaca1a7dbd95d586e17101f6289a31a0cef07cdf185ac44e"
+    },
+    "backgrounds/morning/near_hills.png": {
+      "bytes": 1317,
+      "sha256": "99a7da05efcd023a3966cbc87ee3e5856854422aa4619d85e3844b81a2d5d6b2"
+    },
+    "backgrounds/morning/sky.png": {
+      "bytes": 343,
+      "sha256": "3567e94e4b3afc679a2ea4110c064482be68d3b83124f5bc8fc8b487e808ff26"
+    },
+    "backgrounds/near_hills.png": {
+      "bytes": 1420,
+      "sha256": "4de6b4517eec53b5248493d9842aafde3807a9b468d74f73f9f29aaed5e1fd60"
+    },
+    "backgrounds/night/far_hills.png": {
+      "bytes": 583,
+      "sha256": "910ab613e1a615c8f10e50757f0a756d14e564760919faa862ecf804dd1e4bf0"
+    },
+    "backgrounds/night/field.png": {
+      "bytes": 524,
+      "sha256": "c0fb81dcd8d5a158b1804bdf0f8b1317377704159ca59a6a4a78ebb8b3219b2f"
+    },
+    "backgrounds/night/foreground.png": {
+      "bytes": 695,
+      "sha256": "51df9cac1457d470cebd425d7e45ee35f5b65572b9a20e7ceee4d1ae16473aa9"
+    },
+    "backgrounds/night/near_hills.png": {
+      "bytes": 1322,
+      "sha256": "3d551310fedbc5f9ec07bb4ece00c57680fb635f348c11c5163f89691de294e3"
+    },
+    "backgrounds/night/sky.png": {
+      "bytes": 344,
+      "sha256": "cbf61fd6bb5be962e51944f6c9f578982c467a44bda60e08dc6d8d9ec37db7a3"
+    },
+    "backgrounds/sky.png": {
+      "bytes": 384,
+      "sha256": "b49239fca7871ab35e89b848cebc6c27d1c76aad3eb76dc21a8a744e28dbc371"
+    },
+    "backgrounds/world.json": {
+      "bytes": 12512,
+      "sha256": "9e02c7b0749b688cb84bbde18077de3141d651a93553cb0818f3e81ff0e15441"
+    },
+    "brand/brand.json": {
+      "bytes": 3493,
+      "sha256": "3e4a1cee0063da060e3139e2384f6e14af8b6be374b188f5b04325c676b603a1"
+    },
+    "brand/icon-128.png": {
+      "bytes": 915,
+      "sha256": "1058aab6e28d9ea134c95444d35dd5d1e8df3e1cf64efb8b239952a1c0b828b7"
+    },
+    "brand/icon-256.png": {
+      "bytes": 1387,
+      "sha256": "7cba06104d1c0f96a763d3612602c350d0ff826bd76612494fbde6c72b3e0269"
+    },
+    "brand/icon-32.png": {
+      "bytes": 587,
+      "sha256": "248413d18adcc25460df8d0a5932c60e6f24f988b22a9680528d3feef3a8bb8f"
+    },
+    "brand/icon-64.png": {
+      "bytes": 706,
+      "sha256": "8c828b080b15f9492dab103a09a335ada041cf7e1d3517c3fd9f5f3b4caded49"
+    },
+    "brand/icon.svg": {
+      "bytes": 3197,
+      "sha256": "942caa3783b117927cb64ed95a7141fe6e9ca469e5765fba9ebdc1aefebe4c57"
+    },
+    "brand/logo128.png": {
+      "bytes": 915,
+      "sha256": "1058aab6e28d9ea134c95444d35dd5d1e8df3e1cf64efb8b239952a1c0b828b7"
+    },
+    "brand/mark-16-ink.png": {
+      "bytes": 170,
+      "sha256": "451b8465fae4351baa7bb27f39d9ed9109ba385bae59a0cc549e69c15246bcdf"
+    },
+    "brand/mark-16-red.png": {
+      "bytes": 171,
+      "sha256": "32364f8c81ce83c230f27627daec4ebbcb3330b4ef873db1ff2abdd03ca72602"
+    },
+    "brand/mark-16-white.png": {
+      "bytes": 168,
+      "sha256": "2a758d08b15472762b1f596550fe6a2e727aad959b6422363ba13c7bee3d9466"
+    },
+    "brand/mark-16.svg": {
+      "bytes": 504,
+      "sha256": "c834b5bf2908b5ecf39be0ffad5d1bfe5fc3af3509c16f2c7cf06a107f536dac"
+    },
+    "brand/mark-24-ink.png": {
+      "bytes": 215,
+      "sha256": "b2c7106ed6ffc59e21234b593846429c137350e66e084467477ab68bca92e4bf"
+    },
+    "brand/mark-24-red.png": {
+      "bytes": 216,
+      "sha256": "d797a01e0cf4ba45d888b9021a76910c122cdf9ceac0588cc0e0ebe2b266dc5d"
+    },
+    "brand/mark-24-white.png": {
+      "bytes": 213,
+      "sha256": "e8dcf994b064a97005c3674f9eaf3eebe3635b774da22e96e6bceda6420c3b3d"
+    },
+    "brand/mark-24.svg": {
+      "bytes": 719,
+      "sha256": "39c806a73a36806e00211fdb007f698fb359073fb9fbdb58cd30e48110a980eb"
+    },
+    "brand/mark-32-ink.png": {
+      "bytes": 209,
+      "sha256": "8c7079a87fe6bb096b54a4e3db42bf1cff069cfee1110d58e16a584f94355f57"
+    },
+    "brand/moss-back-stand.png": {
+      "bytes": 978,
+      "sha256": "3e417b6903793dc091e024bed395c32fa9a172ac4bd07577b3fea4b9d04ca329"
+    },
+    "brand/moss-back.png": {
+      "bytes": 892,
+      "sha256": "a59ef1a9e842d05f51628bbc4195857a155c1b465ea89f40d1e3120cf6c354c4"
+    },
+    "brand/moss-back34-stand.png": {
+      "bytes": 920,
+      "sha256": "b09cb28e14d97a361cf7eb5c4d9f58f20a4bd439a454e02e79e686c9e1a05ee1"
+    },
+    "brand/moss-front-stand.png": {
+      "bytes": 1047,
+      "sha256": "ddf11b2832af6f9c31b9d9c7e53d6db2ad0b61673e56d056a4fd82e79c46d698"
+    },
+    "brand/moss-front34-stand.png": {
+      "bytes": 1230,
+      "sha256": "c600d0bb8108d673e2fe8ce405eb9f34e54ae16f14c001289fbcfcc210c93e89"
+    },
+    "brand/moss-head-8x.png": {
+      "bytes": 1277,
+      "sha256": "6932809b95821536ce598a26dc4bfbf803351ac71fe1c22e0aecd80145fb4613"
+    },
+    "brand/moss-head.png": {
+      "bytes": 488,
+      "sha256": "6197c14b27610f858b511e503f53ad858ba08c585036b2b8d7e3d816daca9110"
+    },
+    "brand/moss-side.png": {
+      "bytes": 1301,
+      "sha256": "650bb03c34dd9e3a41ea0d5c59fca1b35d4245c056471321eba7152e12a27ba7"
+    },
+    "brand/moss-sticker.png": {
+      "bytes": 558,
+      "sha256": "82429dc59c90da5a0a8247a4a791da0f4091dd19c9784ebfad6f9864ea0bcfd7"
+    },
+    "brand/moss.svg": {
+      "bytes": 1967,
+      "sha256": "1b887eee521bb49775c48954578ee02b5191db09d14f8c9556968d32e3aa47d4"
+    },
+    "brand/wordmark-gysa-4x.png": {
+      "bytes": 425,
+      "sha256": "10dde9d77e612309e33e9daeab1f2204d51dd8d523fd2ec484940bc8c4620a12"
+    },
+    "brand/wordmark-gysa-light.png": {
+      "bytes": 237,
+      "sha256": "f82732ec175e2785160f5ac1708bc5d7dbaa3b187a6234fd933dc35b9e8e8ba7"
+    },
+    "brand/wordmark-gysa.png": {
+      "bytes": 241,
+      "sha256": "4e662fb968a59bdaf42d365cf8f844c04d8e9658babd81a37db9f8a4a1092cbc"
+    },
+    "brand/wordmark-gysa.svg": {
+      "bytes": 1033,
+      "sha256": "f941fafc37d6978fce583bc76885e04e5a20217eb18ce2c2270823686ce9b1c4"
+    },
+    "brand/wordmark-moss-4x.png": {
+      "bytes": 416,
+      "sha256": "6457d0a7c279458b3e6fa5afcf17123bc403c1c83d0928a85cfbc29f58642a39"
+    },
+    "brand/wordmark-moss-light.png": {
+      "bytes": 224,
+      "sha256": "75d6f7f49fecca06f83b7fb5fe5da2f4c16dc9bb079c9011e931762013753357"
+    },
+    "brand/wordmark-moss.png": {
+      "bytes": 229,
+      "sha256": "812b7c02896945c987be7a2267df78aea72f902b53db7e049a4e0c5734dea7eb"
+    },
+    "brand/wordmark-moss.svg": {
+      "bytes": 1018,
+      "sha256": "6d79900c6fbef8d1e95c9bd8e42c97ceb3381d95ff02a0fad1cb97d4f67c5638"
+    },
+    "design/model-sheet-3x.png": {
+      "bytes": 26769,
+      "sha256": "7a6707bed3a97024cffe9b464108c83bdf56f5f89fbd7f64dd59235f8b27bed9"
+    },
+    "design/model-sheet.png": {
+      "bytes": 15937,
+      "sha256": "46bda879b2489c6fdd77e6cbc4a67f147b41368daf9ca5d775eaa01b7f54b48d"
+    },
+    "font/gysa-chunky.json": {
+      "bytes": 19830,
+      "sha256": "7ea28761f034a3c8a7fee5c25b2c3bdf08e19d234dfc190ec30e10195d8b2d2c"
+    },
+    "font/gysa-chunky.png": {
+      "bytes": 1550,
+      "sha256": "1a2131b240b2bcf62251b367cae36ee32e953a6c549a42cdf5760c39af598e05"
+    },
+    "font/gysa-chunky.ttf": {
+      "bytes": 9520,
+      "sha256": "d3ba2ab844bc06b1070cee432c516a50cc2e8cfc4faa7ff9b48e75667402473a"
+    },
+    "font/gysa-mini.json": {
+      "bytes": 19775,
+      "sha256": "53d2e36cc10ae0f69448584517887a02423719a63ef8040637dd83b155a041d8"
+    },
+    "font/gysa-mini.png": {
+      "bytes": 1178,
+      "sha256": "be03b4fe890936922829cdfac1417cd832a6eab31687e0e99d8d9fcdcead652c"
+    },
+    "font/gysa-mini.ttf": {
+      "bytes": 9672,
+      "sha256": "28b7416a0357a680b4accbdb4d467d383fbc7b1930bc1b35e25c4bc3c7149d67"
+    },
+    "palettes/golden-meadow-swatches.png": {
+      "bytes": 355,
+      "sha256": "2988616b5b432d69a0f59335a5b4374d4565ac4d5b3d05528a0270a54ca2d07e"
+    },
+    "palettes/golden-meadow.gpl": {
+      "bytes": 1456,
+      "sha256": "591366449a2e143867705a28a1cec2e37f49975e842f348ac36f63136f72d7a6"
+    },
+    "palettes/golden-meadow.hex": {
+      "bytes": 329,
+      "sha256": "9d7f4f1092e1e6f70beaa23c54edbe1b4fa950269c172ba3ed66b05676bddb50"
+    },
+    "palettes/golden-meadow.json": {
+      "bytes": 11372,
+      "sha256": "2167b8d482d6000ca07757e896373f26472e01a4e9a718dbfb41536bf06e87c9"
+    },
+    "palettes/time-of-day.json": {
+      "bytes": 6209,
+      "sha256": "1f3fee9b9dd1def649e2b328166be22e0922244965902aed3bbc7b2746fa8057"
+    },
+    "previews/moss-bark.gif": {
+      "bytes": 13056,
+      "sha256": "fed789ef48f35b227856ea841689878a43f9dc211775dc2bfb9c755bc1863759"
+    },
+    "previews/moss-blep.gif": {
+      "bytes": 7279,
+      "sha256": "bd0fc74c526cba2abbc065a6ae51583971c50875c945b53ef65434a4b4784763"
+    },
+    "previews/moss-carry.gif": {
+      "bytes": 20187,
+      "sha256": "c6f484234b2f635849f796276cdf2a39083b8236a372c2a81f65cfd80cda8dbf"
+    },
+    "previews/moss-circle.gif": {
+      "bytes": 41731,
+      "sha256": "2367957361525dcea67f3b9a39790ad43b79840f3c958f4c15512ba260c704c7"
+    },
+    "previews/moss-crouch_down.gif": {
+      "bytes": 13691,
+      "sha256": "02a6b63c3b243207ccc311860d991c941ca2be99fc8823bd65ec13de3c808018"
+    },
+    "previews/moss-dig.gif": {
+      "bytes": 9492,
+      "sha256": "a82dda953420a67b3d3616421ce239aef98cb43fe8468ecfb61a697d5b9fb9da"
+    },
+    "previews/moss-drink.gif": {
+      "bytes": 11081,
+      "sha256": "0af9a2d8b58fd5873c26f34a8da691817deed4302b5daa413c723bd3b0caf2dc"
+    },
+    "previews/moss-gallop.gif": {
+      "bytes": 22767,
+      "sha256": "48487a77972139045dd4e4a7a3e81e9a14331e00913c65ef35eb42bb510de482"
+    },
+    "previews/moss-happy_hop.gif": {
+      "bytes": 31622,
+      "sha256": "142d14d542e666caed14e45bc8e4f1a4238e54be06c526c0d3ef0f0210efdb24"
+    },
+    "previews/moss-idle.gif": {
+      "bytes": 16155,
+      "sha256": "10e89b1bab05ff92288455c91045bf02d27c2444108557c2aa498e3017025c18"
+    },
+    "previews/moss-jump.gif": {
+      "bytes": 44718,
+      "sha256": "1ee8faf1582052736e6e7f281e1dbb66ca5549f76f717af85626c9061837eed8"
+    },
+    "previews/moss-lie.gif": {
+      "bytes": 11856,
+      "sha256": "e365912246187447ce644a60c2d4ce3ae7f5a8f968e344f8bd77bd34c9b28249"
+    },
+    "previews/moss-lie_down.gif": {
+      "bytes": 22653,
+      "sha256": "88f4dc3c5ee66a2da0f7e73acc2f11cc35ab4e0bf0ce73ed4bf41b99f67584d0"
+    },
+    "previews/moss-look_back.gif": {
+      "bytes": 11367,
+      "sha256": "b78e94f1c722ba6190f0911d0421c0c92c747d3fdcb36b3c9affad219a71d9d7"
+    },
+    "previews/moss-nap.gif": {
+      "bytes": 12483,
+      "sha256": "ee16a365d2b1a68bf3bd15097921845e6f1c871f05ad922d510cdd5199bc0877"
+    },
+    "previews/moss-play_bow.gif": {
+      "bytes": 35164,
+      "sha256": "3c1a234da03d8fd6fc0091012b849a46f446dd1b6163f5575f858a8155adfbf1"
+    },
+    "previews/moss-shake.gif": {
+      "bytes": 38807,
+      "sha256": "4f508abc35b11f6b3a66d2252eec481f9041c0c6df484c1cb51b1bb97f09584b"
+    },
+    "previews/moss-sit.gif": {
+      "bytes": 14592,
+      "sha256": "28e4f50ff323781fae2df1295c16619b88f51557e7e6264950cafc954bef300c"
+    },
+    "previews/moss-sit_down.gif": {
+      "bytes": 21277,
+      "sha256": "99a879ba72eb0aeb0ced77afa9660d65b58aae9fc035fb27d1e87910ea49af4d"
+    },
+    "previews/moss-sit_wait.gif": {
+      "bytes": 22286,
+      "sha256": "e1e7494379c84bc26ec2942d71eaa3e1d6c8087af6f4008ea449cc4e9f4d34e9"
+    },
+    "previews/moss-sleep.gif": {
+      "bytes": 11580,
+      "sha256": "f15641865fe15a83d0557d9d42ebfe912aaac94b34e239dd73eae7f48c699b7d"
+    },
+    "previews/moss-sneeze.gif": {
+      "bytes": 14377,
+      "sha256": "cba810bb58cd448b3bb64623f9b3ad248651e403bc6a290fae2e500e4ad07d20"
+    },
+    "previews/moss-sniff.gif": {
+      "bytes": 20978,
+      "sha256": "cc58e17d3dd661f3cfb6708306a3e95618c14ad22de8655025b1744bf0f5cd11"
+    },
+    "previews/moss-spin.gif": {
+      "bytes": 40764,
+      "sha256": "8e48495c947cab1397eb7c78a15441abb010c7b7764355d25d556e4400794c82"
+    },
+    "previews/moss-stalk.gif": {
+      "bytes": 19837,
+      "sha256": "0820718803771ae4f2b94bd300685d4e0483f8ccee300217c0f5f1353002db9c"
+    },
+    "previews/moss-stand_up.gif": {
+      "bytes": 16023,
+      "sha256": "0a4cd9ffd41a6bdaaa59e996f45b2a06cbf0d8c9f2d66fb08e4aedaec805fa54"
+    },
+    "previews/moss-stretch.gif": {
+      "bytes": 38268,
+      "sha256": "cb9011cf36958ef6adde81cf9e36e7f8e2c994dc2b17b95d0167916fa62fcfd0"
+    },
+    "previews/moss-the_eye.gif": {
+      "bytes": 10830,
+      "sha256": "90b3a986801040bc493f008f0ef36ef3a703546e4625e8a7d36501c72b86977a"
+    },
+    "previews/moss-tilt.gif": {
+      "bytes": 9693,
+      "sha256": "17d9b5781cb7df74a671eadeb3973d27c0696a2e9f50d75a6b419b40e92183ce"
+    },
+    "previews/moss-trot.gif": {
+      "bytes": 20241,
+      "sha256": "d443cd7d3a47e9fbe815a227ff7bd0b0286dcf4ac129d1f0dcd2030558388f7f"
+    },
+    "previews/moss-turn.gif": {
+      "bytes": 22890,
+      "sha256": "3fa6664435a3e912eaec30b1d3e335c31e5ee0afc98facee7817deee6c28fe40"
+    },
+    "previews/moss-turn_away.gif": {
+      "bytes": 20257,
+      "sha256": "8f395b8f409be87a5a3169e13c06498ba45a924c924f0123e393e3f203184c80"
+    },
+    "previews/moss-wag.gif": {
+      "bytes": 9136,
+      "sha256": "a3925c3793718c609a0a48f0086619d85bb470639c77bc1db74574f2cd3a891b"
+    },
+    "previews/moss-wag_fast.gif": {
+      "bytes": 13365,
+      "sha256": "e1b5af705ac17cb315e518a96e1272ba1158a57559ad0daf8394c92a6ee45eff"
+    },
+    "previews/moss-wag_slow.gif": {
+      "bytes": 7101,
+      "sha256": "bae9b04416546fa0fbf6d73b7c7aaab4988307861d893179b40400f8fb128eae"
+    },
+    "previews/moss-wake_up.gif": {
+      "bytes": 25893,
+      "sha256": "d55af7668eb4d9d6f3394d74758d441e4ea6f6a794db8199eaf7b270ca3f60ed"
+    },
+    "previews/moss-walk.gif": {
+      "bytes": 20165,
+      "sha256": "66b8415bb983408fcd1dea90aea0a1f5a1f79e8e3db59dbe128e1e8d744d2d96"
+    },
+    "previews/moss-walk_away.gif": {
+      "bytes": 12524,
+      "sha256": "077f8a55bb30f98d5f0a2248dd83a7f2ec2151415cd0cab609b2fa448179b44d"
+    },
+    "previews/moss-walk_toward.gif": {
+      "bytes": 12014,
+      "sha256": "604b40fe878da0d10dbdfcaf122b353c5998b2e4cb8b2b2ce965eb616dd2aed1"
+    },
+    "previews/pup-herd.gif": {
+      "bytes": 22275,
+      "sha256": "d12e5c6020160e16bcd58f2857179b6ef1913c1edce2d5b89dcfe86348e6097d"
+    },
+    "previews/pup-idle.gif": {
+      "bytes": 11339,
+      "sha256": "77d3d8e36e2bff2f96078b03e721fa8975ac3bc25fee67905272843356166a10"
+    },
+    "previews/pup-sit.gif": {
+      "bytes": 8988,
+      "sha256": "4180d79b50c1ca7ee3a8f8fde1aa47d80f4d08571071014196bc094d8809f646"
+    },
+    "previews/pup-sleep.gif": {
+      "bytes": 7397,
+      "sha256": "6607200ff14c604d48785a94ccc67618638cfa179ff1acde408a6eaaec403682"
+    },
+    "previews/pup-trot.gif": {
+      "bytes": 11602,
+      "sha256": "44477dd906324d4327f4ac4a6b85a2dd4514935a3d7ef2f2f5f6d56a8290ee9c"
+    },
+    "previews/pup-tumble.gif": {
+      "bytes": 19440,
+      "sha256": "d1e520b5b506eb674d5ba4f323b966cd4f02fa1cb19e52c576c9d9713a66bbd4"
+    },
+    "previews/pup-walk.gif": {
+      "bytes": 9186,
+      "sha256": "13fa122e6ee9a43f6837e6446106b89905197808b5281ff8ca4df4cf933c9c2c"
+    },
+    "previews/sheep-escape.gif": {
+      "bytes": 40289,
+      "sha256": "04bf0debc59de8f7a54dc2c190feeb80f6aa519143de1539a7d60481d4284d00"
+    },
+    "previews/sheep-graze.gif": {
+      "bytes": 6498,
+      "sha256": "232788354a8ebcf0713acf0f93a37a6f62046ddd6182ac06f02fd96b3d82aa39"
+    },
+    "previews/sheep-hop_in.gif": {
+      "bytes": 23920,
+      "sha256": "27fe9638f85701fa5709979f3ebb009a1dead6c76be7c2bdec33fc3babcbe798"
+    },
+    "previews/sheep-idle.gif": {
+      "bytes": 10913,
+      "sha256": "93d59f49290f1881b486acf6aaa662af9dea06d963282cbffde263fef3e2546b"
+    },
+    "previews/sheep-named_graze.gif": {
+      "bytes": 6671,
+      "sha256": "342e20694c2e90e6dc5f725e6b7c91458cc55903a72838485028cc080daf84ca"
+    },
+    "previews/sheep-named_idle.gif": {
+      "bytes": 11365,
+      "sha256": "f619c07359e0579dd2e2a226d2cc13d79d016bca6b621d7365c1ba6cb695e6a8"
+    },
+    "previews/sheep-named_run.gif": {
+      "bytes": 14131,
+      "sha256": "f262d26da4d4e706caddaf07b96a1a902a26df13ce2a5b6d17dddf8b690f4b4a"
+    },
+    "previews/sheep-run.gif": {
+      "bytes": 13833,
+      "sha256": "64abec8f2d0759aabc438540fa91fe94816bd6c15e9726243e7f378627f6eda2"
+    },
+    "previews/sheep-scatter.gif": {
+      "bytes": 19633,
+      "sha256": "d8d3cd895cf70b1397d371ec3c06d54029c25e66f9031e99f695313fbc5b6273"
+    },
+    "previews/sheep-walk.gif": {
+      "bytes": 11629,
+      "sha256": "307d603e4f31521574bba5423c9671935e1a7988c1beeb44a2633a4c14a5e09b"
+    },
+    "props/ball.png": {
+      "bytes": 125,
+      "sha256": "0ed088dba324bd71f6fc96c7a96becea24aab2ed5a04f2ae9373fd9d7e4c94f5"
+    },
+    "props/barn.png": {
+      "bytes": 1017,
+      "sha256": "197129797bf1a5fb9f1c02c89963eb1c680fbcf357a56a88266d8d7c0db80984"
+    },
+    "props/barn_far.png": {
+      "bytes": 648,
+      "sha256": "cfbe44f77e068ccc79a38afa15ee588806a4f03ec663155e0aded9d2d51f02f8"
+    },
+    "props/cloud_l.png": {
+      "bytes": 328,
+      "sha256": "1ea62150b530ce3a38ad25f524bc88ab0209d9f7356c40706a6155e42549b747"
+    },
+    "props/cloud_m.png": {
+      "bytes": 238,
+      "sha256": "66e83e46194e1399a450860f616ca74bdf3319d2b3afa25fcecae834d3c0b2bf"
+    },
+    "props/cloud_s.png": {
+      "bytes": 196,
+      "sha256": "ed5268feee2618aad09bb871c80fda774173012a16bba1566e59b729d27b5526"
+    },
+    "props/dirt_mound.png": {
+      "bytes": 163,
+      "sha256": "b2a25fec409063c711f031c125e85f3a9ff814d855a5c1d962b111c6e52a7da0"
+    },
+    "props/dug_hole.png": {
+      "bytes": 183,
+      "sha256": "c7f62eb7673cff91987afcc230d7069b82cffd6198d2908a4760a320fa0f697f"
+    },
+    "props/fence_post.png": {
+      "bytes": 134,
+      "sha256": "3d253789f014f86fb2342eebd43331b8e640d0bdcd78fb2142dbad2b1584e14b"
+    },
+    "props/fence_segment.png": {
+      "bytes": 122,
+      "sha256": "fa2396452b61da097ae633d742965a9a08b10d33ba73dc6183a09f19d904122e"
+    },
+    "props/flower_pink.png": {
+      "bytes": 131,
+      "sha256": "a2d79e8a39515df17bb59939d61b3584590ac645b531a6ebd1a26b895de7094b"
+    },
+    "props/flower_white.png": {
+      "bytes": 118,
+      "sha256": "9cef56d6595d8095178eef52d46954bca49fc744fb15ba2bf4eab42d474c62a5"
+    },
+    "props/flower_yellow.png": {
+      "bytes": 118,
+      "sha256": "2baedf21aebbd3dcfac381cddc3e290c01c25839bbd07606f9588fb5dd7f645a"
+    },
+    "props/food_bowl.png": {
+      "bytes": 201,
+      "sha256": "708b8d5079d7888415e0796536581d00cfea62c049f22f6e75e5be8d3075aacc"
+    },
+    "props/gate_closed.png": {
+      "bytes": 312,
+      "sha256": "d7bb4234d0e4dea5109c5c14b73159c899d6da3608724219b5cd62eb35334475"
+    },
+    "props/gate_open.png": {
+      "bytes": 305,
+      "sha256": "3c1c240a7a2ba4f19856c169d720c7a1b7f1174b841315d2f6b751263caff4c1"
+    },
+    "props/golden/ball.png": {
+      "bytes": 125,
+      "sha256": "a55edded04cb6e3b4bc2fbee1ed205ed5dc63910092c09597db2846fac535ad0"
+    },
+    "props/golden/barn.png": {
+      "bytes": 945,
+      "sha256": "1ec25164732916eddd991c28f94aa369bd60f2900753f7f86117d90bba561bb0"
+    },
+    "props/golden/barn_far.png": {
+      "bytes": 625,
+      "sha256": "4effc1e6f6d7ede83765ab1f3adade6c4ec10c6940c36a838c717246885770c0"
+    },
+    "props/golden/cloud_l.png": {
+      "bytes": 300,
+      "sha256": "9c2b4500fac14bee28b5729948fff208882338e22179788061f39ef6d56fe903"
+    },
+    "props/golden/cloud_m.png": {
+      "bytes": 249,
+      "sha256": "514f8df7e750cfae6d1b47c8dba272a989a428daa0cdaa02267061db0978688d"
+    },
+    "props/golden/cloud_s.png": {
+      "bytes": 200,
+      "sha256": "b2eb86598c4f8ab3a061d6fdc0ac0b7322c42875a907c52d831bef1e68097ad1"
+    },
+    "props/golden/dirt_mound.png": {
+      "bytes": 154,
+      "sha256": "aeaf475e52d06591d450545076e112c15cf67792311e1c05af702ce419f71384"
+    },
+    "props/golden/dug_hole.png": {
+      "bytes": 180,
+      "sha256": "c4ba82369b5ba8c5fc0fb2357d85c44baaa5fc470ac67e72266b983517b2ebfa"
+    },
+    "props/golden/fence_post.png": {
+      "bytes": 130,
+      "sha256": "b658afa15c0cc3344dc65a285f78bbb3bd11be8b64d391fbe551420ff0bddcdb"
+    },
+    "props/golden/fence_segment.png": {
+      "bytes": 120,
+      "sha256": "606491455a480753da70d12290532a781f90f111bec341dd6f6cb4e7e53efbe0"
+    },
+    "props/golden/flower_pink.png": {
+      "bytes": 129,
+      "sha256": "28293ec0d669ae06ebcf4f3988390c43a56db7d65edb9be22d1f542febd03f8e"
+    },
+    "props/golden/flower_white.png": {
+      "bytes": 118,
+      "sha256": "338ddf3b40ca46b2b4155061bbc14f6f1e620a9a0165f6b24346528d3b2522c0"
+    },
+    "props/golden/flower_yellow.png": {
+      "bytes": 118,
+      "sha256": "c6689b0255a1b3a9c11b146998b32634044854680202e280eb571f90559e6b87"
+    },
+    "props/golden/food_bowl.png": {
+      "bytes": 208,
+      "sha256": "f96b3c985c8f1891592538eb24439650063b0885137d1b9442341a4520bde43c"
+    },
+    "props/golden/gate_closed.png": {
+      "bytes": 295,
+      "sha256": "94129d85be5b49e00f996fa1c02cff61c4aaad52df9b6112418e7a76d461acac"
+    },
+    "props/golden/gate_open.png": {
+      "bytes": 295,
+      "sha256": "d9612495abfd383d3b45ca63dcd3f60dc1cc21198e5eaee08d7645d0f377d82c"
+    },
+    "props/golden/grass_tuft_0.png": {
+      "bytes": 144,
+      "sha256": "e120433f38be7585615c51a0b759f6373201e807574deccda96f46b33948d922"
+    },
+    "props/golden/grass_tuft_1.png": {
+      "bytes": 145,
+      "sha256": "3939448d723e1e618846359e6ce77a9a5a586f3e8fdfffcd50f2c1ab5e605dce"
+    },
+    "props/golden/grass_tuft_2.png": {
+      "bytes": 134,
+      "sha256": "787c6de51021c539112a1b42fbaad3178be3ce13c8c3d60646ef144bf3a92949"
+    },
+    "props/golden/pebble.png": {
+      "bytes": 110,
+      "sha256": "6f8b6ba0d784b376f69ee6c045f10dfbede42f82fd110adb7f70e7018c01c0cf"
+    },
+    "props/golden/pen_corner.png": {
+      "bytes": 325,
+      "sha256": "9d55fe13db2f39bb026533e534ff9b4556a1c00a3011fd0b5e405cdf85a7abad"
+    },
+    "props/golden/pen_sign.png": {
+      "bytes": 205,
+      "sha256": "58afa040375652a5b55c65ec15973eaeb40847b455986aa318a79e2337adbc27"
+    },
+    "props/golden/sign_board.png": {
+      "bytes": 211,
+      "sha256": "de57e34ea29aeaddc37937eab069bddac5c52ef5ee51b2823831e66ad5b2faa9"
+    },
+    "props/golden/stick.png": {
+      "bytes": 156,
+      "sha256": "38c945f0750bfe9687b9d4e8d0f85be5c8a4a8242ca4f797e2732197a06a37b6"
+    },
+    "props/golden/sun.png": {
+      "bytes": 212,
+      "sha256": "a00cc90135ed829f891d3c00dd58083a90568fc59fa5532f3f8a9e67dcdae67f"
+    },
+    "props/golden/water_bowl.png": {
+      "bytes": 168,
+      "sha256": "a591eaff8f1c11f5a15afe1a7955e6f5c5fb2db0eb281a8136fbd5b6a46cc0ea"
+    },
+    "props/golden/windmill.png": {
+      "bytes": 454,
+      "sha256": "6da1753750a1cfa0cb638c6719e1c474e01214d0b1b251f2f36f9ec600665c2e"
+    },
+    "props/golden/windmill_blades_0.png": {
+      "bytes": 392,
+      "sha256": "aa307384bfc6546c05d5724cbf995c78154c1d14be982c6cd60fc3c14b2fb8e7"
+    },
+    "props/golden/windmill_blades_1.png": {
+      "bytes": 560,
+      "sha256": "5bf91d74ee19a4041261ce1cab4cc06cec85156e4cbbee701d171c7c31e6e8ad"
+    },
+    "props/golden/windmill_blades_2.png": {
+      "bytes": 563,
+      "sha256": "d52b558ca805dd49123b488a1e4eb46453a6a9a1f7650a18afc87eb9a98283d1"
+    },
+    "props/golden/windmill_blades_3.png": {
+      "bytes": 542,
+      "sha256": "f228d96d869b40df249abb94d9e5a1bf4c71108fcbe2a6eb28f73c0d7c07cb30"
+    },
+    "props/golden/windmill_far.png": {
+      "bytes": 343,
+      "sha256": "2caea7d6a6b0081caffd5eabfc9e4e689815d58cc70001ae77642d32d446d302"
+    },
+    "props/golden/windmill_far_blades_0.png": {
+      "bytes": 239,
+      "sha256": "af38671913d572342bd418eb1c71e8ccfa12f00a9a790a5b1f77cfd00b3396c1"
+    },
+    "props/golden/windmill_far_blades_1.png": {
+      "bytes": 367,
+      "sha256": "4b4520a152ee6d9709cb523f9ad2f975c6bd1b089b59d8007731e835b724563f"
+    },
+    "props/golden/windmill_far_blades_2.png": {
+      "bytes": 337,
+      "sha256": "b9143fdf2e5e61887df7c7e8a28fdd709286b91974b0b7a73cd311c030c8cad2"
+    },
+    "props/golden/windmill_far_blades_3.png": {
+      "bytes": 359,
+      "sha256": "98e71042f62c78843585837dbba194e75e54f3d7c17aae9fbcf3f05b028fb7d0"
+    },
+    "props/grass_tuft_0.png": {
+      "bytes": 145,
+      "sha256": "d4bd7471127d083ab89e6f5aaea63d17c299af0093d2c9e12e4fc34b74142465"
+    },
+    "props/grass_tuft_1.png": {
+      "bytes": 140,
+      "sha256": "75814b7e7e3a9518e184992d59fbb7a18236bdd86702196af7102412770dd872"
+    },
+    "props/grass_tuft_2.png": {
+      "bytes": 134,
+      "sha256": "65c93dfa17cb364918dd046999a623a0a7ca9f066bdfa4e70e9bbc03ecf6b4b5"
+    },
+    "props/moon.png": {
+      "bytes": 190,
+      "sha256": "57ed934bc426eaf815a40f9647e287646452f8bef16781d670bed899b33045e1"
+    },
+    "props/morning/ball.png": {
+      "bytes": 125,
+      "sha256": "bd6b78654f58394bf5a487b802fde68794dd8e47b18becbcb5ad0a28439f3f24"
+    },
+    "props/morning/barn.png": {
+      "bytes": 947,
+      "sha256": "eaa852425bf8084eb866ff69c7634a698d4c227a7a0cfcd45a51fbf43c1b601e"
+    },
+    "props/morning/barn_far.png": {
+      "bytes": 630,
+      "sha256": "6c8dadbb713e388ad32847715fb75746a95dc668669b5aa1d31bf561434bb52b"
+    },
+    "props/morning/cloud_l.png": {
+      "bytes": 321,
+      "sha256": "36195ebb1c873c6839087c50db76f4aa5a4fdf757812959bfb21da8445ee4a5c"
+    },
+    "props/morning/cloud_m.png": {
+      "bytes": 222,
+      "sha256": "4e95c83a4de7ac8ccb5115541984491e1fb415c3d38a4416769935a43b9fe718"
+    },
+    "props/morning/cloud_s.png": {
+      "bytes": 187,
+      "sha256": "6c0ca0d8589057a3c211a217dca118597d74cbc2ed22566254f6f5f25dc89915"
+    },
+    "props/morning/dirt_mound.png": {
+      "bytes": 153,
+      "sha256": "eb08348edbf2a4d91d5a303d959deb245621971710de48533fa53627dea2a1ff"
+    },
+    "props/morning/dug_hole.png": {
+      "bytes": 180,
+      "sha256": "7078e770b120f006d004863daa0eba4782ee0f44561017894ee176b941aa88ce"
+    },
+    "props/morning/fence_post.png": {
+      "bytes": 130,
+      "sha256": "eb6cbef7eb56023634dbe113c2599598ff85d0e7f39e0a821571bfe8210e2a5c"
+    },
+    "props/morning/fence_segment.png": {
+      "bytes": 120,
+      "sha256": "67a3d7bdd9856f2df2575eb09ea5fd9e5e57401160230b968e8dbbfec19e9015"
+    },
+    "props/morning/flower_pink.png": {
+      "bytes": 131,
+      "sha256": "191a46cdf91db46abdbc953e31d14d5e51be734f55fdab4f3c3b1b39790893d7"
+    },
+    "props/morning/flower_white.png": {
+      "bytes": 119,
+      "sha256": "864ce6bc0398d77e4b93f7ac127f0c4190e5a7374d68968109c278292b8486de"
+    },
+    "props/morning/flower_yellow.png": {
+      "bytes": 118,
+      "sha256": "966a65ce8c322e51c576c8af5814a3c0bb8e878db41c3a912d793f29c6abe819"
+    },
+    "props/morning/food_bowl.png": {
+      "bytes": 205,
+      "sha256": "26a9d317fa14f3ad2a3de963fbba31f984119c0ab0f9ca433bc9f5f90b066731"
+    },
+    "props/morning/gate_closed.png": {
+      "bytes": 293,
+      "sha256": "34752df7bd2b47ff160ded736c10df30e14782805c5f198a5cc7f54e94c32d53"
+    },
+    "props/morning/gate_open.png": {
+      "bytes": 297,
+      "sha256": "ff4284fda0262f15c59b7fd907c9c1c061c6d256c803296b7182315aab927484"
+    },
+    "props/morning/grass_tuft_0.png": {
+      "bytes": 144,
+      "sha256": "a3c0e9b42c99f9375c46946f7bc2d86ba204c4a32d30333e2c0778cc022d1538"
+    },
+    "props/morning/grass_tuft_1.png": {
+      "bytes": 142,
+      "sha256": "5f583f24457abd44e51dee2838768c60e8e7b991c40904a14220db6c756b854d"
+    },
+    "props/morning/grass_tuft_2.png": {
+      "bytes": 134,
+      "sha256": "b5d7b326fdf31887504c120cb8702d804ce026cca6c5f235fd25433b8df33d20"
+    },
+    "props/morning/pebble.png": {
+      "bytes": 130,
+      "sha256": "cefa6a85c40d9e9ba0c98009784582c5355c6fa5b56021b75aa87155b00db93f"
+    },
+    "props/morning/pen_corner.png": {
+      "bytes": 325,
+      "sha256": "4098f28ff6423ba610cd456a295092b6110db3a4ca55e32b5850cac3d4af21f8"
+    },
+    "props/morning/pen_sign.png": {
+      "bytes": 205,
+      "sha256": "79db4f38116844e66f33c94f3ba0a52addfcd174a659981149225cee75ee0e06"
+    },
+    "props/morning/sign_board.png": {
+      "bytes": 211,
+      "sha256": "25533ec6ac7bce0bd38e58698a8a2c34c2bdee12fb38241f2f798652a4f84352"
+    },
+    "props/morning/stick.png": {
+      "bytes": 155,
+      "sha256": "ece51771335b5fe070b932f00e028cc0cd273d1b05020e6f2b8a7a8a97d5201a"
+    },
+    "props/morning/sun.png": {
+      "bytes": 212,
+      "sha256": "ede455edb0a025a4c3006451ea7269ee766be89661c86ae702a8e720b6210e3c"
+    },
+    "props/morning/water_bowl.png": {
+      "bytes": 170,
+      "sha256": "977dd818d268fb29b71279661fb285b8a1c1de1e8d7f54121e990201d14b6197"
+    },
+    "props/morning/windmill.png": {
+      "bytes": 452,
+      "sha256": "e478724b0a02da41f2f42805ae378096d6cd8059113af04b1f6ab3fb5be2f8cf"
+    },
+    "props/morning/windmill_blades_0.png": {
+      "bytes": 378,
+      "sha256": "b8f926a93e55399b6d87c7496518e36c0690427892af203d6d325ab6a30b4c21"
+    },
+    "props/morning/windmill_blades_1.png": {
+      "bytes": 578,
+      "sha256": "9ab144bc6be20a1311601511c53a707e3a5af92028bb487872b44806266573f9"
+    },
+    "props/morning/windmill_blades_2.png": {
+      "bytes": 591,
+      "sha256": "b8df282dbed272e193edd14709de09140314bad44b2fced2b96b6ca61ba94ae6"
+    },
+    "props/morning/windmill_blades_3.png": {
+      "bytes": 572,
+      "sha256": "0ddace20f5e2fdd54955825f576681fb1b2fd6474c19836a5ccef69e86496d73"
+    },
+    "props/morning/windmill_far.png": {
+      "bytes": 347,
+      "sha256": "349a7fa78e18148cf9ffa8f0e2f5355b2d297e3d44f90135ec23a76954468e3f"
+    },
+    "props/morning/windmill_far_blades_0.png": {
+      "bytes": 249,
+      "sha256": "4c7cafacc360ecd2dbb247568584417d1fc06bc014e03e8f97514dcaee7e55ba"
+    },
+    "props/morning/windmill_far_blades_1.png": {
+      "bytes": 358,
+      "sha256": "accf6546ce902b738ea173d2a4db757ac197b991a0b3590b530b2aebce5a1f4f"
+    },
+    "props/morning/windmill_far_blades_2.png": {
+      "bytes": 338,
+      "sha256": "5c6ad8e6e3df595b8b491b53f728602de413cf3c494cb66078cc4d1e60393bcb"
+    },
+    "props/morning/windmill_far_blades_3.png": {
+      "bytes": 354,
+      "sha256": "9b84b6f31630397fc6f2c468b98f0db6db5c23c48388adc63666b1e808489e44"
+    },
+    "props/night/ball.png": {
+      "bytes": 131,
+      "sha256": "ce88da1981039e4e143cc500de47b46aaf62d66af6272e7344290a0a0c85d5d2"
+    },
+    "props/night/barn.png": {
+      "bytes": 901,
+      "sha256": "e0c986ae5215b61bc215554edf582f6c745b7f74a43a834309eae382c0450cd1"
+    },
+    "props/night/barn_far.png": {
+      "bytes": 594,
+      "sha256": "606fb9957b0b44c1e83296b4aa4c4b01647cde1b1f344497422ea2c9fb4f5cb4"
+    },
+    "props/night/cloud_l.png": {
+      "bytes": 301,
+      "sha256": "33247674e0576104ae556b561b46cdfa11d7071dcabc244727ac40f0afbba8ea"
+    },
+    "props/night/cloud_m.png": {
+      "bytes": 246,
+      "sha256": "db7f3bcbbb5275656efe8963982f354db8130d251cbe3034efe97935d6349565"
+    },
+    "props/night/cloud_s.png": {
+      "bytes": 198,
+      "sha256": "f3ce87e99642f694a6cdd16478c302bcfa53522812b623702f28702acd63577f"
+    },
+    "props/night/dirt_mound.png": {
+      "bytes": 153,
+      "sha256": "5350506b3947141794e97a701bd5aadc6f4b294d12701036d441123edf6c128b"
+    },
+    "props/night/dug_hole.png": {
+      "bytes": 180,
+      "sha256": "bc6d8ff7043597b385a73d4c20937f2d68df1265a9b837c5a7e50d25cdfa58ba"
+    },
+    "props/night/fence_post.png": {
+      "bytes": 131,
+      "sha256": "66c6552d869bc479794b41692ee4bdf3f911dca10f1dfa202ee7c5dcb977e5bd"
+    },
+    "props/night/fence_segment.png": {
+      "bytes": 136,
+      "sha256": "8aa9639c4c769a0dacaf04dab4910e69ef359aafeb479e467f82d0c9cca05f13"
+    },
+    "props/night/flower_pink.png": {
+      "bytes": 129,
+      "sha256": "38c988149fcebc0eed4378359cf989a07ed9c842c31331316f888c2ca78ee657"
+    },
+    "props/night/flower_white.png": {
+      "bytes": 130,
+      "sha256": "ed3a059fcc261f1956a7d9d6a5e35a4fb7f01b1eaab595870e32cfef7b09f65c"
+    },
+    "props/night/flower_yellow.png": {
+      "bytes": 129,
+      "sha256": "c23b0b4716146d8f20a885cffba7d118b293a348585ed9453da2d74cabeb726c"
+    },
+    "props/night/food_bowl.png": {
+      "bytes": 206,
+      "sha256": "578c6a47342c510874d6af6b36e8556fc3c20d1b8df27ec6b6bb2dab28a81d37"
+    },
+    "props/night/gate_closed.png": {
+      "bytes": 286,
+      "sha256": "aa0bc891ed6929615885d84425ff953dc51e0d1a1241d39f11ea5f667428aec1"
+    },
+    "props/night/gate_open.png": {
+      "bytes": 289,
+      "sha256": "a20e89ddf0aff2df64c874ece6f9d12d92fd21f756d3138b711998d1cd2965ce"
+    },
+    "props/night/grass_tuft_0.png": {
+      "bytes": 144,
+      "sha256": "df24f3aa8bdc45251dc6722394af51f1f2a4563aacdbe549bcc10cc3afbb3372"
+    },
+    "props/night/grass_tuft_1.png": {
+      "bytes": 142,
+      "sha256": "415dcd21ded26fbb0159dec4e9cfee55d4b030f8e7b317525f2c9d4857f25b9c"
+    },
+    "props/night/grass_tuft_2.png": {
+      "bytes": 134,
+      "sha256": "c798e50f2fa2c9569a602199b28dc22333fb6c677684b76a890aedf4a661d0cb"
+    },
+    "props/night/pebble.png": {
+      "bytes": 118,
+      "sha256": "d76e2bef0c9bdc51c5d3ef6af26bffc8c53bc8b4160031fffd6fc54703b9b004"
+    },
+    "props/night/pen_corner.png": {
+      "bytes": 317,
+      "sha256": "62cb92c679e62261b73595b9283dccf4602fc6df66e8d20e0d5cfefd02fffb15"
+    },
+    "props/night/pen_sign.png": {
+      "bytes": 207,
+      "sha256": "973706b5edf02d1174694d0b76cae71a2665024a5b6bb270287d83d75dfb0cfc"
+    },
+    "props/night/sign_board.png": {
+      "bytes": 211,
+      "sha256": "989d001a451d3538be6484fa325ad4967c5daa95ea4427bbbd4d654121eb84fa"
+    },
+    "props/night/stick.png": {
+      "bytes": 154,
+      "sha256": "0126821ca54dcdbc63c2865942409dfe093117a29f5225a044ee10ca91ff7b2c"
+    },
+    "props/night/sun.png": {
+      "bytes": 210,
+      "sha256": "7c95fd3c3792d7ac65694486a62ec0322ce1276bcee1645154de3597022750ac"
+    },
+    "props/night/water_bowl.png": {
+      "bytes": 168,
+      "sha256": "b5ddb1d5ab0d3aed33a4974739078cccd1ac07c573614d34cefea6cfaf64973f"
+    },
+    "props/night/windmill.png": {
+      "bytes": 444,
+      "sha256": "da4459b9f0822a65beab17d06b3b7617ee8219ad9bb025e6a620482f0096d72f"
+    },
+    "props/night/windmill_blades_0.png": {
+      "bytes": 391,
+      "sha256": "608358b9146f7cc8574016823295ebcef05c2bd0311ebc1b5dfc26b7d1286885"
+    },
+    "props/night/windmill_blades_1.png": {
+      "bytes": 561,
+      "sha256": "7a19666429a56684a3b0829fdbd59874f6ffda4fce03e470e93e499a1b9bedc0"
+    },
+    "props/night/windmill_blades_2.png": {
+      "bytes": 568,
+      "sha256": "59fbc2c5a8dd96ea761c4e4c9d279885ff66afba1849bf512d43b6505005dff6"
+    },
+    "props/night/windmill_blades_3.png": {
+      "bytes": 545,
+      "sha256": "a5a3d756227e6c158dfbfd5597035f99f06f7c535948bd0df1eca925fd452306"
+    },
+    "props/night/windmill_far.png": {
+      "bytes": 343,
+      "sha256": "c5c92255639acfb6fae48e76826451e67a54ff42d21f2fbd12339965f416bebe"
+    },
+    "props/night/windmill_far_blades_0.png": {
+      "bytes": 243,
+      "sha256": "a58d36af8765098a8c5dd02b5d158ff5b7833d6d47a30af9ccdd040a6c27d868"
+    },
+    "props/night/windmill_far_blades_1.png": {
+      "bytes": 373,
+      "sha256": "0ea38cba5d941519a82cdfe958c2edbac7ba00df537fde244a76303bf5744129"
+    },
+    "props/night/windmill_far_blades_2.png": {
+      "bytes": 336,
+      "sha256": "30932e3c119bdb6280eb6077813b7d95d12fb1a3b92fdd2f30601e061d7c868a"
+    },
+    "props/night/windmill_far_blades_3.png": {
+      "bytes": 386,
+      "sha256": "849045f9815ef5a832a74b731ea06815b31a5f097b6767e382a8d1881dc52b45"
+    },
+    "props/pebble.png": {
+      "bytes": 131,
+      "sha256": "106fa3933c8df4ee7e7430f64af79355922f0f76b8e8710c35a1e3b7381eb32d"
+    },
+    "props/pen_corner.png": {
+      "bytes": 347,
+      "sha256": "1904c190cbe8d1419c8312bc427bad0b1140fbcf5d706cf584cec0ccb3b4f64b"
+    },
+    "props/pen_sign.png": {
+      "bytes": 226,
+      "sha256": "77dd17e76e43edc012c83560188a44ee70b040e92fb99f074955326c7976f381"
+    },
+    "props/sign_board.png": {
+      "bytes": 224,
+      "sha256": "7cf1f9eb49294c86f6ddef88244ef4102ef4d76e4a5cffc53cb48a591a27eea7"
+    },
+    "props/star_0.png": {
+      "bytes": 75,
+      "sha256": "f4e2240c2887cc97299ba5c53243bef8f232293ac2c567eb8eccb5083537f824"
+    },
+    "props/star_1.png": {
+      "bytes": 84,
+      "sha256": "b510ae83ea748b4c99a904db79e432f29f5dbb2f82ff624d1ad42d0e45e48036"
+    },
+    "props/star_2.png": {
+      "bytes": 106,
+      "sha256": "aa3f9bb24198a5694bb3dbd18f64660ebf0378c92980cf040aa1498d6aa4ce04"
+    },
+    "props/stick.png": {
+      "bytes": 161,
+      "sha256": "87a8d95c2198daf1a437b21bddbbd337e4c726c9c1da6c45e4df4056fd63179e"
+    },
+    "props/sun.png": {
+      "bytes": 221,
+      "sha256": "a221332d4e10c8267964197855a20c2668baefd1ba061b411b845df3a245f3ad"
+    },
+    "props/water_bowl.png": {
+      "bytes": 171,
+      "sha256": "08f67b665ec0424e2389b83e7d3cd6545b8bd8a464f13b1864ed7b51ce276cef"
+    },
+    "props/windmill.png": {
+      "bytes": 492,
+      "sha256": "50ad4d3cd656a2cfc3f41088e3ae5f5fd66d4660fc4c9cd1b56cee373ce55471"
+    },
+    "props/windmill_blades_0.png": {
+      "bytes": 416,
+      "sha256": "770a2cb65ef32ee7bccd6375ca520ef0a422398f217cc6e28953fccbb5dbbf81"
+    },
+    "props/windmill_blades_1.png": {
+      "bytes": 589,
+      "sha256": "891d386b0f1f8054927e0f6ac9bc3c1b3dab4832ac6ed44d2ba43df18576c170"
+    },
+    "props/windmill_blades_2.png": {
+      "bytes": 631,
+      "sha256": "e538e9dc37301823643b48df5c6f203ef1df93dda0fb4794096277c5a5615c74"
+    },
+    "props/windmill_blades_3.png": {
+      "bytes": 599,
+      "sha256": "f4cbff6f5ab3f03e14c463df1644273e46adf9e3898601b3c2cc6e6993cf99e2"
+    },
+    "props/windmill_far.png": {
+      "bytes": 359,
+      "sha256": "9c2713578150575588eb8a1c3d47ee3db1c7cce0b89ee0bda3c53ade59f3001f"
+    },
+    "props/windmill_far_blades_0.png": {
+      "bytes": 266,
+      "sha256": "b1a6fb5cdfb3bb5f79c0b1afc00d12e48a9a95cd8c444944d3c17f93f07f42a9"
+    },
+    "props/windmill_far_blades_1.png": {
+      "bytes": 362,
+      "sha256": "dfb2b990066193b0717e09422af630efc508eb2c5816cb0e19f0d9a6e32d4a8c"
+    },
+    "props/windmill_far_blades_2.png": {
+      "bytes": 346,
+      "sha256": "d25dc862239b10025e06ffc460dd594b2a47c22ef9123e674fc7fb6040fe1789"
+    },
+    "props/windmill_far_blades_3.png": {
+      "bytes": 373,
+      "sha256": "68d1d69ff58b1d6ba673e9b9b935ad0ef6687dba97af5110511959ea003e35b8"
+    },
+    "scenes/readme-banner-1x.gif": {
+      "bytes": 76233,
+      "sha256": "d0e7526bf29e0d63946f6a447265f1a5b755137220b4f7dbe054286d40cbc778"
+    },
+    "scenes/readme-banner.gif": {
+      "bytes": 250561,
+      "sha256": "9b43ba47a339bdeb6d5a9c4f861b5a8339a0c73ac548f7b4d0b5b832443a49b0"
+    },
+    "scenes/scene-day-3x.png": {
+      "bytes": 8949,
+      "sha256": "9ec936d892ba89bcd1ba28d7e137ff75bb245ee172a441310aaf80dab94ec071"
+    },
+    "scenes/scene-day.png": {
+      "bytes": 6587,
+      "sha256": "8743a9a7533025d6be30314b468a8930c9ad36a4616f70b027bf4253bdc24338"
+    },
+    "scenes/scene-golden-3x.png": {
+      "bytes": 9008,
+      "sha256": "bf0dd5eee26ac9f8450306efad363b4c7981f626ca95966ce8746a98358fe218"
+    },
+    "scenes/scene-golden.png": {
+      "bytes": 6563,
+      "sha256": "727688e38dff1ed85e5f73017ccc79e5f7874aafcf1193465ab55eb4185db917"
+    },
+    "scenes/scene-morning-3x.png": {
+      "bytes": 9003,
+      "sha256": "5dc687379250d83459a473b3f4ccaa841c869288ce797d5d0f1e54493b75e796"
+    },
+    "scenes/scene-morning.png": {
+      "bytes": 6602,
+      "sha256": "8190730e3835590bceec21beb594850c392f44cef5461d21d63cd016cc564501"
+    },
+    "scenes/scene-night-3x.png": {
+      "bytes": 8388,
+      "sha256": "cd4a4f3aea1b7fd86de5abe2b2fc34533526adfef3234f40689a5a9e80d4be1f"
+    },
+    "scenes/scene-night.png": {
+      "bytes": 6086,
+      "sha256": "aa1a53bf0fcbb87016606778f5821e382f18cebc23b473e5cc18c2d5d1bd952f"
+    },
+    "scenes/scenes.json": {
+      "bytes": 635,
+      "sha256": "9fe671cb9592f6ed6177a25dcf59c5668f1011adb53ab1fe6015168b79cecbb0"
+    },
+    "scenes/title-card-3x.png": {
+      "bytes": 8734,
+      "sha256": "d490dbbe27e51eefbb131c45dae0e2912fd41812d6716309b057a5a25af20b54"
+    },
+    "scenes/title-card.png": {
+      "bytes": 6378,
+      "sha256": "3cf34b1c8008fc513ac7c677a0a6440b8a3068f3509a22ee4260fc0d8bcc7b84"
+    },
+    "sprites/moss/bark.png": {
+      "bytes": 2191,
+      "sha256": "d3214266f68840df970ca753ab7cc7059432a3732f38b06c80dbdee25f27315c"
+    },
+    "sprites/moss/blep.png": {
+      "bytes": 2091,
+      "sha256": "4a7ff2ef19ee2fadc05e3b6a3f699a9d0020a9c66fb8ed5afe11d5ea9326525c"
+    },
+    "sprites/moss/carry.png": {
+      "bytes": 2501,
+      "sha256": "3fffdb7967c4f04f72def68189c532bc0f82fed10d53cd507dd8f771a17f4fb6"
+    },
+    "sprites/moss/circle.png": {
+      "bytes": 5530,
+      "sha256": "88fa35fe09917c61034da6941f92af91556546ac46a938cb59214382038cc9dc"
+    },
+    "sprites/moss/clips.json": {
+      "bytes": 19371,
+      "sha256": "a6d5840862120551979363d244c673e9a238ca204c26a4d442dffd4f212b8f4a"
+    },
+    "sprites/moss/crouch_down.png": {
+      "bytes": 2228,
+      "sha256": "17b9082b15387feac88c9e21da528b3b7e0d68ca179a36686c882014924b889f"
+    },
+    "sprites/moss/dark/bark.png": {
+      "bytes": 2207,
+      "sha256": "783fbdd24ddca994e1c0810be8e9be5f7ef1a818546b7f7eba823c1e1b3d96a2"
+    },
+    "sprites/moss/dark/blep.png": {
+      "bytes": 2103,
+      "sha256": "44e62c6743030fcb1d57acc9cecf382c5ce5b2a8a671f060d2bd2efd330036fd"
+    },
+    "sprites/moss/dark/carry.png": {
+      "bytes": 2518,
+      "sha256": "f10c290d1d55ad6442fd7ee8fa9746f60de265cafd3dfdc2bfd8f262da646d4e"
+    },
+    "sprites/moss/dark/circle.png": {
+      "bytes": 5609,
+      "sha256": "3576d2957e44a677b0a37a6ce2f1933b3156926ad31c638cd38f51398eaaf87b"
+    },
+    "sprites/moss/dark/crouch_down.png": {
+      "bytes": 2249,
+      "sha256": "73ec6c61fcaa1a70bf7a49863166ffff5e4578db9af0e58be348a83d19743237"
+    },
+    "sprites/moss/dark/dig.png": {
+      "bytes": 1993,
+      "sha256": "f35f42fcc53a3c27e4d8e8993dc2a0e84387fc74d5165060c10d7826dea7fff3"
+    },
+    "sprites/moss/dark/drink.png": {
+      "bytes": 1983,
+      "sha256": "873a2acdada06ec28fe8a4674d9c6fc6fe898015b24a52d8f2b3dc6187b0ce89"
+    },
+    "sprites/moss/dark/gallop.png": {
+      "bytes": 3033,
+      "sha256": "17355899a19092961a5cbb0587ff2448f778258feb3187e76558dd0bb7584606"
+    },
+    "sprites/moss/dark/happy_hop.png": {
+      "bytes": 3281,
+      "sha256": "78a5d8ef97e6e8b52613d4b7cc4945e8678e53982057c9acb3f9853bbdc1846c"
+    },
+    "sprites/moss/dark/idle.png": {
+      "bytes": 3092,
+      "sha256": "398154b2afca37b60065452dd050546c8d19c7f71b38bb2641c2fd9381e7b1b0"
+    },
+    "sprites/moss/dark/jump.png": {
+      "bytes": 4511,
+      "sha256": "4e002c83a9848988262bc36e8c58a93da1003aaa8d6b31facdb95187bcf311c3"
+    },
+    "sprites/moss/dark/lie.png": {
+      "bytes": 2660,
+      "sha256": "db2629b917215acf4af86e2dc582ba762d2b4724d82d6cb0f34318e9000de43f"
+    },
+    "sprites/moss/dark/lie_down.png": {
+      "bytes": 2560,
+      "sha256": "b76931dd2db99f1ba22ef0d203b840391f2b9d31634e4a659462d64412347693"
+    },
+    "sprites/moss/dark/look_back.png": {
+      "bytes": 2409,
+      "sha256": "792be85c9f6f508cdf868dc763bc66f0a3063ea5aa8f4c22ddd5e5717a2c3902"
+    },
+    "sprites/moss/dark/nap.png": {
+      "bytes": 2219,
+      "sha256": "2f2689a1b34ec1c3a6201a88f2d383b736f211fa8ef08609c958b16fb8811ac2"
+    },
+    "sprites/moss/dark/play_bow.png": {
+      "bytes": 3233,
+      "sha256": "bea748b1d461b2b80b9676610533c8eeadf6a9059dd2c6afd447fcfa6b75894d"
+    },
+    "sprites/moss/dark/shake.png": {
+      "bytes": 2435,
+      "sha256": "50bd5b42d611098bda59a878196de33c8016f3ab2a9086a7c067a6a22354aed4"
+    },
+    "sprites/moss/dark/sit.png": {
+      "bytes": 2710,
+      "sha256": "52b3d18bdddeda408e5fb26958dcc225a7a6e3fa1fd276aee0625a4899ef2d40"
+    },
+    "sprites/moss/dark/sit_down.png": {
+      "bytes": 2648,
+      "sha256": "d841d98e3159d785abd335a2ff464a6a06b0972fcb3db27590e16ca241a1f7c8"
+    },
+    "sprites/moss/dark/sit_wait.png": {
+      "bytes": 3489,
+      "sha256": "9e001321a6d8f4710fc926794d0299bcad180ecf9744473355ad51512b662409"
+    },
+    "sprites/moss/dark/sleep.png": {
+      "bytes": 2351,
+      "sha256": "318968b74c9803050c50b5a65bd12a84743c07ccf761150be06d6bcbeade1b84"
+    },
+    "sprites/moss/dark/sneeze.png": {
+      "bytes": 2192,
+      "sha256": "33d7778424ea2f0ee55a0da648bb161a80611b88a273feb29c9e82d44b49fd60"
+    },
+    "sprites/moss/dark/sniff.png": {
+      "bytes": 2413,
+      "sha256": "af0160c65f0b2eff42a63d3fc1d6cbdb8589dbd39b0e3756d0e1478d11221c35"
+    },
+    "sprites/moss/dark/spin.png": {
+      "bytes": 3773,
+      "sha256": "7b102c9100b2c418cead85caccc97265cea7eb375f9201f8fdd465d28d007b32"
+    },
+    "sprites/moss/dark/stalk.png": {
+      "bytes": 2871,
+      "sha256": "89665827f0c81a3d206921eedb2c07f4f0139ad8e463d5be9ac4b9bc624ef776"
+    },
+    "sprites/moss/dark/stand_up.png": {
+      "bytes": 2389,
+      "sha256": "d918686483d3688b504590f04cfcac6e70b41bdc975ac116225f7a469a5649f8"
+    },
+    "sprites/moss/dark/stretch.png": {
+      "bytes": 4751,
+      "sha256": "ec366549781fc6d10846db71764a1b2d03cbf7e574d45434ec7d4f6e8ddd0f5a"
+    },
+    "sprites/moss/dark/the_eye.png": {
+      "bytes": 2177,
+      "sha256": "bbb6fcd2bd68a58838dd978d8c66cecdab2ffc749ed421e6d46977a0b460f30b"
+    },
+    "sprites/moss/dark/tilt.png": {
+      "bytes": 2165,
+      "sha256": "90fa99a4d98f0855d8a73db8be30bafce876bc6c15276ae55f9f0e7295c011e5"
+    },
+    "sprites/moss/dark/trot.png": {
+      "bytes": 2523,
+      "sha256": "062719a09b05e1f57efa27ac0549555427de9e2a3e6c7f50e9d5958fbb058005"
+    },
+    "sprites/moss/dark/turn.png": {
+      "bytes": 3118,
+      "sha256": "d71b817ad74f2f1042c5e16f6bd9eb694407db804d0f1a0cbecdb38f35e4b479"
+    },
+    "sprites/moss/dark/turn_away.png": {
+      "bytes": 3189,
+      "sha256": "129180a652a3acfa58a564add4c063c6349b1ea58711802f826de779b521d01b"
+    },
+    "sprites/moss/dark/wag.png": {
+      "bytes": 2157,
+      "sha256": "d6356c872676bc49403eeb33f74d3fb8b9a3a8cd9a19f09b0f291da9ead2dc17"
+    },
+    "sprites/moss/dark/wag_fast.png": {
+      "bytes": 1907,
+      "sha256": "6e6cda8010e98faec575e62d5204f814f55583d03430436f07ed306f83aa0a7f"
+    },
+    "sprites/moss/dark/wag_slow.png": {
+      "bytes": 1994,
+      "sha256": "7b01de5406ad6b5aa487cb397232202c1d5425e53804653be32939312df633a7"
+    },
+    "sprites/moss/dark/wake_up.png": {
+      "bytes": 3459,
+      "sha256": "602901bbf77342596dadca42aacbb1ecf6d7be4d58f739bb9e9fbd0febd91e8b"
+    },
+    "sprites/moss/dark/walk.png": {
+      "bytes": 3009,
+      "sha256": "4ef2648a91070a0329deee23ec1fc8fdcc9575e5a52bd378692ecbea797c5467"
+    },
+    "sprites/moss/dark/walk_away.png": {
+      "bytes": 2087,
+      "sha256": "e666c81104d25cecd57670a8687b15305a82229f7b060f1abcc0f69c44cda229"
+    },
+    "sprites/moss/dark/walk_toward.png": {
+      "bytes": 1873,
+      "sha256": "94dcc7cc2f1e9b55bf603986b8c94312c7cc9939ef69bedfcb73d5e6263106d3"
+    },
+    "sprites/moss/dig.png": {
+      "bytes": 1977,
+      "sha256": "cbb9981a66d1aa10eab99f6c73a309bb6dbac08c6e8d3875cbd18b51a58714a4"
+    },
+    "sprites/moss/drink.png": {
+      "bytes": 1978,
+      "sha256": "1cf24863db279e22cf38056b0cd51bf329490cee24383610d512e51d06912495"
+    },
+    "sprites/moss/gallop.png": {
+      "bytes": 3004,
+      "sha256": "bc734385b89db833a1f9224391364fbd5ba455f729aba835f9727d7b9582f86b"
+    },
+    "sprites/moss/happy_hop.png": {
+      "bytes": 3259,
+      "sha256": "f4924020a331a19817b4e0f31f0a60d2be3ae07c47865666bc22bd60976daa5c"
+    },
+    "sprites/moss/idle.png": {
+      "bytes": 3073,
+      "sha256": "8393be2e590c92fc3b7f81796316090f62ddeaf67e49988db03b81a09dc738f8"
+    },
+    "sprites/moss/jump.png": {
+      "bytes": 4459,
+      "sha256": "9cf13a1fd0d458bdbad30cb76c2172fc8d294a87b079c13f4e5f136a603adbe8"
+    },
+    "sprites/moss/lie.png": {
+      "bytes": 2646,
+      "sha256": "90f0ff7365e7fc2fed150500aabaac4b9564bfea1c5df25cd450c50760a02efb"
+    },
+    "sprites/moss/lie_down.png": {
+      "bytes": 2542,
+      "sha256": "136c835dc2f80e55c86d55cf6f9d84037ff60cbd37036d7b651ee0bc0cfc23de"
+    },
+    "sprites/moss/look_back.png": {
+      "bytes": 2394,
+      "sha256": "334178b4494ac15e559e07fe0492f26f4142dda4e8426d3a92ecfbacec8522bc"
+    },
+    "sprites/moss/nap.png": {
+      "bytes": 2195,
+      "sha256": "c321692a2501361762d78681b4b055d6b87c56c9e821479e5a61044ba88fa0eb"
+    },
+    "sprites/moss/night/idle.png": {
+      "bytes": 5811,
+      "sha256": "bd7cc3fc7453f8b3b129b92afcc83f437ed5aa83c7985a8ae07c1e1c8ee15447"
+    },
+    "sprites/moss/night/lie.png": {
+      "bytes": 4851,
+      "sha256": "b680d89d0f7be129c63d6830e62dadc889bc1933b6357b88c2fdc89b66dd7656"
+    },
+    "sprites/moss/night/look_back.png": {
+      "bytes": 4233,
+      "sha256": "15b00eeb4eac0d3aeacc158835d2df209e5bd30aac69983cd5a12dc2f6cf234d"
+    },
+    "sprites/moss/night/nap.png": {
+      "bytes": 3890,
+      "sha256": "0f08ba7d04793a9023e2f87f144b02273540378335b9e6de36bd4818fa17db78"
+    },
+    "sprites/moss/night/sit.png": {
+      "bytes": 5074,
+      "sha256": "ef28ff0d02a7c288e0017965a06510242157014177fb63590893941ca0a8bee6"
+    },
+    "sprites/moss/night/sleep.png": {
+      "bytes": 3651,
+      "sha256": "0c372a8701166ed08a90e2a0651e2159ab54719b7dc59d54775d1eed6799e91d"
+    },
+    "sprites/moss/night/trot.png": {
+      "bytes": 3949,
+      "sha256": "eff6f83d4a91a7e277a89b0275f5a1e677d838126cc384a46c04920d7a82a3d7"
+    },
+    "sprites/moss/night/wake_up.png": {
+      "bytes": 6033,
+      "sha256": "aa64c76be7bebbfd95c237918a087e52e669f183b187e846174cb6a88f0a1893"
+    },
+    "sprites/moss/night/walk.png": {
+      "bytes": 4971,
+      "sha256": "d6d950eccb1c67f03e7c3da783fcc65ef3c738ac99062e9ef39f8c9f7eb0f48e"
+    },
+    "sprites/moss/play_bow.png": {
+      "bytes": 3205,
+      "sha256": "520da0e889eaaa6b9cae5b1f7fd9711f3e285c90b16a13b520ce36223f53b82a"
+    },
+    "sprites/moss/shake.png": {
+      "bytes": 2420,
+      "sha256": "ba7ab530c968735367870604df1665f6479dacc524983aa917bd9d8951d0303b"
+    },
+    "sprites/moss/sit.png": {
+      "bytes": 2689,
+      "sha256": "90030f84bb702330cfd4ec1d6ba9ec96b5f230f8ce91e07f5484005291d8cd2a"
+    },
+    "sprites/moss/sit_down.png": {
+      "bytes": 2632,
+      "sha256": "12d38b144a866c492860c20e2de9d1fa3500fa4aadf556142e402f8e69621d11"
+    },
+    "sprites/moss/sit_wait.png": {
+      "bytes": 3458,
+      "sha256": "c7615bdd519ac61498e2e0efa4eff569f493479b9f53b9848f8b24d179ae3ec2"
+    },
+    "sprites/moss/sleep.png": {
+      "bytes": 2336,
+      "sha256": "11b5c65a527bac738a51f1b402e46c6c196b3e09c2c37a48907dba86f32f21c4"
+    },
+    "sprites/moss/sneeze.png": {
+      "bytes": 2170,
+      "sha256": "416661fe5d6bb50853115f0bf47813c49233028857c8cdcc4a45508986edbf87"
+    },
+    "sprites/moss/sniff.png": {
+      "bytes": 2393,
+      "sha256": "4db14cb078b0ac97ed1525550cbca45c14f514e09c533cbf744d37039419a25b"
+    },
+    "sprites/moss/spin.png": {
+      "bytes": 3741,
+      "sha256": "58194ed2c855446bb18d39db7ee51755ea372a7d03aa639291e12351e6d44022"
+    },
+    "sprites/moss/stalk.png": {
+      "bytes": 2851,
+      "sha256": "8b390b115b09ad79fa4509f73e52267e7280809a175d94cbd317fbdccab5d2e4"
+    },
+    "sprites/moss/stand_up.png": {
+      "bytes": 2378,
+      "sha256": "120e76ff12503d86067156bcc6138e6aeabf8369f1a63ec007608848e6ef6f74"
+    },
+    "sprites/moss/stretch.png": {
+      "bytes": 4709,
+      "sha256": "7927faf25a9297294ecda159041df6882817e4306426946ebc8dd3cd876c7b2a"
+    },
+    "sprites/moss/the_eye.png": {
+      "bytes": 2168,
+      "sha256": "bebee9c9c042821a8536dd161fc7e9177168fef798b03dd8b80d79f15f4c87cb"
+    },
+    "sprites/moss/tilt.png": {
+      "bytes": 2159,
+      "sha256": "4862766f5ac0e6ff13bad24221660672c17ef684a63a61c77a5f345dcad2b450"
+    },
+    "sprites/moss/trot.png": {
+      "bytes": 2506,
+      "sha256": "b1960986a59830a7d1a44e78ea3635ca50a5e232dc68bee34978d64449f78af8"
+    },
+    "sprites/moss/turn.png": {
+      "bytes": 3077,
+      "sha256": "bd4c5d832dd0c6e57da7245416f70e8ba6eac242b25ccf50e5586d41cc632b92"
+    },
+    "sprites/moss/turn_away.png": {
+      "bytes": 3141,
+      "sha256": "6cf57c69ffa7d8e953e13e96b8a66a3e99356db28c24bb66d5feeab77e6d3135"
+    },
+    "sprites/moss/wag.png": {
+      "bytes": 2144,
+      "sha256": "02748b6d5d644e0a2ae32fc3355cf8bc640d044d2a5c1d72129263e8059d103e"
+    },
+    "sprites/moss/wag_fast.png": {
+      "bytes": 1901,
+      "sha256": "ef5aa6c5c2dc16d5534cfbbacc57c2a574d8b0d359b145a87a6fea887728a08e"
+    },
+    "sprites/moss/wag_slow.png": {
+      "bytes": 1981,
+      "sha256": "b17a116f83ce16b80e56803bd8e55b17ec36c8acabbe5b988b17a3764d62b2f0"
+    },
+    "sprites/moss/wake_up.png": {
+      "bytes": 3422,
+      "sha256": "ee01f9681b8faed2b8297b2f3bc22eec1a1497929fab409bef65c10ceaa7435e"
+    },
+    "sprites/moss/walk.png": {
+      "bytes": 2987,
+      "sha256": "01ae56b99325c2143e9e307e2abff1361f30a912495ce63582350ce159e053a5"
+    },
+    "sprites/moss/walk_away.png": {
+      "bytes": 2058,
+      "sha256": "bfa148706983f5b114cfe641fef0ecee4788b1eac4ba56862a990517de98f34f"
+    },
+    "sprites/moss/walk_toward.png": {
+      "bytes": 1855,
+      "sha256": "951e36ae7aae3bc0f681f32b2daebb0661ee4c7fa7b1a9baf856ba8c5f3eb3c4"
+    },
+    "sprites/pup/clips.json": {
+      "bytes": 3388,
+      "sha256": "25f96be4b121bc6f5e826fbd1ae0675a096c01f37462e17f8c314382044f7490"
+    },
+    "sprites/pup/dark/herd.png": {
+      "bytes": 2210,
+      "sha256": "6dcb8330fa08afe4f59432c7b1a80bf7d10682763a839b7796ddaa58e790814b"
+    },
+    "sprites/pup/dark/idle.png": {
+      "bytes": 2351,
+      "sha256": "e7d7220d4ee9bf0549a1fb22fedbf17fc632753eb0be0f7e0c99f79168f54c90"
+    },
+    "sprites/pup/dark/sit.png": {
+      "bytes": 2073,
+      "sha256": "5c431c594bb61917e7e6b8fc088a25d467a253b54fbb38ee537b985c109d0673"
+    },
+    "sprites/pup/dark/sleep.png": {
+      "bytes": 1856,
+      "sha256": "348ed146a92ca7c12ef8fdeecb7faa77395e42214462dfd2fa4db7f66c0b704b"
+    },
+    "sprites/pup/dark/trot.png": {
+      "bytes": 1793,
+      "sha256": "5847ff1c5fb15520721998352769d22c1f7e97f252b487b258ff92618404a203"
+    },
+    "sprites/pup/dark/tumble.png": {
+      "bytes": 2963,
+      "sha256": "0fe6fd20e6cd107b753d9341813a96d6b5d6cd55e75984a693ee00cc9d01070a"
+    },
+    "sprites/pup/dark/walk.png": {
+      "bytes": 1895,
+      "sha256": "2f77bd8e8a7f0373427627cd8fee21c63fb5e7bbc033e8e4d9e44390859e87d6"
+    },
+    "sprites/pup/herd.png": {
+      "bytes": 2192,
+      "sha256": "a5bb116eed68a8470ebeae05cbdf5a96fb6dd7c318c0247609738dead150ec33"
+    },
+    "sprites/pup/idle.png": {
+      "bytes": 2325,
+      "sha256": "53f20252662b82e57f2b2b2ce914deb3173ebde857ddfa271854c538e783005d"
+    },
+    "sprites/pup/night/idle.png": {
+      "bytes": 3898,
+      "sha256": "f31de87b6f94934c9b311e39cd51140a42afe21c86b19f2aaf6a24052aa27c95"
+    },
+    "sprites/pup/night/sit.png": {
+      "bytes": 3160,
+      "sha256": "a2fdda448ee30ccc5ad97d10987cf189abc65b562e798da8f5821331b8a8359f"
+    },
+    "sprites/pup/night/sleep.png": {
+      "bytes": 2545,
+      "sha256": "6cabc4b9128ba1b06cab9f4b7504644660a7c8d4cf0979093025334adbf51b5b"
+    },
+    "sprites/pup/night/walk.png": {
+      "bytes": 2749,
+      "sha256": "77538981f6bd6ec575d9b9a530791433fc893244c836178bb776b712b357a4ad"
+    },
+    "sprites/pup/sit.png": {
+      "bytes": 2060,
+      "sha256": "7555a75bb55d6e061887c5c2a5e0d200ed5b8b23f5ed616d5232be05966f69e3"
+    },
+    "sprites/pup/sleep.png": {
+      "bytes": 1839,
+      "sha256": "ffb922e950e1907a4a52fd5e656dfc59da2ffe4f0cc7b94db3af739d793f296a"
+    },
+    "sprites/pup/trot.png": {
+      "bytes": 1772,
+      "sha256": "27311a6a27f38e2e982d0466a4f1fca757a67e9b27fd5996603e52e4de4a8579"
+    },
+    "sprites/pup/tumble.png": {
+      "bytes": 2920,
+      "sha256": "75f8dd097b648b8e06ce3b68bb878c2f7d8d9065b1e7bf83f88ef27d886f1e1d"
+    },
+    "sprites/pup/walk.png": {
+      "bytes": 1879,
+      "sha256": "ec593fe1a9fd2ce3c7155a6430f58a81741cbfe8a6f7ea44e292a49de4e519c7"
+    },
+    "sprites/sheep/clips.json": {
+      "bytes": 4470,
+      "sha256": "3de4bd498cdca6f3bce6a7cd79fc7dd116925f128aeab3dbfbd4bc8f78232948"
+    },
+    "sprites/sheep/escape.png": {
+      "bytes": 2542,
+      "sha256": "46ab4b57ce071440f1d16c2fb8e7fa30cb5bdf15386fc0446d2d1f6671b1e063"
+    },
+    "sprites/sheep/graze.png": {
+      "bytes": 1681,
+      "sha256": "831d36947fe411c522d4e258f253bdf0e2a3fd14c0ece45432ca739e951e3be9"
+    },
+    "sprites/sheep/hop_in.png": {
+      "bytes": 2358,
+      "sha256": "f964c5284ed03940173de5365d278ebb862c824165969a7d8e0c564ededffe9f"
+    },
+    "sprites/sheep/idle.png": {
+      "bytes": 2174,
+      "sha256": "db3eab65baf521cc621b48286ce929c82c3ca59cae3d462230e206971943ab3f"
+    },
+    "sprites/sheep/named_graze.png": {
+      "bytes": 1692,
+      "sha256": "7a52a4897b1ab24d6908f59527434631a444f91877c01247035708b5f6c5cfb1"
+    },
+    "sprites/sheep/named_idle.png": {
+      "bytes": 2192,
+      "sha256": "78776a80c57ec3a23de602047164e01c45093633b05a93bcf1b13ff05e95ba8b"
+    },
+    "sprites/sheep/named_run.png": {
+      "bytes": 1752,
+      "sha256": "20add76aa770b07f9dd15183ce64bda82c1fe08947756063fdd8d9cfb5c5383c"
+    },
+    "sprites/sheep/night/graze.png": {
+      "bytes": 2151,
+      "sha256": "53f456e1f85894423eac6911ed446d12da9d6a4823d76cfa425d0c6745b53104"
+    },
+    "sprites/sheep/night/idle.png": {
+      "bytes": 3244,
+      "sha256": "74e4897627a3651166e872e27da6b66012132e04a7c7e13a3bcea865cfb6bb3a"
+    },
+    "sprites/sheep/night/named_idle.png": {
+      "bytes": 3380,
+      "sha256": "3a7842608214384bab4993ef5a89261019e3761d32b4ae8706195d8d14e71fae"
+    },
+    "sprites/sheep/night/walk.png": {
+      "bytes": 2342,
+      "sha256": "88c2069140930d07b4812d6dfa5884917e816cb47b7c0774827bd7845b5313ad"
+    },
+    "sprites/sheep/run.png": {
+      "bytes": 1735,
+      "sha256": "54c52d22873af23f82ab90d634cffe2645014a19e8c1e0ce5da2076121c7661e"
+    },
+    "sprites/sheep/scatter.png": {
+      "bytes": 1830,
+      "sha256": "1ea6eab3c9fc578e7646c67d82059701bf4a22b8c2bc32581fd3fced5295e5e1"
+    },
+    "sprites/sheep/walk.png": {
+      "bytes": 1822,
+      "sha256": "97d738dbc6bfb0c1910968e9a94549a56b4743e6dad50c006c8825499bf11779"
+    },
+    "ui/chip-dark-9slice.png": {
+      "bytes": 170,
+      "sha256": "d55643fadba5416d48ccbd3f78f3c2e84a2e8e2060ccc1108f68d13631cfa51d"
+    },
+    "ui/chip-dark-example.png": {
+      "bytes": 300,
+      "sha256": "8203cbf86781a5ec51f43cf0d7ac0230e9d818633cf09dcb8b114840bd5c498a"
+    },
+    "ui/chip-dark-example2.png": {
+      "bytes": 295,
+      "sha256": "af9ff04ed434bcf2a54da82c48526e3582c50d89d850191d9918a14f16e4e68e"
+    },
+    "ui/chip-light-9slice.png": {
+      "bytes": 150,
+      "sha256": "b382909df0852c4f4415f01346ac50d6a764d91d0c1486461cb67fb1f5be61f0"
+    },
+    "ui/chip-light-example.png": {
+      "bytes": 304,
+      "sha256": "710bb17b4a83b3fa684a3353d22c125383695c3316c84c9221d8b051d36d421d"
+    },
+    "ui/chip-light-example2.png": {
+      "bytes": 299,
+      "sha256": "cb7feff0fc5bb29bfe5891ee2dd4fc9108f148f696f8698054929186c8e49a06"
+    },
+    "ui/debrief-dark-blank.png": {
+      "bytes": 738,
+      "sha256": "9d2c22f9006982eceae7dac009af4ca017579b838a1a88112ca86bac112f32b7"
+    },
+    "ui/debrief-dark-example.png": {
+      "bytes": 1420,
+      "sha256": "0154a6f4c0008eff3d7748a8f34433a1259e08cf9942aff6ab720e6116cf071b"
+    },
+    "ui/debrief-light-blank.png": {
+      "bytes": 789,
+      "sha256": "a62e7ec1447e0fb0f74c14c6c42d9efa73ffea333f819a7f8c9211b3128b2d47"
+    },
+    "ui/debrief-light-example.png": {
+      "bytes": 1472,
+      "sha256": "8be9c2701d1a505c7f20705a9a70d325674bcee6b5787b7abe9f83b8b6d96b49"
+    },
+    "ui/kennel-header.png": {
+      "bytes": 1596,
+      "sha256": "ead1fdcf26df332452cbc1a059eedea1bba89cf3551e7c88e428434bc77cbd51"
+    },
+    "ui/reactions/alert.png": {
+      "bytes": 649,
+      "sha256": "0d03a386de7cbabe46ae8d36441d9e2c90f012b0141b53748f976cf824d57f0d"
+    },
+    "ui/reactions/asleep.png": {
+      "bytes": 629,
+      "sha256": "c667861254d245ad6ab1857c4cea7b101f035fd5e41e1b52cd48fa43853d2e86"
+    },
+    "ui/reactions/bark.png": {
+      "bytes": 643,
+      "sha256": "0f6d20741a6f4812323de39dd124e8c97d12955cefc02b826192d31ee6d8c65b"
+    },
+    "ui/reactions/blep.png": {
+      "bytes": 664,
+      "sha256": "1b28870828bc8f5614d3779e043cd4ba56c9bfd69024144ffb38f2a7c87cd71d"
+    },
+    "ui/reactions/happy.png": {
+      "bytes": 649,
+      "sha256": "8cb33622442af9b9b8e2bff9b94cd19942e0b35149267da59e207909700c3319"
+    },
+    "ui/reactions/neutral.png": {
+      "bytes": 656,
+      "sha256": "16fb39e3af6406db72436791a0b3a0a2fda8cc718e867bd860a40d6c85bbf152"
+    },
+    "ui/reactions/pant.png": {
+      "bytes": 680,
+      "sha256": "bad130d750b3c954a294306128da7f38493e8559bc2f231da2f55157288f4cba"
+    },
+    "ui/reactions/sleepy.png": {
+      "bytes": 662,
+      "sha256": "2e47678743dc7d2feacef523d8747e9d75e14e9ca930f38ffca83cc492aa4970"
+    },
+    "ui/reactions/squint.png": {
+      "bytes": 630,
+      "sha256": "994551dcf8107b2c0f93926636c59f95352af91da3c56187bd9d67d073ad491a"
+    },
+    "ui/reactions/stare.png": {
+      "bytes": 649,
+      "sha256": "85624129f366da68879e1af16bf22186a024d22821ecc15eccd29a4f9ca00bab"
+    },
+    "ui/reactions/tilt.png": {
+      "bytes": 680,
+      "sha256": "37e466d43bb7d0ad07b325f8780c4d326b248669fd815d60ceec6bef2f93ccde"
+    },
+    "ui/spinner-paws.png": {
+      "bytes": 221,
+      "sha256": "97257411b5491435bd9809ac15716e0643dcf0eb92b12e7b6f91f9bc51a4fd41"
+    },
+    "ui/toast-dark-9slice.png": {
+      "bytes": 174,
+      "sha256": "c1708d1ecd59280500710dca15432de0c21c097354a5684194b50ae49efb3793"
+    },
+    "ui/toast-dark-example.png": {
+      "bytes": 665,
+      "sha256": "707a432e5b5d93dbabd2f0a9deac02dd8395ca49fd4020c95b1be51d4b13ad24"
+    },
+    "ui/toast-light-9slice.png": {
+      "bytes": 182,
+      "sha256": "0b66caa7ebc6fbd1c2204fc1ad0748d403be04e66e32b7f6363d20326dc39a72"
+    },
+    "ui/toast-light-example.png": {
+      "bytes": 697,
+      "sha256": "4b4c884e01faa1b422a4890e24fb9430e295e707136a05bb3a723c0bf745eece"
+    },
+    "ui/ui.json": {
+      "bytes": 3434,
+      "sha256": "5e26e0c291b91de810cdbe52f4a8d6023b50208bf9e2f1562331e4e902328dde"
+    }
+  },
+  "sections": {
+    "brand/brand.json": {
+      "mark-16-ink.png": {
+        "w": 16,
+        "h": 16,
+        "note": "one-colour mark, ink"
+      },
+      "mark-16-white.png": {
+        "w": 16,
+        "h": 16,
+        "note": "one-colour mark, white"
+      },
+      "mark-16-red.png": {
+        "w": 16,
+        "h": 16,
+        "note": "one-colour mark, red"
+      },
+      "mark-16.svg": {
+        "w": 16,
+        "h": 16,
+        "chars": 504,
+        "note": "one-colour mark, fill=currentColor (activity bar)"
+      },
+      "mark-24-ink.png": {
+        "w": 24,
+        "h": 24,
+        "note": "one-colour mark, ink"
+      },
+      "mark-24-white.png": {
+        "w": 24,
+        "h": 24,
+        "note": "one-colour mark, white"
+      },
+      "mark-24-red.png": {
+        "w": 24,
+        "h": 24,
+        "note": "one-colour mark, red"
+      },
+      "mark-24.svg": {
+        "w": 24,
+        "h": 24,
+        "chars": 719,
+        "note": "one-colour mark, fill=currentColor (activity bar)"
+      },
+      "mark-32-ink.png": {
+        "w": 32,
+        "h": 32,
+        "note": "the 16 px mark at 2x"
+      },
+      "icon-32.png": {
+        "w": 32,
+        "h": 32,
+        "note": "app icon: Moss from the side on a sky tile"
+      },
+      "icon-64.png": {
+        "w": 64,
+        "h": 64,
+        "note": "app icon: Moss from the side on a sky tile, the 32 px icon at 2x"
+      },
+      "icon-128.png": {
+        "w": 128,
+        "h": 128,
+        "note": "app icon: Moss from the side on a sky tile, the 32 px icon at 4x"
+      },
+      "icon-256.png": {
+        "w": 256,
+        "h": 256,
+        "note": "app icon: Moss from the side on a sky tile, the 32 px icon at 8x"
+      },
+      "icon.svg": {
+        "w": 32,
+        "h": 32,
+        "chars": 3197,
+        "note": "app icon, pixel SVG"
+      },
+      "moss-head.png": {
+        "w": 32,
+        "h": 32,
+        "note": "the logo head without a tile, 32x32"
+      },
+      "moss-head-8x.png": {
+        "w": 256,
+        "h": 256,
+        "note": "the logo head at 8x"
+      },
+      "moss-sticker.png": {
+        "w": 34,
+        "h": 34,
+        "note": "the logo head with a cream rim, 34x34"
+      },
+      "moss.svg": {
+        "w": 32,
+        "h": 32,
+        "chars": 1967,
+        "note": "the logo head, pixel SVG"
+      },
+      "logo128.png": {
+        "w": 128,
+        "h": 128,
+        "note": "the app icon at 4x, for the VS Code extension"
+      },
+      "moss-side.png": {
+        "w": 80,
+        "h": 64,
+        "note": "Moss standing, side view, 80x64 frame"
+      },
+      "moss-back.png": {
+        "w": 64,
+        "h": 52,
+        "note": "Moss sitting, back view, 64x52"
+      },
+      "moss-front-stand.png": {
+        "w": 80,
+        "h": 64,
+        "note": "Moss standing, front view, 80x64 frame"
+      },
+      "moss-back-stand.png": {
+        "w": 80,
+        "h": 64,
+        "note": "Moss standing, back view, 80x64 frame"
+      },
+      "moss-front34-stand.png": {
+        "w": 80,
+        "h": 64,
+        "note": "Moss standing, 3/4 front view (faces right), 80x64 frame"
+      },
+      "moss-back34-stand.png": {
+        "w": 80,
+        "h": 64,
+        "note": "Moss standing, 3/4 back view (faces right), 80x64 frame"
+      },
+      "wordmark-gysa.png": {
+        "w": 48,
+        "h": 16,
+        "note": "mark + 'gysa' lockup, ink"
+      },
+      "wordmark-gysa-4x.png": {
+        "w": 192,
+        "h": 64,
+        "note": "lockup at 4x"
+      },
+      "wordmark-gysa-light.png": {
+        "w": 48,
+        "h": 16,
+        "note": "lockup for dark backgrounds"
+      },
+      "wordmark-gysa.svg": {
+        "w": 48,
+        "h": 16,
+        "chars": 1033,
+        "note": "lockup, currentColor"
+      },
+      "wordmark-moss.png": {
+        "w": 52,
+        "h": 16,
+        "note": "mark + 'moss' lockup, ink"
+      },
+      "wordmark-moss-4x.png": {
+        "w": 208,
+        "h": 64,
+        "note": "lockup at 4x"
+      },
+      "wordmark-moss-light.png": {
+        "w": 52,
+        "h": 16,
+        "note": "lockup for dark backgrounds"
+      },
+      "wordmark-moss.svg": {
+        "w": 52,
+        "h": 16,
+        "chars": 1018,
+        "note": "lockup, currentColor"
+      }
+    },
+    "ui/ui.json": {
+      "chip-light-example.png": {
+        "w": 61,
+        "h": 13,
+        "note": "caption chip example"
+      },
+      "chip-light-example2.png": {
+        "w": 61,
+        "h": 13,
+        "note": "caption chip example"
+      },
+      "chip-light-9slice.png": {
+        "w": 15,
+        "h": 13,
+        "note": "9-slice source: caps 7 px each side, the middle column stretches",
+        "slice": {
+          "left": 7,
+          "right": 7,
+          "top": 0,
+          "bottom": 0
+        }
+      },
+      "toast-light-example.png": {
+        "w": 144,
+        "h": 30,
+        "note": "toast example"
+      },
+      "toast-light-9slice.png": {
+        "w": 30,
+        "h": 30,
+        "note": "9-slice source: 5 px corners",
+        "slice": {
+          "left": 5,
+          "right": 5,
+          "top": 5,
+          "bottom": 5
+        }
+      },
+      "debrief-light-example.png": {
+        "w": 168,
+        "h": 78,
+        "note": "debrief card example, 168x78"
+      },
+      "debrief-light-blank.png": {
+        "w": 168,
+        "h": 78,
+        "note": "debrief card art without text: draw the title at (8, 3) in Chunky #fffaf2, lines from (8, 21) every 12 px in Mini"
+      },
+      "chip-dark-example.png": {
+        "w": 61,
+        "h": 13,
+        "note": "caption chip example"
+      },
+      "chip-dark-example2.png": {
+        "w": 61,
+        "h": 13,
+        "note": "caption chip example"
+      },
+      "chip-dark-9slice.png": {
+        "w": 15,
+        "h": 13,
+        "note": "9-slice source: caps 7 px each side, the middle column stretches",
+        "slice": {
+          "left": 7,
+          "right": 7,
+          "top": 0,
+          "bottom": 0
+        }
+      },
+      "toast-dark-example.png": {
+        "w": 144,
+        "h": 30,
+        "note": "toast example"
+      },
+      "toast-dark-9slice.png": {
+        "w": 30,
+        "h": 30,
+        "note": "9-slice source: 5 px corners",
+        "slice": {
+          "left": 5,
+          "right": 5,
+          "top": 5,
+          "bottom": 5
+        }
+      },
+      "debrief-dark-example.png": {
+        "w": 168,
+        "h": 78,
+        "note": "debrief card example, 168x78"
+      },
+      "debrief-dark-blank.png": {
+        "w": 168,
+        "h": 78,
+        "note": "debrief card art without text: draw the title at (8, 3) in Chunky #fffaf2, lines from (8, 21) every 12 px in Mini"
+      },
+      "spinner-paws.png": {
+        "w": 208,
+        "h": 8,
+        "note": "paw spinner strip",
+        "frame": {
+          "w": 26,
+          "h": 8
+        },
+        "frames": 8,
+        "fps": 8,
+        "loop": true
+      },
+      "reactions/neutral.png": {
+        "w": 33,
+        "h": 27,
+        "note": "mid-reply reaction bust: neutral"
+      },
+      "reactions/happy.png": {
+        "w": 33,
+        "h": 27,
+        "note": "mid-reply reaction bust: happy"
+      },
+      "reactions/alert.png": {
+        "w": 33,
+        "h": 27,
+        "note": "mid-reply reaction bust: alert"
+      },
+      "reactions/tilt.png": {
+        "w": 33,
+        "h": 27,
+        "note": "mid-reply reaction bust: tilt"
+      },
+      "reactions/sleepy.png": {
+        "w": 33,
+        "h": 27,
+        "note": "mid-reply reaction bust: sleepy"
+      },
+      "reactions/blep.png": {
+        "w": 33,
+        "h": 27,
+        "note": "mid-reply reaction bust: blep"
+      },
+      "reactions/stare.png": {
+        "w": 33,
+        "h": 27,
+        "note": "mid-reply reaction bust: stare"
+      },
+      "reactions/pant.png": {
+        "w": 33,
+        "h": 27,
+        "note": "mid-reply reaction bust: pant"
+      },
+      "reactions/bark.png": {
+        "w": 33,
+        "h": 27,
+        "note": "mid-reply reaction bust: bark"
+      },
+      "reactions/squint.png": {
+        "w": 33,
+        "h": 27,
+        "note": "mid-reply reaction bust: squint"
+      },
+      "reactions/asleep.png": {
+        "w": 33,
+        "h": 27,
+        "note": "mid-reply reaction bust: asleep"
+      },
+      "kennel-header.png": {
+        "w": 128,
+        "h": 48,
+        "note": "kennel pane header art, 128x48"
+      }
+    },
+    "audio/audio.json": {
+      "bark": {
+        "files": [
+          "bark.wav",
+          "bark.ogg",
+          "bark.mp3"
+        ],
+        "duration_ms": 170,
+        "peak_dbfs": -6.0
+      },
+      "bark-double": {
+        "files": [
+          "bark-double.wav",
+          "bark-double.ogg",
+          "bark-double.mp3"
+        ],
+        "duration_ms": 410,
+        "peak_dbfs": -6.0
+      },
+      "yip": {
+        "files": [
+          "yip.wav",
+          "yip.ogg",
+          "yip.mp3"
+        ],
+        "duration_ms": 110,
+        "peak_dbfs": -8.0
+      },
+      "baa": {
+        "files": [
+          "baa.wav",
+          "baa.ogg",
+          "baa.mp3"
+        ],
+        "duration_ms": 550,
+        "peak_dbfs": -9.0
+      }
+    },
+    "font/gysa-chunky.json": {
+      "name": "GYSA Chunky",
+      "version": "1.000",
+      "copyright": "Copyright 2026 Frey",
+      "image": "gysa-chunky.png",
+      "atlas": {
+        "w": 256,
+        "h": 35,
+        "ink": "white",
+        "alpha": "0 or 255"
+      },
+      "metrics": {
+        "rows": 11,
+        "line_height": 13,
+        "baseline": 9,
+        "cap_height": 9,
+        "ascender": 9,
+        "x_height": 6,
+        "descender": 2,
+        "letter_spacing": 1,
+        "space_advance": 4,
+        "notes": "All values in pixels. yoffset is from the top of the line box (row 0); baseline is that many px below row 0. Draw a glyph at (pen_x + xoffset, line_top + yoffset), then pen_x += advance."
+      },
+      "symbols": {
+        "paw": {
+          "code": 57344,
+          "unicode": "U+E000"
+        },
+        "heart": {
+          "code": 57345,
+          "unicode": "U+E001"
+        },
+        "bone": {
+          "code": 57346,
+          "unicode": "U+E002"
+        },
+        "star": {
+          "code": 57347,
+          "unicode": "U+E003"
+        },
+        "check": {
+          "code": 57348,
+          "unicode": "U+E004"
+        },
+        "cross": {
+          "code": 57349,
+          "unicode": "U+E005"
+        },
+        "sheep": {
+          "code": 57350,
+          "unicode": "U+E006"
+        },
+        "clock": {
+          "code": 57351,
+          "unicode": "U+E007"
+        },
+        "arrow_right": {
+          "code": 57352,
+          "unicode": "U+E008"
+        },
+        "arrow_left": {
+          "code": 57353,
+          "unicode": "U+E009"
+        },
+        "dot": {
+          "code": 57354,
+          "unicode": "U+E00A"
+        },
+        "lightning": {
+          "code": 57355,
+          "unicode": "U+E00B"
+        },
+        "drop": {
+          "code": 57356,
+          "unicode": "U+E00C"
+        },
+        "zzz": {
+          "code": 57357,
+          "unicode": "U+E00D"
+        }
+      },
+      "aliases": {
+        "U+2022": "dot",
+        "U+2190": "arrow_left",
+        "U+2192": "arrow_right",
+        "U+23F1": "clock",
+        "U+2605": "star",
+        "U+2665": "heart",
+        "U+26A1": "lightning",
+        "U+2713": "check",
+        "U+2714": "check",
+        "U+2715": "cross",
+        "U+2717": "cross",
+        "U+2764": "heart"
+      },
+      "glyphs": [
+        {
+          "char": " ",
+          "code": 32,
+          "unicode": "U+0020",
+          "x": 1,
+          "y": 1,
+          "w": 3,
+          "h": 0,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "!",
+          "code": 33,
+          "unicode": "U+0021",
+          "x": 5,
+          "y": 1,
+          "w": 2,
+          "h": 9,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "\"",
+          "code": 34,
+          "unicode": "U+0022",
+          "x": 8,
+          "y": 1,
+          "w": 5,
+          "h": 2,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "#",
+          "code": 35,
+          "unicode": "U+0023",
+          "x": 14,
+          "y": 1,
+          "w": 8,
+          "h": 6,
+          "advance": 9,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "$",
+          "code": 36,
+          "unicode": "U+0024",
+          "x": 23,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "%",
+          "code": 37,
+          "unicode": "U+0025",
+          "x": 30,
+          "y": 1,
+          "w": 7,
+          "h": 9,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "&",
+          "code": 38,
+          "unicode": "U+0026",
+          "x": 38,
+          "y": 1,
+          "w": 7,
+          "h": 9,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "'",
+          "code": 39,
+          "unicode": "U+0027",
+          "x": 46,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "(",
+          "code": 40,
+          "unicode": "U+0028",
+          "x": 49,
+          "y": 1,
+          "w": 3,
+          "h": 10,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": ")",
+          "code": 41,
+          "unicode": "U+0029",
+          "x": 53,
+          "y": 1,
+          "w": 3,
+          "h": 10,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "*",
+          "code": 42,
+          "unicode": "U+002A",
+          "x": 57,
+          "y": 1,
+          "w": 6,
+          "h": 5,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 1
+        },
+        {
+          "char": "+",
+          "code": 43,
+          "unicode": "U+002B",
+          "x": 64,
+          "y": 1,
+          "w": 6,
+          "h": 5,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": ",",
+          "code": 44,
+          "unicode": "U+002C",
+          "x": 71,
+          "y": 1,
+          "w": 2,
+          "h": 3,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 7
+        },
+        {
+          "char": "-",
+          "code": 45,
+          "unicode": "U+002D",
+          "x": 74,
+          "y": 1,
+          "w": 4,
+          "h": 1,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 5
+        },
+        {
+          "char": ".",
+          "code": 46,
+          "unicode": "U+002E",
+          "x": 79,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 7
+        },
+        {
+          "char": "/",
+          "code": 47,
+          "unicode": "U+002F",
+          "x": 82,
+          "y": 1,
+          "w": 6,
+          "h": 10,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "0",
+          "code": 48,
+          "unicode": "U+0030",
+          "x": 89,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "1",
+          "code": 49,
+          "unicode": "U+0031",
+          "x": 96,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "2",
+          "code": 50,
+          "unicode": "U+0032",
+          "x": 103,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "3",
+          "code": 51,
+          "unicode": "U+0033",
+          "x": 110,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "4",
+          "code": 52,
+          "unicode": "U+0034",
+          "x": 117,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "5",
+          "code": 53,
+          "unicode": "U+0035",
+          "x": 124,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "6",
+          "code": 54,
+          "unicode": "U+0036",
+          "x": 131,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "7",
+          "code": 55,
+          "unicode": "U+0037",
+          "x": 138,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "8",
+          "code": 56,
+          "unicode": "U+0038",
+          "x": 145,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "9",
+          "code": 57,
+          "unicode": "U+0039",
+          "x": 152,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": ":",
+          "code": 58,
+          "unicode": "U+003A",
+          "x": 159,
+          "y": 1,
+          "w": 2,
+          "h": 6,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": ";",
+          "code": 59,
+          "unicode": "U+003B",
+          "x": 162,
+          "y": 1,
+          "w": 2,
+          "h": 7,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "<",
+          "code": 60,
+          "unicode": "U+003C",
+          "x": 165,
+          "y": 1,
+          "w": 5,
+          "h": 5,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "=",
+          "code": 61,
+          "unicode": "U+003D",
+          "x": 171,
+          "y": 1,
+          "w": 6,
+          "h": 3,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 4
+        },
+        {
+          "char": ">",
+          "code": 62,
+          "unicode": "U+003E",
+          "x": 178,
+          "y": 1,
+          "w": 5,
+          "h": 5,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "?",
+          "code": 63,
+          "unicode": "U+003F",
+          "x": 184,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "@",
+          "code": 64,
+          "unicode": "U+0040",
+          "x": 191,
+          "y": 1,
+          "w": 7,
+          "h": 8,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 1
+        },
+        {
+          "char": "A",
+          "code": 65,
+          "unicode": "U+0041",
+          "x": 199,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "B",
+          "code": 66,
+          "unicode": "U+0042",
+          "x": 206,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "C",
+          "code": 67,
+          "unicode": "U+0043",
+          "x": 213,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "D",
+          "code": 68,
+          "unicode": "U+0044",
+          "x": 220,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "E",
+          "code": 69,
+          "unicode": "U+0045",
+          "x": 227,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "F",
+          "code": 70,
+          "unicode": "U+0046",
+          "x": 234,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "G",
+          "code": 71,
+          "unicode": "U+0047",
+          "x": 241,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "H",
+          "code": 72,
+          "unicode": "U+0048",
+          "x": 248,
+          "y": 1,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "I",
+          "code": 73,
+          "unicode": "U+0049",
+          "x": 1,
+          "y": 12,
+          "w": 4,
+          "h": 9,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "J",
+          "code": 74,
+          "unicode": "U+004A",
+          "x": 6,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "K",
+          "code": 75,
+          "unicode": "U+004B",
+          "x": 13,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "L",
+          "code": 76,
+          "unicode": "U+004C",
+          "x": 20,
+          "y": 12,
+          "w": 5,
+          "h": 9,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "M",
+          "code": 77,
+          "unicode": "U+004D",
+          "x": 26,
+          "y": 12,
+          "w": 8,
+          "h": 9,
+          "advance": 9,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "N",
+          "code": 78,
+          "unicode": "U+004E",
+          "x": 35,
+          "y": 12,
+          "w": 7,
+          "h": 9,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "O",
+          "code": 79,
+          "unicode": "U+004F",
+          "x": 43,
+          "y": 12,
+          "w": 7,
+          "h": 9,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "P",
+          "code": 80,
+          "unicode": "U+0050",
+          "x": 51,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "Q",
+          "code": 81,
+          "unicode": "U+0051",
+          "x": 58,
+          "y": 12,
+          "w": 7,
+          "h": 10,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "R",
+          "code": 82,
+          "unicode": "U+0052",
+          "x": 66,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "S",
+          "code": 83,
+          "unicode": "U+0053",
+          "x": 73,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "T",
+          "code": 84,
+          "unicode": "U+0054",
+          "x": 80,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "U",
+          "code": 85,
+          "unicode": "U+0055",
+          "x": 87,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "V",
+          "code": 86,
+          "unicode": "U+0056",
+          "x": 94,
+          "y": 12,
+          "w": 8,
+          "h": 9,
+          "advance": 9,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "W",
+          "code": 87,
+          "unicode": "U+0057",
+          "x": 103,
+          "y": 12,
+          "w": 10,
+          "h": 9,
+          "advance": 11,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "X",
+          "code": 88,
+          "unicode": "U+0058",
+          "x": 114,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "Y",
+          "code": 89,
+          "unicode": "U+0059",
+          "x": 121,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "Z",
+          "code": 90,
+          "unicode": "U+005A",
+          "x": 128,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "[",
+          "code": 91,
+          "unicode": "U+005B",
+          "x": 135,
+          "y": 12,
+          "w": 3,
+          "h": 10,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "\\",
+          "code": 92,
+          "unicode": "U+005C",
+          "x": 139,
+          "y": 12,
+          "w": 6,
+          "h": 10,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "]",
+          "code": 93,
+          "unicode": "U+005D",
+          "x": 146,
+          "y": 12,
+          "w": 3,
+          "h": 10,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "^",
+          "code": 94,
+          "unicode": "U+005E",
+          "x": 150,
+          "y": 12,
+          "w": 6,
+          "h": 3,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "_",
+          "code": 95,
+          "unicode": "U+005F",
+          "x": 157,
+          "y": 12,
+          "w": 6,
+          "h": 1,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 9
+        },
+        {
+          "char": "`",
+          "code": 96,
+          "unicode": "U+0060",
+          "x": 164,
+          "y": 12,
+          "w": 3,
+          "h": 2,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "a",
+          "code": 97,
+          "unicode": "U+0061",
+          "x": 168,
+          "y": 12,
+          "w": 6,
+          "h": 6,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "b",
+          "code": 98,
+          "unicode": "U+0062",
+          "x": 175,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "c",
+          "code": 99,
+          "unicode": "U+0063",
+          "x": 182,
+          "y": 12,
+          "w": 6,
+          "h": 6,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "d",
+          "code": 100,
+          "unicode": "U+0064",
+          "x": 189,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "e",
+          "code": 101,
+          "unicode": "U+0065",
+          "x": 196,
+          "y": 12,
+          "w": 6,
+          "h": 6,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "f",
+          "code": 102,
+          "unicode": "U+0066",
+          "x": 203,
+          "y": 12,
+          "w": 5,
+          "h": 9,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "g",
+          "code": 103,
+          "unicode": "U+0067",
+          "x": 209,
+          "y": 12,
+          "w": 6,
+          "h": 8,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "h",
+          "code": 104,
+          "unicode": "U+0068",
+          "x": 216,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "i",
+          "code": 105,
+          "unicode": "U+0069",
+          "x": 223,
+          "y": 12,
+          "w": 2,
+          "h": 9,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "j",
+          "code": 106,
+          "unicode": "U+006A",
+          "x": 226,
+          "y": 12,
+          "w": 4,
+          "h": 11,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "k",
+          "code": 107,
+          "unicode": "U+006B",
+          "x": 231,
+          "y": 12,
+          "w": 6,
+          "h": 9,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "l",
+          "code": 108,
+          "unicode": "U+006C",
+          "x": 238,
+          "y": 12,
+          "w": 3,
+          "h": 9,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "m",
+          "code": 109,
+          "unicode": "U+006D",
+          "x": 242,
+          "y": 12,
+          "w": 10,
+          "h": 6,
+          "advance": 11,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "n",
+          "code": 110,
+          "unicode": "U+006E",
+          "x": 1,
+          "y": 24,
+          "w": 6,
+          "h": 6,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "o",
+          "code": 111,
+          "unicode": "U+006F",
+          "x": 8,
+          "y": 24,
+          "w": 6,
+          "h": 6,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "p",
+          "code": 112,
+          "unicode": "U+0070",
+          "x": 15,
+          "y": 24,
+          "w": 6,
+          "h": 8,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "q",
+          "code": 113,
+          "unicode": "U+0071",
+          "x": 22,
+          "y": 24,
+          "w": 6,
+          "h": 8,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "r",
+          "code": 114,
+          "unicode": "U+0072",
+          "x": 29,
+          "y": 24,
+          "w": 6,
+          "h": 6,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "s",
+          "code": 115,
+          "unicode": "U+0073",
+          "x": 36,
+          "y": 24,
+          "w": 6,
+          "h": 6,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "t",
+          "code": 116,
+          "unicode": "U+0074",
+          "x": 43,
+          "y": 24,
+          "w": 5,
+          "h": 8,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 1
+        },
+        {
+          "char": "u",
+          "code": 117,
+          "unicode": "U+0075",
+          "x": 49,
+          "y": 24,
+          "w": 6,
+          "h": 6,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "v",
+          "code": 118,
+          "unicode": "U+0076",
+          "x": 56,
+          "y": 24,
+          "w": 6,
+          "h": 6,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "w",
+          "code": 119,
+          "unicode": "U+0077",
+          "x": 63,
+          "y": 24,
+          "w": 10,
+          "h": 6,
+          "advance": 11,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "x",
+          "code": 120,
+          "unicode": "U+0078",
+          "x": 74,
+          "y": 24,
+          "w": 6,
+          "h": 6,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "y",
+          "code": 121,
+          "unicode": "U+0079",
+          "x": 81,
+          "y": 24,
+          "w": 6,
+          "h": 8,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "z",
+          "code": 122,
+          "unicode": "U+007A",
+          "x": 88,
+          "y": 24,
+          "w": 6,
+          "h": 6,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "{",
+          "code": 123,
+          "unicode": "U+007B",
+          "x": 95,
+          "y": 24,
+          "w": 4,
+          "h": 10,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "|",
+          "code": 124,
+          "unicode": "U+007C",
+          "x": 100,
+          "y": 24,
+          "w": 2,
+          "h": 10,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "}",
+          "code": 125,
+          "unicode": "U+007D",
+          "x": 103,
+          "y": 24,
+          "w": 4,
+          "h": 10,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "~",
+          "code": 126,
+          "unicode": "U+007E",
+          "x": 108,
+          "y": 24,
+          "w": 7,
+          "h": 2,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 4
+        },
+        {
+          "char": "\u00b7",
+          "code": 183,
+          "unicode": "U+00B7",
+          "x": 116,
+          "y": 24,
+          "w": 2,
+          "h": 2,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 5
+        },
+        {
+          "symbol": "paw",
+          "char": "\ue000",
+          "code": 57344,
+          "unicode": "U+E000",
+          "x": 119,
+          "y": 24,
+          "w": 9,
+          "h": 9,
+          "advance": 10,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "heart",
+          "char": "\ue001",
+          "code": 57345,
+          "unicode": "U+E001",
+          "x": 129,
+          "y": 24,
+          "w": 9,
+          "h": 8,
+          "advance": 10,
+          "xoffset": 0,
+          "yoffset": 1
+        },
+        {
+          "symbol": "bone",
+          "char": "\ue002",
+          "code": 57346,
+          "unicode": "U+E002",
+          "x": 139,
+          "y": 24,
+          "w": 11,
+          "h": 5,
+          "advance": 12,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "symbol": "star",
+          "char": "\ue003",
+          "code": 57347,
+          "unicode": "U+E003",
+          "x": 151,
+          "y": 24,
+          "w": 9,
+          "h": 9,
+          "advance": 10,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "check",
+          "char": "\ue004",
+          "code": 57348,
+          "unicode": "U+E004",
+          "x": 161,
+          "y": 24,
+          "w": 9,
+          "h": 6,
+          "advance": 10,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "symbol": "cross",
+          "char": "\ue005",
+          "code": 57349,
+          "unicode": "U+E005",
+          "x": 171,
+          "y": 24,
+          "w": 7,
+          "h": 7,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 1
+        },
+        {
+          "symbol": "sheep",
+          "char": "\ue006",
+          "code": 57350,
+          "unicode": "U+E006",
+          "x": 179,
+          "y": 24,
+          "w": 11,
+          "h": 8,
+          "advance": 12,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "clock",
+          "char": "\ue007",
+          "code": 57351,
+          "unicode": "U+E007",
+          "x": 191,
+          "y": 24,
+          "w": 9,
+          "h": 9,
+          "advance": 10,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "arrow_right",
+          "char": "\ue008",
+          "code": 57352,
+          "unicode": "U+E008",
+          "x": 201,
+          "y": 24,
+          "w": 7,
+          "h": 5,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "symbol": "arrow_left",
+          "char": "\ue009",
+          "code": 57353,
+          "unicode": "U+E009",
+          "x": 209,
+          "y": 24,
+          "w": 7,
+          "h": 5,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "symbol": "dot",
+          "char": "\ue00a",
+          "code": 57354,
+          "unicode": "U+E00A",
+          "x": 217,
+          "y": 24,
+          "w": 4,
+          "h": 4,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 4
+        },
+        {
+          "symbol": "lightning",
+          "char": "\ue00b",
+          "code": 57355,
+          "unicode": "U+E00B",
+          "x": 222,
+          "y": 24,
+          "w": 7,
+          "h": 9,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "drop",
+          "char": "\ue00c",
+          "code": 57356,
+          "unicode": "U+E00C",
+          "x": 230,
+          "y": 24,
+          "w": 7,
+          "h": 9,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "zzz",
+          "char": "\ue00d",
+          "code": 57357,
+          "unicode": "U+E00D",
+          "x": 238,
+          "y": 24,
+          "w": 12,
+          "h": 9,
+          "advance": 13,
+          "xoffset": 0,
+          "yoffset": 0
+        }
+      ]
+    },
+    "font/gysa-mini.json": {
+      "name": "GYSA Mini",
+      "version": "1.000",
+      "copyright": "Copyright 2026 Frey",
+      "image": "gysa-mini.png",
+      "atlas": {
+        "w": 160,
+        "h": 37,
+        "ink": "white",
+        "alpha": "0 or 255"
+      },
+      "metrics": {
+        "rows": 9,
+        "line_height": 11,
+        "baseline": 7,
+        "cap_height": 7,
+        "ascender": 7,
+        "x_height": 5,
+        "descender": 2,
+        "letter_spacing": 1,
+        "space_advance": 3,
+        "notes": "All values in pixels. yoffset is from the top of the line box (row 0); baseline is that many px below row 0. Draw a glyph at (pen_x + xoffset, line_top + yoffset), then pen_x += advance."
+      },
+      "symbols": {
+        "paw": {
+          "code": 57344,
+          "unicode": "U+E000"
+        },
+        "heart": {
+          "code": 57345,
+          "unicode": "U+E001"
+        },
+        "bone": {
+          "code": 57346,
+          "unicode": "U+E002"
+        },
+        "star": {
+          "code": 57347,
+          "unicode": "U+E003"
+        },
+        "check": {
+          "code": 57348,
+          "unicode": "U+E004"
+        },
+        "cross": {
+          "code": 57349,
+          "unicode": "U+E005"
+        },
+        "sheep": {
+          "code": 57350,
+          "unicode": "U+E006"
+        },
+        "clock": {
+          "code": 57351,
+          "unicode": "U+E007"
+        },
+        "arrow_right": {
+          "code": 57352,
+          "unicode": "U+E008"
+        },
+        "arrow_left": {
+          "code": 57353,
+          "unicode": "U+E009"
+        },
+        "dot": {
+          "code": 57354,
+          "unicode": "U+E00A"
+        },
+        "lightning": {
+          "code": 57355,
+          "unicode": "U+E00B"
+        },
+        "drop": {
+          "code": 57356,
+          "unicode": "U+E00C"
+        },
+        "zzz": {
+          "code": 57357,
+          "unicode": "U+E00D"
+        }
+      },
+      "aliases": {
+        "U+2022": "dot",
+        "U+2190": "arrow_left",
+        "U+2192": "arrow_right",
+        "U+23F1": "clock",
+        "U+2605": "star",
+        "U+2665": "heart",
+        "U+26A1": "lightning",
+        "U+2713": "check",
+        "U+2714": "check",
+        "U+2715": "cross",
+        "U+2717": "cross",
+        "U+2764": "heart"
+      },
+      "glyphs": [
+        {
+          "char": " ",
+          "code": 32,
+          "unicode": "U+0020",
+          "x": 1,
+          "y": 1,
+          "w": 2,
+          "h": 0,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "!",
+          "code": 33,
+          "unicode": "U+0021",
+          "x": 4,
+          "y": 1,
+          "w": 1,
+          "h": 7,
+          "advance": 2,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "\"",
+          "code": 34,
+          "unicode": "U+0022",
+          "x": 6,
+          "y": 1,
+          "w": 3,
+          "h": 2,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "#",
+          "code": 35,
+          "unicode": "U+0023",
+          "x": 10,
+          "y": 1,
+          "w": 5,
+          "h": 5,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 1
+        },
+        {
+          "char": "$",
+          "code": 36,
+          "unicode": "U+0024",
+          "x": 16,
+          "y": 1,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "%",
+          "code": 37,
+          "unicode": "U+0025",
+          "x": 22,
+          "y": 1,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "&",
+          "code": 38,
+          "unicode": "U+0026",
+          "x": 28,
+          "y": 1,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "'",
+          "code": 39,
+          "unicode": "U+0027",
+          "x": 34,
+          "y": 1,
+          "w": 1,
+          "h": 2,
+          "advance": 2,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "(",
+          "code": 40,
+          "unicode": "U+0028",
+          "x": 36,
+          "y": 1,
+          "w": 2,
+          "h": 8,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": ")",
+          "code": 41,
+          "unicode": "U+0029",
+          "x": 39,
+          "y": 1,
+          "w": 2,
+          "h": 8,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "*",
+          "code": 42,
+          "unicode": "U+002A",
+          "x": 42,
+          "y": 1,
+          "w": 5,
+          "h": 5,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 1
+        },
+        {
+          "char": "+",
+          "code": 43,
+          "unicode": "U+002B",
+          "x": 48,
+          "y": 1,
+          "w": 5,
+          "h": 5,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": ",",
+          "code": 44,
+          "unicode": "U+002C",
+          "x": 54,
+          "y": 1,
+          "w": 2,
+          "h": 2,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 6
+        },
+        {
+          "char": "-",
+          "code": 45,
+          "unicode": "U+002D",
+          "x": 57,
+          "y": 1,
+          "w": 3,
+          "h": 1,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 4
+        },
+        {
+          "char": ".",
+          "code": 46,
+          "unicode": "U+002E",
+          "x": 61,
+          "y": 1,
+          "w": 1,
+          "h": 1,
+          "advance": 2,
+          "xoffset": 0,
+          "yoffset": 6
+        },
+        {
+          "char": "/",
+          "code": 47,
+          "unicode": "U+002F",
+          "x": 63,
+          "y": 1,
+          "w": 3,
+          "h": 7,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "0",
+          "code": 48,
+          "unicode": "U+0030",
+          "x": 67,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "1",
+          "code": 49,
+          "unicode": "U+0031",
+          "x": 72,
+          "y": 1,
+          "w": 3,
+          "h": 7,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "2",
+          "code": 50,
+          "unicode": "U+0032",
+          "x": 76,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "3",
+          "code": 51,
+          "unicode": "U+0033",
+          "x": 81,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "4",
+          "code": 52,
+          "unicode": "U+0034",
+          "x": 86,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "5",
+          "code": 53,
+          "unicode": "U+0035",
+          "x": 91,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "6",
+          "code": 54,
+          "unicode": "U+0036",
+          "x": 96,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "7",
+          "code": 55,
+          "unicode": "U+0037",
+          "x": 101,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "8",
+          "code": 56,
+          "unicode": "U+0038",
+          "x": 106,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "9",
+          "code": 57,
+          "unicode": "U+0039",
+          "x": 111,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": ":",
+          "code": 58,
+          "unicode": "U+003A",
+          "x": 116,
+          "y": 1,
+          "w": 1,
+          "h": 4,
+          "advance": 2,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": ";",
+          "code": 59,
+          "unicode": "U+003B",
+          "x": 118,
+          "y": 1,
+          "w": 2,
+          "h": 5,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "<",
+          "code": 60,
+          "unicode": "U+003C",
+          "x": 121,
+          "y": 1,
+          "w": 3,
+          "h": 5,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "=",
+          "code": 61,
+          "unicode": "U+003D",
+          "x": 125,
+          "y": 1,
+          "w": 4,
+          "h": 3,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": ">",
+          "code": 62,
+          "unicode": "U+003E",
+          "x": 130,
+          "y": 1,
+          "w": 3,
+          "h": 5,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "?",
+          "code": 63,
+          "unicode": "U+003F",
+          "x": 134,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "@",
+          "code": 64,
+          "unicode": "U+0040",
+          "x": 139,
+          "y": 1,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "A",
+          "code": 65,
+          "unicode": "U+0041",
+          "x": 145,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "B",
+          "code": 66,
+          "unicode": "U+0042",
+          "x": 150,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "C",
+          "code": 67,
+          "unicode": "U+0043",
+          "x": 155,
+          "y": 1,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "D",
+          "code": 68,
+          "unicode": "U+0044",
+          "x": 1,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "E",
+          "code": 69,
+          "unicode": "U+0045",
+          "x": 6,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "F",
+          "code": 70,
+          "unicode": "U+0046",
+          "x": 11,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "G",
+          "code": 71,
+          "unicode": "U+0047",
+          "x": 16,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "H",
+          "code": 72,
+          "unicode": "U+0048",
+          "x": 21,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "I",
+          "code": 73,
+          "unicode": "U+0049",
+          "x": 26,
+          "y": 10,
+          "w": 3,
+          "h": 7,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "J",
+          "code": 74,
+          "unicode": "U+004A",
+          "x": 30,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "K",
+          "code": 75,
+          "unicode": "U+004B",
+          "x": 35,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "L",
+          "code": 76,
+          "unicode": "U+004C",
+          "x": 40,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "M",
+          "code": 77,
+          "unicode": "U+004D",
+          "x": 45,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "N",
+          "code": 78,
+          "unicode": "U+004E",
+          "x": 51,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "O",
+          "code": 79,
+          "unicode": "U+004F",
+          "x": 57,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "P",
+          "code": 80,
+          "unicode": "U+0050",
+          "x": 63,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "Q",
+          "code": 81,
+          "unicode": "U+0051",
+          "x": 68,
+          "y": 10,
+          "w": 5,
+          "h": 8,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "R",
+          "code": 82,
+          "unicode": "U+0052",
+          "x": 74,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "S",
+          "code": 83,
+          "unicode": "U+0053",
+          "x": 79,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "T",
+          "code": 84,
+          "unicode": "U+0054",
+          "x": 84,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "U",
+          "code": 85,
+          "unicode": "U+0055",
+          "x": 90,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "V",
+          "code": 86,
+          "unicode": "U+0056",
+          "x": 95,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "W",
+          "code": 87,
+          "unicode": "U+0057",
+          "x": 101,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "X",
+          "code": 88,
+          "unicode": "U+0058",
+          "x": 107,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "Y",
+          "code": 89,
+          "unicode": "U+0059",
+          "x": 113,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "Z",
+          "code": 90,
+          "unicode": "U+005A",
+          "x": 119,
+          "y": 10,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "[",
+          "code": 91,
+          "unicode": "U+005B",
+          "x": 125,
+          "y": 10,
+          "w": 2,
+          "h": 8,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "\\",
+          "code": 92,
+          "unicode": "U+005C",
+          "x": 128,
+          "y": 10,
+          "w": 3,
+          "h": 7,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "]",
+          "code": 93,
+          "unicode": "U+005D",
+          "x": 132,
+          "y": 10,
+          "w": 2,
+          "h": 8,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "^",
+          "code": 94,
+          "unicode": "U+005E",
+          "x": 135,
+          "y": 10,
+          "w": 3,
+          "h": 2,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "_",
+          "code": 95,
+          "unicode": "U+005F",
+          "x": 139,
+          "y": 10,
+          "w": 4,
+          "h": 1,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 7
+        },
+        {
+          "char": "`",
+          "code": 96,
+          "unicode": "U+0060",
+          "x": 144,
+          "y": 10,
+          "w": 2,
+          "h": 2,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "a",
+          "code": 97,
+          "unicode": "U+0061",
+          "x": 147,
+          "y": 10,
+          "w": 4,
+          "h": 5,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "b",
+          "code": 98,
+          "unicode": "U+0062",
+          "x": 152,
+          "y": 10,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "c",
+          "code": 99,
+          "unicode": "U+0063",
+          "x": 1,
+          "y": 19,
+          "w": 4,
+          "h": 5,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "d",
+          "code": 100,
+          "unicode": "U+0064",
+          "x": 6,
+          "y": 19,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "e",
+          "code": 101,
+          "unicode": "U+0065",
+          "x": 11,
+          "y": 19,
+          "w": 4,
+          "h": 5,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "f",
+          "code": 102,
+          "unicode": "U+0066",
+          "x": 16,
+          "y": 19,
+          "w": 3,
+          "h": 7,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "g",
+          "code": 103,
+          "unicode": "U+0067",
+          "x": 20,
+          "y": 19,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "h",
+          "code": 104,
+          "unicode": "U+0068",
+          "x": 25,
+          "y": 19,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "i",
+          "code": 105,
+          "unicode": "U+0069",
+          "x": 30,
+          "y": 19,
+          "w": 1,
+          "h": 7,
+          "advance": 2,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "j",
+          "code": 106,
+          "unicode": "U+006A",
+          "x": 32,
+          "y": 19,
+          "w": 2,
+          "h": 9,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "k",
+          "code": 107,
+          "unicode": "U+006B",
+          "x": 35,
+          "y": 19,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "l",
+          "code": 108,
+          "unicode": "U+006C",
+          "x": 40,
+          "y": 19,
+          "w": 2,
+          "h": 7,
+          "advance": 3,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "m",
+          "code": 109,
+          "unicode": "U+006D",
+          "x": 43,
+          "y": 19,
+          "w": 5,
+          "h": 5,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "n",
+          "code": 110,
+          "unicode": "U+006E",
+          "x": 49,
+          "y": 19,
+          "w": 4,
+          "h": 5,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "o",
+          "code": 111,
+          "unicode": "U+006F",
+          "x": 54,
+          "y": 19,
+          "w": 4,
+          "h": 5,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "p",
+          "code": 112,
+          "unicode": "U+0070",
+          "x": 59,
+          "y": 19,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "q",
+          "code": 113,
+          "unicode": "U+0071",
+          "x": 64,
+          "y": 19,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "r",
+          "code": 114,
+          "unicode": "U+0072",
+          "x": 69,
+          "y": 19,
+          "w": 4,
+          "h": 5,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "s",
+          "code": 115,
+          "unicode": "U+0073",
+          "x": 74,
+          "y": 19,
+          "w": 4,
+          "h": 5,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "t",
+          "code": 116,
+          "unicode": "U+0074",
+          "x": 79,
+          "y": 19,
+          "w": 3,
+          "h": 6,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 1
+        },
+        {
+          "char": "u",
+          "code": 117,
+          "unicode": "U+0075",
+          "x": 83,
+          "y": 19,
+          "w": 4,
+          "h": 5,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "v",
+          "code": 118,
+          "unicode": "U+0076",
+          "x": 88,
+          "y": 19,
+          "w": 5,
+          "h": 5,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "w",
+          "code": 119,
+          "unicode": "U+0077",
+          "x": 94,
+          "y": 19,
+          "w": 5,
+          "h": 5,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "x",
+          "code": 120,
+          "unicode": "U+0078",
+          "x": 100,
+          "y": 19,
+          "w": 5,
+          "h": 5,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "y",
+          "code": 121,
+          "unicode": "U+0079",
+          "x": 106,
+          "y": 19,
+          "w": 4,
+          "h": 7,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "z",
+          "code": 122,
+          "unicode": "U+007A",
+          "x": 111,
+          "y": 19,
+          "w": 4,
+          "h": 5,
+          "advance": 5,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "char": "{",
+          "code": 123,
+          "unicode": "U+007B",
+          "x": 116,
+          "y": 19,
+          "w": 3,
+          "h": 8,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "|",
+          "code": 124,
+          "unicode": "U+007C",
+          "x": 120,
+          "y": 19,
+          "w": 1,
+          "h": 8,
+          "advance": 2,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "}",
+          "code": 125,
+          "unicode": "U+007D",
+          "x": 122,
+          "y": 19,
+          "w": 3,
+          "h": 8,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "char": "~",
+          "code": 126,
+          "unicode": "U+007E",
+          "x": 126,
+          "y": 19,
+          "w": 6,
+          "h": 2,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "char": "\u00b7",
+          "code": 183,
+          "unicode": "U+00B7",
+          "x": 133,
+          "y": 19,
+          "w": 1,
+          "h": 1,
+          "advance": 2,
+          "xoffset": 0,
+          "yoffset": 4
+        },
+        {
+          "symbol": "paw",
+          "char": "\ue000",
+          "code": 57344,
+          "unicode": "U+E000",
+          "x": 135,
+          "y": 19,
+          "w": 7,
+          "h": 7,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "heart",
+          "char": "\ue001",
+          "code": 57345,
+          "unicode": "U+E001",
+          "x": 143,
+          "y": 19,
+          "w": 7,
+          "h": 6,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 1
+        },
+        {
+          "symbol": "bone",
+          "char": "\ue002",
+          "code": 57346,
+          "unicode": "U+E002",
+          "x": 151,
+          "y": 19,
+          "w": 8,
+          "h": 4,
+          "advance": 9,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "symbol": "star",
+          "char": "\ue003",
+          "code": 57347,
+          "unicode": "U+E003",
+          "x": 1,
+          "y": 29,
+          "w": 7,
+          "h": 7,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "check",
+          "char": "\ue004",
+          "code": 57348,
+          "unicode": "U+E004",
+          "x": 9,
+          "y": 29,
+          "w": 7,
+          "h": 5,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 1
+        },
+        {
+          "symbol": "cross",
+          "char": "\ue005",
+          "code": 57349,
+          "unicode": "U+E005",
+          "x": 17,
+          "y": 29,
+          "w": 6,
+          "h": 5,
+          "advance": 7,
+          "xoffset": 0,
+          "yoffset": 1
+        },
+        {
+          "symbol": "sheep",
+          "char": "\ue006",
+          "code": 57350,
+          "unicode": "U+E006",
+          "x": 24,
+          "y": 29,
+          "w": 11,
+          "h": 7,
+          "advance": 12,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "clock",
+          "char": "\ue007",
+          "code": 57351,
+          "unicode": "U+E007",
+          "x": 36,
+          "y": 29,
+          "w": 7,
+          "h": 7,
+          "advance": 8,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "arrow_right",
+          "char": "\ue008",
+          "code": 57352,
+          "unicode": "U+E008",
+          "x": 44,
+          "y": 29,
+          "w": 5,
+          "h": 5,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "symbol": "arrow_left",
+          "char": "\ue009",
+          "code": 57353,
+          "unicode": "U+E009",
+          "x": 50,
+          "y": 29,
+          "w": 5,
+          "h": 5,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 2
+        },
+        {
+          "symbol": "dot",
+          "char": "\ue00a",
+          "code": 57354,
+          "unicode": "U+E00A",
+          "x": 56,
+          "y": 29,
+          "w": 3,
+          "h": 3,
+          "advance": 4,
+          "xoffset": 0,
+          "yoffset": 3
+        },
+        {
+          "symbol": "lightning",
+          "char": "\ue00b",
+          "code": 57355,
+          "unicode": "U+E00B",
+          "x": 60,
+          "y": 29,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "drop",
+          "char": "\ue00c",
+          "code": 57356,
+          "unicode": "U+E00C",
+          "x": 66,
+          "y": 29,
+          "w": 5,
+          "h": 7,
+          "advance": 6,
+          "xoffset": 0,
+          "yoffset": 0
+        },
+        {
+          "symbol": "zzz",
+          "char": "\ue00d",
+          "code": 57357,
+          "unicode": "U+E00D",
+          "x": 72,
+          "y": 29,
+          "w": 9,
+          "h": 7,
+          "advance": 10,
+          "xoffset": 0,
+          "yoffset": 0
+        }
+      ]
+    },
+    "backgrounds/world.json": {
+      "about": "Moss's meadow. Pixel coordinates; anchor = the ground-contact pixel [x, y] inside the PNG (y = the lowest row that stands on the ground; it may lie below a trimmed sprite, e.g. rails). Place a prop so its anchor lands on band y = ground_y.",
+      "band": {
+        "width": 256,
+        "height": 72,
+        "ground_y": 56,
+        "character_frame": {
+          "w": 64,
+          "h": 52,
+          "ground_row": 49,
+          "place_y": 7
+        }
+      },
+      "light": "upper left",
+      "props": {
+        "fence_post": {
+          "file": "props/fence_post.png",
+          "size": [
+            5,
+            18
+          ],
+          "anchor": [
+            2,
+            17
+          ],
+          "note": "Place one at every fence_segment seam (x=0, 32, 64 ...), drawn in front of the rails."
+        },
+        "fence_segment": {
+          "file": "props/fence_segment.png",
+          "size": [
+            32,
+            10
+          ],
+          "anchor": [
+            0,
+            14
+          ],
+          "tile_x": 32,
+          "note": "Two rails, tileable left-right with no seam. Anchor x=0 is where a post centre goes; anchor y is the ground row (below the rails)."
+        },
+        "gate_closed": {
+          "file": "props/gate_closed.png",
+          "size": [
+            32,
+            21
+          ],
+          "anchor": [
+            2,
+            20
+          ],
+          "note": "Anchor = left (hinge) post foot."
+        },
+        "gate_open": {
+          "file": "props/gate_open.png",
+          "size": [
+            32,
+            22
+          ],
+          "anchor": [
+            2,
+            20
+          ],
+          "note": "Panel swung toward the viewer. Same anchor as gate_closed, swap in place."
+        },
+        "pen_corner": {
+          "file": "props/pen_corner.png",
+          "size": [
+            46,
+            23
+          ],
+          "anchor": [
+            18,
+            17
+          ],
+          "note": "Anchor = the corner post foot; the front post stands 5 px nearer (lower)."
+        },
+        "pen_sign": {
+          "file": "props/pen_sign.png",
+          "size": [
+            16,
+            18
+          ],
+          "anchor": [
+            7,
+            17
+          ]
+        },
+        "barn": {
+          "file": "props/barn.png",
+          "size": [
+            58,
+            48
+          ],
+          "anchor": [
+            20,
+            47
+          ],
+          "note": "Close-up version (about Moss's height): use it for close-up scenes, standing on the field ground line. For the meadow band use barn_far. Windows and the windmill window use the two window-glass colours, which the night palette turns into warm lamp light."
+        },
+        "barn_far": {
+          "file": "props/barn_far.png",
+          "size": [
+            32,
+            28
+          ],
+          "anchor": [
+            12,
+            27
+          ],
+          "parallax": 0.35,
+          "ground_y": 49,
+          "note": "The barn across the meadow, for the band. It stands on the near-hills ridge: put its anchor on band y = 49 (the ridge, not the field line y = 56), move it with the near_hills layer (parallax 0.35) and draw it after far_hills and before near_hills, so the near-hill crest (y 43..50) hides the bottom rows. Keep it clear of the crest trees (x 6..36, 103..116, 144..170, 228..243 of near_hills). Window glass glows at night like the close-up barn."
+        },
+        "windmill": {
+          "file": "props/windmill.png",
+          "size": [
+            21,
+            44
+          ],
+          "anchor": [
+            10,
+            43
+          ],
+          "blade_pivot": [
+            10,
+            5
+          ],
+          "note": "Close-up version: stands on the field ground line and its sails reach the band top, so use it for close-up scenes. For the meadow band use windmill_far. Draw windmill_blades on top with its pivot on blade_pivot."
+        },
+        "windmill_blades_0": {
+          "file": "props/windmill_blades_0.png",
+          "size": [
+            31,
+            31
+          ],
+          "anchor": [
+            15,
+            15
+          ],
+          "angle": 0
+        },
+        "windmill_blades_1": {
+          "file": "props/windmill_blades_1.png",
+          "size": [
+            31,
+            31
+          ],
+          "anchor": [
+            15,
+            15
+          ],
+          "angle": 22.5
+        },
+        "windmill_blades_2": {
+          "file": "props/windmill_blades_2.png",
+          "size": [
+            31,
+            31
+          ],
+          "anchor": [
+            15,
+            15
+          ],
+          "angle": 45
+        },
+        "windmill_blades_3": {
+          "file": "props/windmill_blades_3.png",
+          "size": [
+            31,
+            31
+          ],
+          "anchor": [
+            15,
+            15
+          ],
+          "angle": 67.5
+        },
+        "windmill_far": {
+          "file": "props/windmill_far.png",
+          "size": [
+            13,
+            26
+          ],
+          "anchor": [
+            6,
+            25
+          ],
+          "parallax": 0.35,
+          "ground_y": 49,
+          "blade_pivot": [
+            6,
+            3
+          ],
+          "note": "The windmill across the meadow, for the band. It stands on the near-hills ridge: put its anchor on band y = 49 (the ridge, not the field line y = 56), move it with the near_hills layer (parallax 0.35) and draw it after far_hills and before near_hills, so the near-hill crest hides its foot. Draw windmill_far_blades on top with its pivot ([9, 9]) on blade_pivot; the sail tips reach 9 px above the hub. Keep it clear of the crest trees (x 6..36, 103..116, 144..170, 228..243 of near_hills)."
+        },
+        "windmill_far_blades_0": {
+          "file": "props/windmill_far_blades_0.png",
+          "size": [
+            19,
+            19
+          ],
+          "anchor": [
+            9,
+            9
+          ],
+          "angle": 0
+        },
+        "windmill_far_blades_1": {
+          "file": "props/windmill_far_blades_1.png",
+          "size": [
+            19,
+            19
+          ],
+          "anchor": [
+            9,
+            9
+          ],
+          "angle": 22.5
+        },
+        "windmill_far_blades_2": {
+          "file": "props/windmill_far_blades_2.png",
+          "size": [
+            19,
+            19
+          ],
+          "anchor": [
+            9,
+            9
+          ],
+          "angle": 45
+        },
+        "windmill_far_blades_3": {
+          "file": "props/windmill_far_blades_3.png",
+          "size": [
+            19,
+            19
+          ],
+          "anchor": [
+            9,
+            9
+          ],
+          "angle": 67.5
+        },
+        "stick": {
+          "file": "props/stick.png",
+          "size": [
+            14,
+            5
+          ],
+          "anchor": [
+            6,
+            4
+          ]
+        },
+        "ball": {
+          "file": "props/ball.png",
+          "size": [
+            6,
+            6
+          ],
+          "anchor": [
+            3,
+            5
+          ]
+        },
+        "water_bowl": {
+          "file": "props/water_bowl.png",
+          "size": [
+            12,
+            6
+          ],
+          "anchor": [
+            6,
+            5
+          ]
+        },
+        "food_bowl": {
+          "file": "props/food_bowl.png",
+          "size": [
+            12,
+            7
+          ],
+          "anchor": [
+            6,
+            6
+          ]
+        },
+        "sign_board": {
+          "file": "props/sign_board.png",
+          "size": [
+            28,
+            22
+          ],
+          "anchor": [
+            13,
+            21
+          ],
+          "note": "Blank face for GIF cutaway text; text_area is the clean cream face [x, y, w, h].",
+          "text_area": [
+            4,
+            4,
+            21,
+            8
+          ]
+        },
+        "grass_tuft_0": {
+          "file": "props/grass_tuft_0.png",
+          "size": [
+            11,
+            7
+          ],
+          "anchor": [
+            5,
+            6
+          ]
+        },
+        "grass_tuft_1": {
+          "file": "props/grass_tuft_1.png",
+          "size": [
+            13,
+            7
+          ],
+          "anchor": [
+            6,
+            6
+          ]
+        },
+        "grass_tuft_2": {
+          "file": "props/grass_tuft_2.png",
+          "size": [
+            8,
+            7
+          ],
+          "anchor": [
+            4,
+            6
+          ]
+        },
+        "flower_white": {
+          "file": "props/flower_white.png",
+          "size": [
+            5,
+            7
+          ],
+          "anchor": [
+            2,
+            6
+          ]
+        },
+        "flower_pink": {
+          "file": "props/flower_pink.png",
+          "size": [
+            5,
+            7
+          ],
+          "anchor": [
+            2,
+            6
+          ]
+        },
+        "flower_yellow": {
+          "file": "props/flower_yellow.png",
+          "size": [
+            5,
+            7
+          ],
+          "anchor": [
+            2,
+            6
+          ]
+        },
+        "pebble": {
+          "file": "props/pebble.png",
+          "size": [
+            6,
+            4
+          ],
+          "anchor": [
+            3,
+            3
+          ]
+        },
+        "dirt_mound": {
+          "file": "props/dirt_mound.png",
+          "size": [
+            16,
+            6
+          ],
+          "anchor": [
+            8,
+            5
+          ]
+        },
+        "dug_hole": {
+          "file": "props/dug_hole.png",
+          "size": [
+            16,
+            6
+          ],
+          "anchor": [
+            8,
+            4
+          ],
+          "note": "Pair with dirt_mound for the dig animation: hole where Moss digs, mound behind his back paws."
+        },
+        "cloud_s": {
+          "file": "props/cloud_s.png",
+          "size": [
+            17,
+            10
+          ],
+          "sky": true
+        },
+        "cloud_m": {
+          "file": "props/cloud_m.png",
+          "size": [
+            24,
+            13
+          ],
+          "sky": true
+        },
+        "cloud_l": {
+          "file": "props/cloud_l.png",
+          "size": [
+            35,
+            16
+          ],
+          "sky": true
+        },
+        "sun": {
+          "file": "props/sun.png",
+          "size": [
+            15,
+            15
+          ],
+          "sky": true
+        },
+        "moon": {
+          "file": "props/moon.png",
+          "size": [
+            13,
+            13
+          ],
+          "sky": true,
+          "tod_exempt": true
+        },
+        "star_0": {
+          "file": "props/star_0.png",
+          "size": [
+            5,
+            5
+          ],
+          "sky": true,
+          "tod_exempt": true
+        },
+        "star_1": {
+          "file": "props/star_1.png",
+          "size": [
+            5,
+            5
+          ],
+          "sky": true,
+          "tod_exempt": true
+        },
+        "star_2": {
+          "file": "props/star_2.png",
+          "size": [
+            5,
+            5
+          ],
+          "sky": true,
+          "tod_exempt": true
+        }
+      },
+      "animations": {
+        "windmill_blades": {
+          "frames": [
+            "props/windmill_blades_0.png",
+            "props/windmill_blades_1.png",
+            "props/windmill_blades_2.png",
+            "props/windmill_blades_3.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            15,
+            15
+          ],
+          "angles_deg": [
+            0,
+            22.5,
+            45,
+            67.5
+          ],
+          "note": "Four sails, so 4 frames make a seamless quarter-turn loop."
+        },
+        "windmill_far_blades": {
+          "frames": [
+            "props/windmill_far_blades_0.png",
+            "props/windmill_far_blades_1.png",
+            "props/windmill_far_blades_2.png",
+            "props/windmill_far_blades_3.png"
+          ],
+          "fps": 8,
+          "loop": true,
+          "pivot": [
+            9,
+            9
+          ],
+          "angles_deg": [
+            0,
+            22.5,
+            45,
+            67.5
+          ],
+          "note": "Sails for windmill_far (19x19 frames). Four sails, so 4 frames make a seamless quarter-turn loop."
+        },
+        "star_twinkle": {
+          "frames": [
+            "props/star_0.png",
+            "props/star_1.png",
+            "props/star_2.png"
+          ],
+          "sequence": [
+            0,
+            1,
+            2,
+            1
+          ],
+          "fps": 6,
+          "loop": true,
+          "pivot": [
+            2,
+            2
+          ],
+          "note": "Night only. Offset each star's start frame so they do not blink together."
+        }
+      },
+      "layers": {
+        "sky": {
+          "file": "layers/sky.png",
+          "size": [
+            256,
+            72
+          ],
+          "parallax": 0.0,
+          "tile_x": true,
+          "opaque_rows": [
+            0,
+            71
+          ]
+        },
+        "far_hills": {
+          "file": "layers/far_hills.png",
+          "size": [
+            256,
+            72
+          ],
+          "parallax": 0.15,
+          "tile_x": true,
+          "opaque_rows": [
+            29,
+            54
+          ]
+        },
+        "near_hills": {
+          "file": "layers/near_hills.png",
+          "size": [
+            256,
+            72
+          ],
+          "parallax": 0.35,
+          "tile_x": true,
+          "opaque_rows": [
+            28,
+            58
+          ]
+        },
+        "field": {
+          "file": "layers/field.png",
+          "size": [
+            256,
+            72
+          ],
+          "parallax": 1.0,
+          "tile_x": true,
+          "opaque_rows": [
+            54,
+            71
+          ],
+          "ground_y": 56
+        },
+        "foreground": {
+          "file": "layers/foreground.png",
+          "size": [
+            256,
+            72
+          ],
+          "parallax": 1.25,
+          "tile_x": true,
+          "opaque_rows": [
+            64,
+            71
+          ],
+          "note": "Drawn in front of the characters."
+        }
+      },
+      "time_of_day": {
+        "file": "palettes.json",
+        "times": [
+          "morning",
+          "day",
+          "golden",
+          "night"
+        ],
+        "exempt": [
+          "moon",
+          "star_0",
+          "star_1",
+          "star_2"
+        ],
+        "celestial": {
+          "day": "sun",
+          "morning": "sun (low, left)",
+          "golden": "sun (low, left)",
+          "night": "moon + stars"
+        }
+      },
+      "themes": {
+        "edge_row": {
+          "colour_key": "#8fc3e6",
+          "pattern": "checker (every other px)",
+          "rows": 1,
+          "where": "one row above the band top",
+          "note": "Optional; the band is opaque."
+        }
+      }
+    },
+    "scenes/scenes.json": {
+      "scene-day.png": {
+        "w": 256,
+        "h": 72,
+        "note": "the band scene, day"
+      },
+      "scene-morning.png": {
+        "w": 256,
+        "h": 72,
+        "note": "the band scene, morning"
+      },
+      "scene-golden.png": {
+        "w": 256,
+        "h": 72,
+        "note": "the band scene, golden"
+      },
+      "scene-night.png": {
+        "w": 256,
+        "h": 72,
+        "note": "the band scene, night"
+      },
+      "title-card.png": {
+        "w": 256,
+        "h": 72,
+        "note": "title card: Moss from the side, happy, looks at the moss by gysa plate"
+      },
+      "readme-banner.gif": {
+        "w": 768,
+        "h": 216,
+        "frames": 98,
+        "fps": 12,
+        "note": "animated README banner"
+      }
+    }
+  }
+}

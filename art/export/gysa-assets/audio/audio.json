@@ -1,0 +1,38 @@
+{
+  "bark": {
+    "files": [
+      "bark.wav",
+      "bark.ogg",
+      "bark.mp3"
+    ],
+    "duration_ms": 170,
+    "peak_dbfs": -6.0
+  },
+  "bark-double": {
+    "files": [
+      "bark-double.wav",
+      "bark-double.ogg",
+      "bark-double.mp3"
+    ],
+    "duration_ms": 410,
+    "peak_dbfs": -6.0
+  },
+  "yip": {
+    "files": [
+      "yip.wav",
+      "yip.ogg",
+      "yip.mp3"
+    ],
+    "duration_ms": 110,
+    "peak_dbfs": -8.0
+  },
+  "baa": {
+    "files": [
+      "baa.wav",
+      "baa.ogg",
+      "baa.mp3"
+    ],
+    "duration_ms": 550,
+    "peak_dbfs": -9.0
+  }
+}
